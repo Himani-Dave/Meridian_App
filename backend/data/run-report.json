@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-28T19:46:10.407Z",
-  "finishedAt": "2026-11-28T19:51:08.669Z",
+  "startedAt": "2026-11-29T20:12:09.859Z",
+  "finishedAt": "2026-11-29T20:18:21.425Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,46 +17,45 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 925,
-    "totalItems": 938,
-    "clusters": 847,
+    "rssItems": 895,
+    "totalItems": 894,
+    "clusters": 820,
     "candidates": 12,
-    "articlesRead": 35
+    "articlesRead": 34
   },
   "balance": {
     "left": 6,
-    "centre": 9,
-    "right": 4,
+    "centre": 10,
+    "right": 7,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 1,
+      "availableInRegion": 1
     },
     "India": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 1,
+      "availableInRegion": 1
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 8
+      "availableInRegion": 4
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 48
+      "availableInRegion": 37
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"Canada federal\": 100 articles, 16 from roster outlets, 84 from outlets not in the roster (discovery only, not ingested).",
-    "36 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "25 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere.",
+    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -165,6 +164,11 @@
     },
     {
       "layer": "discovery",
+      "source": "GDELT: Canada federal",
+      "reason": "fetch failed"
+    },
+    {
+      "layer": "discovery",
       "source": "GDELT: India policy",
       "reason": "HTTP 429"
     },
@@ -175,75 +179,75 @@
     },
     {
       "layer": "article",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/politics/f35-canada-us-trade-war-fighters-9.7437398",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-11-29/ty-article/.premium/pakistan-will-send-troops-to-saudi-arabia-amid-rising-houthi-threats/000001a2-2659-df92-a1ff-77ff01e60000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376119/india-finds-unsafe-bisleri-sample-due-bacteria-amid-bottled-water-crackdown",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Organiser",
-      "url": "https://organiser.org/2026/11/28/429527/interviews/dmk-is-backing-delimitation-bill-to-retain-7-18-seat-share-of-tamil-nadu-tks-elangovan/",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
       "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/2026-11-28/ty-article/.premium/netanyahu-proposes-rotational-agreement-with-eisenkot-serving-first-as-pm/000001a2-22ef-d809-adef-6befad4f0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Arab News",
-      "url": "https://www.arabnews.com/world/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-3014386",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-macys-thanksgiving-day-parade-postponed-for-first-time-in-100-years/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-11-28/ty-article/.premium/idf-says-it-killed-two-hamas-members-working-as-guards-at-gaza-msf-clinic/000001a2-1f55-d809-adef-7ffd06be0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
 }

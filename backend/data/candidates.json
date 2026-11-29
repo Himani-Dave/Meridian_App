@@ -1,87 +1,133 @@
 [
   {
-    "id": "c194jk7m",
+    "id": "clecukn",
     "regions": [
       "Canada",
       "Global"
     ],
     "regionEvidence": {
       "scores": {
-        "Canada": 6,
+        "Canada": 4,
         "India": 0,
         "Europe": 1
       },
       "matched": {
         "Canada": [
           "canada",
-          "quebec"
+          "(an outlet from the region covered it)"
         ],
         "Europe": [
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-11-27T16:53:46.000Z",
-    "lastSeen": "2026-11-27T20:43:00.000Z",
-    "outletCount": 2,
+    "firstSeen": "2026-11-29T03:43:01.000Z",
+    "lastSeen": "2026-11-29T16:14:08.000Z",
+    "outletCount": 4,
     "outlets": [
-      "BBC News",
-      "Deutsche Welle"
+      "Globe and Mail",
+      "JNS",
+      "Middle East Eye",
+      "Arab News"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 2 outlets",
+    "tierBasis": "reported independently by 4 outlets",
     "clustering": {
-      "min": 0.5905583172901259,
-      "max": 0.5905583172901259,
-      "pairs": 1,
+      "min": 0.4031495937138678,
+      "max": 0.7350014647919467,
+      "pairs": 4,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "BBC News",
+        "n": "Globe and Mail",
         "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-        "u": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-27T16:53:46.000Z",
-        "retrievedAt": "2026-11-28T19:46:18.347Z",
+        "t": "Canada, seven other countries call for Palestinian elections by early 2027",
+        "u": "https://www.theglobeandmail.com/world/article-canada-seven-other-countries-call-for-palestinian-elections-by-early/",
+        "publishedAt": "2026-11-29T14:36:31.000Z",
+        "retrievedAt": "2026-11-29T20:12:29.985Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Reacting to the ruling on CBC, Prime Minister Mark Carney said his government would study its implications, adding it was important for all legislatures \"to respect the rights and liberties …",
-          "Justices Andromache Karakatsanis, Michelle O'Bonsawin and Nicholas Kasirer wrote that the notwithstanding clause \"cannot be used to authorize laws that are incompatible with the fundamental character of …"
+          "Foreign ministers of eight countries have called on the Palestinian Authority to hold legislative and presidential elections in the …"
         ],
         "figures": [],
-        "wordsRead": 586
+        "wordsRead": 197
       },
       {
-        "n": "Deutsche Welle",
-        "b": "centre",
+        "n": "JNS",
+        "b": "right",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Canada: Supreme Court largely upholds Quebec secularism bill",
-        "u": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-rdf",
-        "publishedAt": "2026-11-27T20:43:00.000Z",
-        "retrievedAt": "2026-11-28T19:46:52.293Z",
+        "t": "Eight foreign ministers urge PA to hold elections in early 2027",
+        "u": "https://www.jns.org/news/world/eight-foreign-ministers-urge-pa-to-hold-elections-in-early-2027",
+        "publishedAt": "2026-11-29T12:41:39.000Z",
+        "retrievedAt": "2026-11-29T20:13:01.456Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Chief Justice Richard Wagner said that the law \"is rooted in Quebec's legitimate and historical commitment to ensuring the (secularism) of the state in a free and democratic society.\"",
-          "\"This is a victory for the Quebec nation and for [CAQ], whose actions have today been fully validated,\" …"
+          "“Our continued support for the Palestinian Authority and our commitment to strengthening its institutions go hand in hand with the respect for the commitments made regarding reforms and …"
         ],
         "figures": [],
-        "wordsRead": 474
+        "wordsRead": 285
+      },
+      {
+        "n": "Middle East Eye",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Eight countries urge Palestinian Authority to hold elections early 2027",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
+        "publishedAt": "2026-11-29T03:43:01.000Z",
+        "retrievedAt": "2026-11-29T20:13:04.122Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Foreign ministers of eight countries have called on the Palestinian …"
+        ],
+        "figures": [],
+        "wordsRead": 103
+      },
+      {
+        "n": "Arab News",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Palestinian Authority rejects call for early elections in 2027",
+        "u": "https://www.arabnews.com/middle-east/palestinian-authority-rejects-call-for-early-elections-in-2027-3014511",
+        "publishedAt": "2026-11-29T16:14:08.000Z",
+        "retrievedAt": "2026-11-29T20:13:05.469Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“Twenty years after the last national election in Palestine, and five years after the postponement of the legislative elections planned for 2021, this lack of elections continues to deprive the …"
+        ],
+        "figures": [],
+        "wordsRead": 344
       }
     ],
     "views": [
       {
         "side": "left",
         "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 2,
+            "headline": "Eight countries urge Palestinian Authority to hold elections early 2027",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eight-countries-urge-palestinian-authority-hold-elections-early-2027"
+          }
+        ],
+        "status": "sourced",
         "text": null
       },
       {
@@ -89,22 +135,13 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "BBC News",
-            "outletId": "bbc",
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
             "lean": "centre",
-            "country": "UK",
+            "country": "CA",
             "evidenceIndex": 0,
-            "headline": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-            "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Deutsche Welle",
-            "outletId": "dw",
-            "lean": "centre",
-            "country": "DE",
-            "evidenceIndex": 1,
-            "headline": "Canada: Supreme Court largely upholds Quebec secularism bill",
-            "url": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-world-4025-rdf"
+            "headline": "Canada, seven other countries call for Palestinian elections by early 2027",
+            "url": "https://www.theglobeandmail.com/world/article-canada-seven-other-countries-call-for-palestinian-elections-by-early/"
           }
         ],
         "status": "sourced",
@@ -113,23 +150,43 @@
       {
         "side": "right",
         "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "JNS",
+            "outletId": "jns",
+            "lean": "right",
+            "country": "IL",
+            "evidenceIndex": 1,
+            "headline": "Eight foreign ministers urge PA to hold elections in early 2027",
+            "url": "https://www.jns.org/news/world/eight-foreign-ministers-urge-pa-to-hold-elections-in-early-2027"
+          }
+        ],
+        "status": "sourced",
         "text": null
       }
     ],
     "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "coverage sits on one side only (centre)"
+      "applies": true,
+      "name": "left-right"
     },
-    "offAxis": [],
+    "offAxis": [
+      {
+        "outlet": "Arab News",
+        "outletId": "arabnews",
+        "lean": "varies",
+        "country": "SA",
+        "evidenceIndex": 3,
+        "headline": "Palestinian Authority rejects call for early elections in 2027",
+        "url": "https://www.arabnews.com/middle-east/palestinian-authority-rejects-call-for-early-elections-in-2027-3014511",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Quebec",
-        "Supreme Court",
-        "Canada's",
+        "Palestinian Authority",
+        "Eight",
+        "Palestinian",
         "Canada"
       ],
       "attempts": [
@@ -216,213 +273,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c14gdukp",
-    "regions": [
-      "Canada",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 4,
-        "India": 0,
-        "Europe": 0
-      },
-      "matched": {
-        "Canada": [
-          "canada",
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-11-26T19:45:00Z",
-    "lastSeen": "2026-11-27T01:45:00Z",
-    "outletCount": 2,
-    "outlets": [
-      "CBC News",
-      "Globe and Mail"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 2 outlets",
-    "clustering": {
-      "min": 0.7340924003062078,
-      "max": 0.7340924003062078,
-      "pairs": 1,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "CBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Canada puts more money down on F - 35s as fighter review drags on",
-        "u": "https://www.cbc.ca/news/politics/f35-canada-us-trade-war-fighters-9.7437398",
-        "publishedAt": "2026-11-26T19:45:00Z",
-        "retrievedAt": "2026-11-28T19:47:44.981Z",
-        "read": "headline only"
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Politics Insider : Canada puts money down for more F - 35s",
-        "u": "https://www.theglobeandmail.com/politics/article-politics-insider-canada-puts-money-down-for-more-f-35s/",
-        "publishedAt": "2026-11-27T01:45:00Z",
-        "retrievedAt": "2026-11-28T19:47:44.981Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Meanwhile, Conservative Leader Pierre Poilievre also said Thursday that his party now opposes C-39.",
-          "In the rural New Brunswick community of Notre-Dame, Justice Minister Sean Fraser , also the minister responsible for the Atlantic Canada Opportunities Agency, visited an equipment-manufacturing company and announced a …",
-          "In Toronto, Rechie Valdez, the minister of women and gender equality, announced support for crisis hotlines across Ontario."
-        ],
-        "figures": [],
-        "wordsRead": 984
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "CBC News",
-            "outletId": "cbc",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 0,
-            "headline": "Canada puts more money down on F - 35s as fighter review drags on",
-            "url": "https://www.cbc.ca/news/politics/f35-canada-us-trade-war-fighters-9.7437398"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "Politics Insider : Canada puts money down for more F - 35s",
-            "url": "https://www.theglobeandmail.com/politics/article-politics-insider-canada-puts-money-down-for-more-f-35s/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "coverage sits on one side only (centre)"
-    },
-    "offAxis": [],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Canada",
-        "Politics Insider"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c4zi7ts",
+    "id": "c1razyr9",
     "regions": [
       "India",
       "Global"
@@ -430,29 +281,33 @@
     "regionEvidence": {
       "scores": {
         "Canada": 0,
-        "India": 4,
+        "India": 16,
         "Europe": 0
       },
       "matched": {
         "India": [
           "india",
+          "lok sabha",
+          "rajya sabha",
+          "bjp",
+          "chennai",
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-11-28T06:30:21.000Z",
-    "lastSeen": "2026-11-28T08:44:00.000Z",
+    "firstSeen": "2026-11-28T09:01:56.000Z",
+    "lastSeen": "2026-11-29T19:08:25.000Z",
     "outletCount": 2,
     "outlets": [
       "Scroll.in",
-      "South China Morning Post"
+      "The Hindu"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 2 outlets",
     "clustering": {
-      "min": 0.474140352143946,
-      "max": 0.474140352143946,
-      "pairs": 1,
+      "min": 0.4232557147369208,
+      "max": 0.47474501218339155,
+      "pairs": 4,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -463,211 +318,48 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "FSSAI found coliform bacteria in Bisleri bottled water sample, reports Reuters",
-        "u": "https://scroll.in/latest/1097395/fssai-found-coliform-bacteria-in-bisleri-bottled-water-sample-reports-reuters?utm_source=rss&utm_medium=public",
-        "publishedAt": "2026-11-28T08:44:00.000Z",
-        "retrievedAt": "2026-11-28T19:46:36.331Z",
+        "t": "Delimitation: MK Stalin defends DMK’s support for bill after meeting INDIA bloc leaders",
+        "u": "https://scroll.in/latest/1097411/delimitation-mk-stalin-defends-dmks-support-for-bill-after-meeting-india-bloc-leaders?utm_source=rss&utm_medium=public",
+        "publishedAt": "2026-11-29T14:17:18.000Z",
+        "retrievedAt": "2026-11-29T20:12:34.176Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "This came after the food regulator on November 22 said that another sample from Bisleri was “non-compliant” with prescribed bromate limits and contained polynuclear aromatic hydrocarbons.",
-          "“The primary and referral laboratories reported the presence of coliform …"
+          "Party leader A Raja said after the meeting that the DMK’s “ consistent demand is that the share of 7.18% [state’s seat share in Lok Sabha] should not be altered”.",
+          "“For political parties from the southern states in particular, this is a battle for survival,” the former Tamil Nadu chief minister said.",
+          "“We requested brother Stalin, who is a staunch defender of Tamil Nadu, that he …"
         ],
         "figures": [],
-        "wordsRead": 361
+        "wordsRead": 668
       },
       {
-        "n": "South China Morning Post",
-        "b": "varies",
+        "n": "Scroll.in",
+        "b": "left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "India finds unsafe Bisleri sample due to bacteria amid bottled water crackdown",
-        "u": "https://www.scmp.com/news/asia/south-asia/article/3376119/india-finds-unsafe-bisleri-sample-due-bacteria-amid-bottled-water-crackdown",
-        "publishedAt": "2026-11-28T06:30:21.000Z",
-        "retrievedAt": "2026-11-28T19:47:11.701Z",
-        "read": "headline and feed excerpt"
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
+        "t": "Delimitation: Stalin says no compromise on TN interests as Rahul Gandhi urges him to oppose bill",
+        "u": "https://scroll.in/latest/1097407/delimitation-stalin-says-no-compromise-on-tn-interests-as-rahul-gandhi-urges-him-to-oppose-bill?utm_source=rss&utm_medium=public",
+        "publishedAt": "2026-11-29T10:13:44.000Z",
+        "retrievedAt": "2026-11-29T20:12:34.176Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Gandhi said that the an expansion of 850 seats “will finish democracy” in the country and give the Bharatiya Janata Party and the Rashtriya Swayamsevak Sangh “unlimited space to redraw …",
+          "In August, Gandhi had said that any person who supports the delimitation bill “is a 21st-century Ettappan”.",
+          "Party leader A Raja said after the meeting that the DMK’s “ consistent demand is that the share of …"
+        ],
+        "figures": [
           {
-            "outlet": "Scroll.in",
-            "outletId": "scroll-in",
-            "lean": "left",
-            "country": "IN",
-            "evidenceIndex": 0,
-            "headline": "FSSAI found coliform bacteria in Bisleri bottled water sample, reports Reuters",
-            "url": "https://scroll.in/latest/1097395/fssai-found-coliform-bacteria-in-bisleri-bottled-water-sample-reports-reuters?utm_source=rss&utm_medium=public"
+            "value": "50%",
+            "context": "poses to increase Lok Sabha seats in all states by 50%. The bill was cleared by the Cabinet ahead of …"
+          },
+          {
+            "value": "33%",
+            "context": "eiling of 850, from 543, and to operationalise the 33% quota for women in the Lower House of Parliament"
           }
         ],
-        "status": "sourced",
-        "text": null
+        "wordsRead": 675
       },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "only 1 of 2 items come from outlets placed on the left-right axis"
-    },
-    "offAxis": [
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 1,
-        "headline": "India finds unsafe Bisleri sample due to bacteria amid bottled water crackdown",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3376119/india-finds-unsafe-bisleri-sample-due-bacteria-amid-bottled-water-crackdown",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Bisleri",
-        "Reuters",
-        "FSSAI",
-        "India"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c6paga8",
-    "regions": [
-      "India",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 13,
-        "Europe": 0
-      },
-      "matched": {
-        "India": [
-          "lok sabha",
-          "rajya sabha",
-          "bjp",
-          "tamil nadu",
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-11-28T09:01:56.000Z",
-    "lastSeen": "2026-11-28T15:30:47.000Z",
-    "outletCount": 2,
-    "outlets": [
-      "Scroll.in",
-      "Organiser"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 2 outlets",
-    "clustering": {
-      "min": 0.37988843528417904,
-      "max": 0.37988843528417904,
-      "pairs": 1,
-      "prunedForCohesion": 0
-    },
-    "sources": [
       {
         "n": "Scroll.in",
         "b": "left",
@@ -678,7 +370,7 @@
         "t": "DMK to support delimitation bill",
         "u": "https://scroll.in/latest/1097391/dmk-announces-support-for-delimitation-bill-ahead-of-special-session?utm_source=rss&utm_medium=public",
         "publishedAt": "2026-11-28T09:01:56.000Z",
-        "retrievedAt": "2026-11-28T19:46:36.331Z",
+        "retrievedAt": "2026-11-29T20:12:34.176Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "Party leader A Raja said after the meeting that the DMK’s “ consistent demand is that the share of 7.18% [state’s seat share in Lok Sabha] should not be altered” …",
@@ -697,17 +389,49 @@
         "wordsRead": 577
       },
       {
-        "n": "Organiser",
-        "b": "right",
+        "n": "The Hindu",
+        "b": "lean_left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "DMK is backing delimitation bill to retain 7.18% seat share of Tamil Nadu: TKS Elangovan",
-        "u": "https://organiser.org/2026/11/28/429527/interviews/dmk-is-backing-delimitation-bill-to-retain-7-18-seat-share-of-tamil-nadu-tks-elangovan/",
-        "publishedAt": "2026-11-28T15:30:47.000Z",
-        "retrievedAt": "2026-11-28T19:46:45.078Z",
-        "read": "headline and feed excerpt"
+        "t": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill",
+        "u": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece",
+        "publishedAt": "2026-11-29T19:08:25.000Z",
+        "retrievedAt": "2026-11-29T20:12:35.795Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Our view is that expanding Parliament to 850 seats through delimitation and allowing the BJP to completely shape those 850 constituencies, thereby changing the nature of constituencies in India, is …",
+          "Stalin, momentarily set aside months of bitterness with the Congress and had a cordial meeting with the delegation, but stuck to his party’s position to support the Delimitation Bill that …",
+          "Stalin said the DMK, founded by C.N."
+        ],
+        "figures": [
+          {
+            "value": "50%",
+            "context": "d by the Narendra Modi government with an offer of 50% uniform increase in Lok Sabha seats for all state"
+          }
+        ],
+        "wordsRead": 983
+      },
+      {
+        "n": "The Hindu",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail",
+        "u": "https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece",
+        "publishedAt": "2026-11-29T16:09:41.000Z",
+        "retrievedAt": "2026-11-29T20:12:35.795Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“RSS is an anti-Tamil force, hates the idea of Tamil culture, that is why we urge everybody not to allow BJP to achieve what they want,” said Congress leader Rahul …",
+          "Our view is that expanding Parliament to 850 seats through delimitation and allowing the BJP to completely shape those 850 constituencies, thereby changing the nature of constituencies in India, is …",
+          "This ratio will continue for 25 years till it changes according to …"
+        ],
+        "figures": [],
+        "wordsRead": 740
       }
     ],
     "views": [
@@ -721,8 +445,44 @@
             "lean": "left",
             "country": "IN",
             "evidenceIndex": 0,
+            "headline": "Delimitation: MK Stalin defends DMK’s support for bill after meeting INDIA bloc leaders",
+            "url": "https://scroll.in/latest/1097411/delimitation-mk-stalin-defends-dmks-support-for-bill-after-meeting-india-bloc-leaders?utm_source=rss&utm_medium=public"
+          },
+          {
+            "outlet": "Scroll.in",
+            "outletId": "scroll-in",
+            "lean": "left",
+            "country": "IN",
+            "evidenceIndex": 1,
+            "headline": "Delimitation: Stalin says no compromise on TN interests as Rahul Gandhi urges him to oppose bill",
+            "url": "https://scroll.in/latest/1097407/delimitation-stalin-says-no-compromise-on-tn-interests-as-rahul-gandhi-urges-him-to-oppose-bill?utm_source=rss&utm_medium=public"
+          },
+          {
+            "outlet": "Scroll.in",
+            "outletId": "scroll-in",
+            "lean": "left",
+            "country": "IN",
+            "evidenceIndex": 2,
             "headline": "DMK to support delimitation bill",
             "url": "https://scroll.in/latest/1097391/dmk-announces-support-for-delimitation-bill-ahead-of-special-session?utm_source=rss&utm_medium=public"
+          },
+          {
+            "outlet": "The Hindu",
+            "outletId": "thehindu",
+            "lean": "lean_left",
+            "country": "IN",
+            "evidenceIndex": 3,
+            "headline": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece"
+          },
+          {
+            "outlet": "The Hindu",
+            "outletId": "thehindu",
+            "lean": "lean_left",
+            "country": "IN",
+            "evidenceIndex": 4,
+            "headline": "Delimitation will be death of democracy in India, says Rahul Gandhi as talks with M.K. Stalin fail",
+            "url": "https://www.thehindu.com/news/national/delimitation-will-be-death-of-democracy-in-india-says-rahul-gandhi-as-talks-with-mk-stalin-fail/article71757869.ece"
           }
         ],
         "status": "sourced",
@@ -738,15 +498,807 @@
       {
         "side": "right",
         "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "coverage sits on one side only (left)"
+    },
+    "offAxis": [],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Delimitation",
+        "Rahul Gandhi",
+        "Stalin",
+        "INDIA",
+        "Delimitation Bill",
+        "M.K. Stalin"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [
+      {
+        "kind": "percent",
+        "about": [
+          "state",
+          "sabha"
+        ],
+        "spread": 0.856,
+        "readings": [
+          {
+            "outlet": "Scroll.in",
+            "value": "7.18%",
+            "url": "https://scroll.in/latest/1097411/delimitation-mk-stalin-defends-dmks-support-for-bill-after-meeting-india-bloc-leaders?utm_source=rss&utm_medium=public"
+          },
+          {
+            "outlet": "The Hindu",
+            "value": "50%",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece"
+          }
+        ],
+        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
+      }
+    ],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "cnh6aum",
+    "regions": [
+      "Europe",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 4
+      },
+      "matched": {
+        "Europe": [
+          "greece",
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-11-29T13:16:09.000Z",
+    "lastSeen": "2026-11-29T19:25:44.000Z",
+    "outletCount": 3,
+    "outlets": [
+      "BBC News",
+      "Al Jazeera",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 3 outlets",
+    "clustering": {
+      "min": 0.37055792762485384,
+      "max": 0.39909207762126625,
+      "pairs": 3,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+        "u": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-29T17:36:28.000Z",
+        "retrievedAt": "2026-11-29T20:12:17.451Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "About 2,000 migrants arrived on Greece's largest island, Crete, over the weekend via small boats from North Africa, Greek officials have said.",
+          "More than 1,000 people were rescued from boats near Crete and Greece's southernmost …"
+        ],
+        "figures": [],
+        "wordsRead": 359
+      },
+      {
+        "n": "Al Jazeera",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Over 1,000 migrants rescued off Greek coast",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+        "publishedAt": "2026-11-29T19:25:44.000Z",
+        "retrievedAt": "2026-11-29T20:13:02.782Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Greece’s Crete faces ‘most difficult’ boat migration, 1,700 rescued",
+        "u": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
+        "publishedAt": "2026-11-29T13:16:09.000Z",
+        "retrievedAt": "2026-11-29T20:13:09.431Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
         "outlets": [
           {
-            "outlet": "Organiser",
-            "outletId": "organiser",
-            "lean": "right",
-            "country": "IN",
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 0,
+            "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+            "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "only 1 of 3 items come from outlets placed on the left-right axis"
+    },
+    "offAxis": [
+      {
+        "outlet": "Al Jazeera",
+        "outletId": "aljazeera",
+        "lean": "varies",
+        "country": "QA",
+        "evidenceIndex": 1,
+        "headline": "Over 1,000 migrants rescued off Greek coast",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+        "reason": "lean \"varies\" is not a left-right position"
+      },
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 2,
+        "headline": "Greece’s Crete faces ‘most difficult’ boat migration, 1,700 rescued",
+        "url": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Crete",
+        "Greek",
+        "Friday",
+        "Greece",
+        "About",
+        "Over"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [
+      {
+        "kind": "count",
+        "about": [
+          "arrived",
+          "island"
+        ],
+        "spread": 1,
+        "readings": [
+          {
+            "outlet": "BBC News",
+            "value": "2,000 m",
+            "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "outlet": "Al Jazeera",
+            "value": "1,000",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+          }
+        ],
+        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
+      }
+    ],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "capmh88",
+    "regions": [
+      "Europe",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 4
+      },
+      "matched": {
+        "Europe": [
+          "spain",
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-11-28T22:31:17.000Z",
+    "lastSeen": "2026-11-29T08:41:47.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "NPR",
+      "BBC News"
+    ],
+    "tier": "primary",
+    "tierBasis": "confirmed against 5 primary document(s)",
+    "clustering": {
+      "min": 0.38396780041800554,
+      "max": 0.38396780041800554,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "NPR",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Why Spain's upcoming election matters to the world",
+        "u": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+        "publishedAt": "2026-11-28T22:31:17.000Z",
+        "retrievedAt": "2026-11-29T20:12:16.136Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Why Spain's election is so important",
+        "u": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-29T08:41:47.000Z",
+        "retrievedAt": "2026-11-29T20:12:17.451Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Millions of Spaniards are voting in a snap general …"
+        ],
+        "figures": [],
+        "wordsRead": 99
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "NPR",
+            "outletId": "npr",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Why Spain's upcoming election matters to the world",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
             "evidenceIndex": 1,
-            "headline": "DMK is backing delimitation bill to retain 7.18% seat share of Tamil Nadu: TKS Elangovan",
-            "url": "https://organiser.org/2026/11/28/429527/interviews/dmk-is-backing-delimitation-bill-to-retain-7-18-seat-share-of-tamil-nadu-tks-elangovan/"
+            "headline": "Why Spain's election is so important",
+            "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Why Spain's"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [
+            {
+              "title": "Cybersecurity Labeling for Internet of Things",
+              "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23812/cybersecurity-labeling-for-internet-of-things",
+              "published": "2026-11-23",
+              "publisher": "Federal Communications Commission",
+              "docType": "Proposed Rule",
+              "ref": "2026-23812",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and Join Annual Inquiry Service List; Note Regarding Format of Review Requests",
+              "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22345/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request",
+              "published": "2026-11-02",
+              "publisher": "Commerce Department, International Trade Administration",
+              "docType": "Notice",
+              "ref": "2026-22345",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and Join Annual Inquiry Service List; Note Regarding Format of Review Requests",
+              "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24233/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request",
+              "published": "2026-11-30",
+              "publisher": "Commerce Department, International Trade Administration",
+              "docType": "Notice",
+              "ref": "2026-24233",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Mariana Islands Training and Testing Study Area",
+              "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+              "published": "2026-11-18",
+              "publisher": "Commerce Department, National Oceanic and Atmospheric Administration",
+              "docType": "Proposed Rule",
+              "ref": "2026-23450",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Medicare Program; CY 2027 Changes to the End-Stage Renal Disease (ESRD) Prospective Payment System, Acute Kidney Injury (AKI) Dialysis Payment, and ESRD Quality Incentive Program",
+              "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22194/medicare-program-cy-2027-changes-to-the-end-stage-renal-disease-esrd-prospective-payment-system",
+              "published": "2026-10-30",
+              "publisher": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
+              "docType": "Rule",
+              "ref": "2026-22194",
+              "read": "metadata only — document not retrieved or read"
+            }
+          ],
+          "terms": [
+            "Why Spain's"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [
+        {
+          "title": "Cybersecurity Labeling for Internet of Things",
+          "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23812/cybersecurity-labeling-for-internet-of-things",
+          "published": "2026-11-23",
+          "publisher": "Federal Communications Commission",
+          "docType": "Proposed Rule",
+          "ref": "2026-23812",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and Join Annual Inquiry Service List; Note Regarding Format of Review Requests",
+          "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22345/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request",
+          "published": "2026-11-02",
+          "publisher": "Commerce Department, International Trade Administration",
+          "docType": "Notice",
+          "ref": "2026-22345",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and Join Annual Inquiry Service List; Note Regarding Format of Review Requests",
+          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24233/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request",
+          "published": "2026-11-30",
+          "publisher": "Commerce Department, International Trade Administration",
+          "docType": "Notice",
+          "ref": "2026-24233",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Mariana Islands Training and Testing Study Area",
+          "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+          "published": "2026-11-18",
+          "publisher": "Commerce Department, National Oceanic and Atmospheric Administration",
+          "docType": "Proposed Rule",
+          "ref": "2026-23450",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Medicare Program; CY 2027 Changes to the End-Stage Renal Disease (ESRD) Prospective Payment System, Acute Kidney Injury (AKI) Dialysis Payment, and ESRD Quality Incentive Program",
+          "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22194/medicare-program-cy-2027-changes-to-the-end-stage-renal-disease-esrd-prospective-payment-system",
+          "published": "2026-10-30",
+          "publisher": "Health and Human Services Department, Centers for Medicare & Medicaid Services",
+          "docType": "Rule",
+          "ref": "2026-22194",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        }
+      ],
+      "gap": null
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "caw8a85",
+    "regions": [
+      "Europe",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 1,
+        "India": 0,
+        "Europe": 3
+      },
+      "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ],
+        "Europe": [
+          "ukraine"
+        ]
+      }
+    },
+    "firstSeen": "2026-11-27T11:59:48.000Z",
+    "lastSeen": "2026-11-28T13:19:17.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "Fox News",
+      "Globe and Mail"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.38192214243828,
+      "max": 0.38192214243828,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Fox News",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+        "u": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
+        "publishedAt": "2026-11-28T13:19:17.000Z",
+        "retrievedAt": "2026-11-29T20:12:23.292Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"They're gonna end up with a little bit different shaped Ukraine,\" Trump told Ross Douthat of CBS' \"60 Minutes.\"",
+          "\"It's a pity they made a focus on the Middle East, and they helped them more, but it's their choice,\" he said.",
+          "\"It's not about Russia or not Russia,\" he added."
+        ],
+        "figures": [],
+        "wordsRead": 570
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Zelensky likens Trump calling Putin a ‘friend’ to friendship with Hitler during WWII",
+        "u": "https://www.theglobeandmail.com/world/article-zelensky-trump-putin-friend-remark-hitler/",
+        "publishedAt": "2026-11-27T11:59:48.000Z",
+        "retrievedAt": "2026-11-29T20:12:29.985Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The Ukrainian president described Trump calling Putin “my friend” at a recent summit in China as “strange” because the Russian leader is “an aggressor and a killer.”",
+          "Zelensky said in an interview with the BBC broadcast Friday that he wants the U.S. to apply more pressure on Putin to stop his invasion of Ukraine, which began almost …",
+          "Russia launched close to 300 aerial attacks a week …"
+        ],
+        "figures": [],
+        "wordsRead": 670
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 1,
+            "headline": "Zelensky likens Trump calling Putin a ‘friend’ to friendship with Hitler during WWII",
+            "url": "https://www.theglobeandmail.com/world/article-zelensky-trump-putin-friend-remark-hitler/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "Fox News",
+            "outletId": "foxnews",
+            "lean": "right",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
+            "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer"
           }
         ],
         "status": "sourced",
@@ -761,15 +1313,27 @@
     "verification": {
       "attempted": true,
       "terms": [
-        "TKS Elangovan",
-        "Tamil Nadu"
+        "Hitler",
+        "Putin",
+        "Trump",
+        "Zelenskyy",
+        "Zelensky",
+        "Ukraine"
       ],
       "attempts": [
         {
           "source": "federal-register",
           "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Hitler",
+            "Putin",
+            "Trump",
+            "Zelenskyy",
+            "Zelensky",
+            "Ukraine"
+          ]
         },
         {
           "source": "csis-canada",
@@ -848,39 +1412,933 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c19tw0e4",
+    "id": "c1ir7tcg",
     "regions": [
-      "Europe",
       "Global"
     ],
     "regionEvidence": {
       "scores": {
         "Canada": 0,
         "India": 0,
-        "Europe": 4
+        "Europe": 1
       },
       "matched": {
         "Europe": [
-          "germany",
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-11-28T13:24:24.000Z",
-    "lastSeen": "2026-11-28T18:01:05.000Z",
+    "firstSeen": "2026-11-29T06:59:53.000Z",
+    "lastSeen": "2026-11-29T16:23:21.000Z",
+    "outletCount": 5,
+    "outlets": [
+      "NPR",
+      "Euronews",
+      "Haaretz",
+      "Middle East Eye",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 5 outlets",
+    "clustering": {
+      "min": 0.3698362087905933,
+      "max": 0.7281790354805312,
+      "pairs": 16,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "NPR",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+        "u": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+        "publishedAt": "2026-11-29T11:29:44.000Z",
+        "retrievedAt": "2026-11-29T20:12:16.136Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+        "u": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+        "publishedAt": "2026-11-29T11:34:50.000Z",
+        "retrievedAt": "2026-11-29T20:12:45.109Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Meanwhile, the Saudi-led coalition announced that it had conducted what it called “a military response operation” to destroy “vital” assets used by Houthis to conduct their attacks on Saudi Arabia …",
+          "The spokesperson for the so-called Coalition to Restore Legitimacy in Yemen said that it “will respond immediately to any further attacks, in accordance with international humanitarian law.”"
+        ],
+        "figures": [],
+        "wordsRead": 1001
+      },
+      {
+        "n": "Haaretz",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Pakistan will send troops to Saudi Arabia amid rising Houthi threats",
+        "u": "https://www.haaretz.com/middle-east-news/2026-11-29/ty-article/.premium/pakistan-will-send-troops-to-saudi-arabia-amid-rising-houthi-threats/000001a2-2659-df92-a1ff-77ff01e60000",
+        "publishedAt": "2026-11-29T09:26:05.000Z",
+        "retrievedAt": "2026-11-29T20:12:58.624Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "Middle East Eye",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+        "publishedAt": "2026-11-29T16:23:21.000Z",
+        "retrievedAt": "2026-11-29T20:13:04.122Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Pakistan’s military said on Sunday that the troops would operate …"
+        ],
+        "figures": [],
+        "wordsRead": 102
+      },
+      {
+        "n": "Middle East Eye",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+        "u": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact",
+        "publishedAt": "2026-11-29T14:02:32.000Z",
+        "retrievedAt": "2026-11-29T20:13:04.122Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Pakistan’s military said on Sunday that the troops would operate within Saudi territory under existing defence cooperation arrangements, adding that the deployment would strengthen the kingdom’s defensive capabilities amid “emerging …",
+          "“This deployment will contribute towards further strengthening the kingdom’s defensive capabilities amid emerging security concerns,” the …"
+        ],
+        "figures": [],
+        "wordsRead": 475
+      },
+      {
+        "n": "Middle East Eye",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Pakistan army holds send-off ceremony for troops proceeding to Saudi Arabia",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-army-holds-send-ceremony-troops-deploying-saudi-arabia",
+        "publishedAt": "2026-11-29T06:59:53.000Z",
+        "retrievedAt": "2026-11-29T20:13:04.122Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Pakistan army has held a send-off ceremony for soldiers proceeding to Saudi …"
+        ],
+        "figures": [],
+        "wordsRead": 129
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+        "u": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+        "publishedAt": "2026-11-29T08:29:19.000Z",
+        "retrievedAt": "2026-11-29T20:13:09.431Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "NPR",
+            "outletId": "npr",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+            "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+          },
+          {
+            "outlet": "Haaretz",
+            "outletId": "haaretz",
+            "lean": "left",
+            "country": "IL",
+            "evidenceIndex": 2,
+            "headline": "Pakistan will send troops to Saudi Arabia amid rising Houthi threats",
+            "url": "https://www.haaretz.com/middle-east-news/2026-11-29/ty-article/.premium/pakistan-will-send-troops-to-saudi-arabia-amid-rising-houthi-threats/000001a2-2659-df92-a1ff-77ff01e60000"
+          },
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 3,
+            "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+          },
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 4,
+            "headline": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
+            "url": "https://www.middleeasteye.net/news/pakistan-sends-troops-saudi-arabia-houthi-attacks-test-new-defence-pact"
+          },
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 5,
+            "headline": "Pakistan army holds send-off ceremony for troops proceeding to Saudi Arabia",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-army-holds-send-ceremony-troops-deploying-saudi-arabia"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 1,
+            "headline": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+            "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 6,
+        "headline": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3376179/pakistan-will-send-troops-support-saudi-arabia-after-houthi-attacks",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Saudi Arabia",
+        "Pakistan",
+        "Houthi",
+        "Houthis"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Saudi Arabia",
+            "Pakistan",
+            "Houthi",
+            "Houthis"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "cjbp49g",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-11-29T07:07:32.000Z",
+    "lastSeen": "2026-11-29T16:19:06.000Z",
     "outletCount": 4,
     "outlets": [
       "BBC News",
+      "Washington Examiner",
       "Euronews",
-      "Al Jazeera",
-      "Arab News"
+      "South China Morning Post"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 4 outlets",
     "clustering": {
-      "min": 0.37456223851981263,
-      "max": 0.7515502389608608,
-      "pairs": 4,
+      "min": 0.5660882773454451,
+      "max": 0.7883885746585579,
+      "pairs": 6,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "The Beach Boys co-founder Mike Love dies aged 85",
+        "u": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-29T10:50:34.000Z",
+        "retrievedAt": "2026-11-29T20:12:17.451Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "John Stamos, who has been performing with the band since 1985, said it was \"a privilege to have loved someone enough to hurt this much\".",
+          "\"An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,\" the statement announcing his death said.",
+          "The Beach Boys co-founder and singer Mike Love has died at the age of 85, his publicist has confirmed."
+        ],
+        "figures": [
+          {
+            "value": "100 million",
+            "context": "to the group's website, went on to sell more than 100 million records globally. \"An American cultural icon, he"
+          }
+        ],
+        "wordsRead": 769
+      },
+      {
+        "n": "Washington Examiner",
+        "b": "lean_right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ dead at 85",
+        "u": "https://www.washingtonexaminer.com/news/entertainment/4817099/mike-love-beach-boys-california-girls-dead/",
+        "publishedAt": "2026-11-29T16:19:06.000Z",
+        "retrievedAt": "2026-11-29T20:12:21.925Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Mike Love , a founding member …"
+        ],
+        "figures": [],
+        "wordsRead": 63
+      },
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+        "u": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
+        "publishedAt": "2026-11-29T08:10:55.000Z",
+        "retrievedAt": "2026-11-29T20:12:45.109Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "At Brian Wilson's death in 2025, Love wrote a heartwarming post on social media: \"Today, the world lost a genius, and I lost a cousin by blood and my partner …",
+          "\"With great respect, I share that Mike Love died this evening, surrounded by family,\" said his publicist in a statement, without adding the cause of his death or where he …",
+          "Legal actions that tormented …"
+        ],
+        "figures": [],
+        "wordsRead": 667
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "US musician and Beach Boys co-founder Mike Love dies at 85",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+        "publishedAt": "2026-11-29T07:07:32.000Z",
+        "retrievedAt": "2026-11-29T20:13:09.431Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 0,
+            "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+            "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 2,
+            "headline": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
+            "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "Washington Examiner",
+            "outletId": "washexaminer",
+            "lean": "lean_right",
+            "country": "US",
+            "evidenceIndex": 1,
+            "headline": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ dead at 85",
+            "url": "https://www.washingtonexaminer.com/news/entertainment/4817099/mike-love-beach-boys-california-girls-dead/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 3,
+        "headline": "US musician and Beach Boys co-founder Mike Love dies at 85",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Mike Love",
+        "Beach Boys",
+        "California Girls",
+        "The Beach Boys",
+        "Surfin USA"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Mike Love",
+            "Beach Boys",
+            "California Girls",
+            "The Beach Boys",
+            "Surfin USA"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1k13vv7",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-11-29T17:22:18.000Z",
+    "lastSeen": "2026-11-29T18:50:21.000Z",
+    "outletCount": 4,
+    "outlets": [
+      "JNS",
+      "Middle East Eye",
+      "Arab News",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 4 outlets",
+    "clustering": {
+      "min": 0.47261673388149306,
+      "max": 0.7754322443422255,
+      "pairs": 6,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "JNS",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "SpaceX denies Iran used Starlink in attacks on US forces",
+        "u": "https://www.jns.org/news/u-s-news/spacex-denies-iran-used-starlink-in-attacks-on-us-forces",
+        "publishedAt": "2026-11-29T18:50:21.000Z",
+        "retrievedAt": "2026-11-29T20:13:01.456Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“This story is patently false,” the company wrote on X.",
+          "“The exhibition presents devastation in Gaza without mentioning Hamas,” the Israeli …"
+        ],
+        "figures": [],
+        "wordsRead": 213
+      },
+      {
+        "n": "Middle East Eye",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "SpaceX says WaPo report on Iran using Starlink to attack US is false",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false",
+        "publishedAt": "2026-11-29T17:22:18.000Z",
+        "retrievedAt": "2026-11-29T20:13:04.122Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "SpaceX said on Sunday that the Washington Post report on Iran using Starlink satellite internet services in …"
+        ],
+        "figures": [],
+        "wordsRead": 170
+      },
+      {
+        "n": "Arab News",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is ‘patently false’",
+        "u": "https://www.arabnews.com/middle-east/spacex-says-washington-post-reporting-iran-used-starlink-to-attacks-us-forces-is-patently-false-3014517",
+        "publishedAt": "2026-11-29T17:53:25.000Z",
+        "retrievedAt": "2026-11-29T20:13:05.469Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The US Defense ‌Department said in a statement to Reuters that it “is not aware ‌of the report to the (office of the defense secretary) pertaining to this subject.”",
+          "Because it never happened,” the …"
+        ],
+        "figures": [],
+        "wordsRead": 345
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+        "publishedAt": "2026-11-29T18:18:19.000Z",
+        "retrievedAt": "2026-11-29T20:13:09.431Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 1,
+            "headline": "SpaceX says WaPo report on Iran using Starlink to attack US is false",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spacex-says-wapo-report-iran-using-starlink-attack-us-false"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "JNS",
+            "outletId": "jns",
+            "lean": "right",
+            "country": "IL",
+            "evidenceIndex": 0,
+            "headline": "SpaceX denies Iran used Starlink in attacks on US forces",
+            "url": "https://www.jns.org/news/u-s-news/spacex-denies-iran-used-starlink-in-attacks-on-us-forces"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "Arab News",
+        "outletId": "arabnews",
+        "lean": "varies",
+        "country": "SA",
+        "evidenceIndex": 2,
+        "headline": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is ‘patently false’",
+        "url": "https://www.arabnews.com/middle-east/spacex-says-washington-post-reporting-iran-used-starlink-to-attacks-us-forces-is-patently-false-3014517",
+        "reason": "lean \"varies\" is not a left-right position"
+      },
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 3,
+        "headline": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Starlink",
+        "SpaceX",
+        "Iran",
+        "Washington Post",
+        "Elon Musk",
+        "WaPo"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Starlink",
+            "SpaceX",
+            "Iran",
+            "Washington Post",
+            "Elon Musk",
+            "WaPo"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "ce4jcek",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-11-28T14:23:34.000Z",
+    "lastSeen": "2026-11-29T15:30:13.000Z",
+    "outletCount": 4,
+    "outlets": [
+      "BBC News",
+      "Euronews",
+      "JNS",
+      "Al Jazeera"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 4 outlets",
+    "clustering": {
+      "min": 0.37912322263223575,
+      "max": 0.6746429233483883,
+      "pairs": 6,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -894,7 +2352,7 @@
         "t": "Argentina's bid to stop Falklands oil drilling rejected",
         "u": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-11-28T18:01:05.000Z",
-        "retrievedAt": "2026-11-28T19:46:18.347Z",
+        "retrievedAt": "2026-11-29T20:12:17.451Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "After the ruling, Argentina's President Javier Milei said \"this decision is not the final word\" and declared \"the Falkland Islands are Argentine\".",
@@ -914,7 +2372,7 @@
         "t": "Argentina loses bid to halt oil drilling off Falkland Islands",
         "u": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands",
         "publishedAt": "2026-11-28T14:23:34.000Z",
-        "retrievedAt": "2026-11-28T19:46:46.397Z",
+        "retrievedAt": "2026-11-29T20:12:45.109Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "The Hamburg-based tribunal voted 18-3 against Argentina’s request to suspend operations at the $2.1 billion (€1.8 billion) Sea Lion offshore oil project.",
@@ -933,41 +2391,40 @@
         "wordsRead": 443
       },
       {
+        "n": "JNS",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "International tribunal rejects Argentina’s bid to halt Israeli-led oil project near the Falklands",
+        "u": "https://www.jns.org/news/world/international-tribunal-rejects-argentinas-bid-to-halt-israeli-led-oil-project-near-the-falklands",
+        "publishedAt": "2026-11-29T13:53:50.000Z",
+        "retrievedAt": "2026-11-29T20:13:01.456Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“The exhibition presents devastation in Gaza without mentioning Hamas,” the Israeli envoy wrote to the global body in a letter he …"
+        ],
+        "figures": [
+          {
+            "value": "$2.1 billion",
+            "context": "whose first development phase is expected to cost $2.1 billion. The tribunal, based in Hamburg, Germany, found t"
+          }
+        ],
+        "wordsRead": 219
+      },
+      {
         "n": "Al Jazeera",
         "b": "varies",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-        "u": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-        "publishedAt": "2026-11-28T13:24:24.000Z",
-        "retrievedAt": "2026-11-28T19:47:05.356Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“This decision is not the final word,” Milei said in a statement, noting that Argentina will continue to “assert its rights through all diplomatic, legal and administrative channels at its …",
-          "The UK government’s chief legal adviser, Ellie Reeves, told the judges in a two-day hearing earlier this month that the order sought by Argentina “would prevent the people of the …"
-        ],
-        "figures": [],
-        "wordsRead": 629
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands",
-        "u": "https://www.arabnews.com/world/argentina-loses-bid-to-halt-oil-drilling-at-nearby-uk-held-falkland-islands-3014379",
-        "publishedAt": "2026-11-28T13:31:35.000Z",
-        "retrievedAt": "2026-11-28T19:47:08.065Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The UK has said drilling at the field about 220 kilometers (140 miles) north of the islands won’t commence until March 2027 …"
-        ],
-        "figures": [],
-        "wordsRead": 225
+        "t": "Argentina loses bid to stop Falkland oil drilling",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+        "publishedAt": "2026-11-29T15:30:13.000Z",
+        "retrievedAt": "2026-11-29T20:13:02.782Z",
+        "read": "headline and feed excerpt"
       }
     ],
     "views": [
@@ -1007,15 +2464,24 @@
       {
         "side": "right",
         "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "JNS",
+            "outletId": "jns",
+            "lean": "right",
+            "country": "IL",
+            "evidenceIndex": 2,
+            "headline": "International tribunal rejects Argentina’s bid to halt Israeli-led oil project near the Falklands",
+            "url": "https://www.jns.org/news/world/international-tribunal-rejects-argentinas-bid-to-halt-israeli-led-oil-project-near-the-falklands"
+          }
+        ],
+        "status": "sourced",
         "text": null
       }
     ],
     "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "coverage sits on one side only (centre)"
+      "applies": true,
+      "name": "left-right"
     },
     "offAxis": [
       {
@@ -1023,19 +2489,9 @@
         "outletId": "aljazeera",
         "lean": "varies",
         "country": "QA",
-        "evidenceIndex": 2,
-        "headline": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-        "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
         "evidenceIndex": 3,
-        "headline": "Argentina loses bid to halt oil drilling at nearby UK-held Falkland Islands",
-        "url": "https://www.arabnews.com/world/argentina-loses-bid-to-halt-oil-drilling-at-nearby-uk-held-falkland-islands-3014379",
+        "headline": "Argentina loses bid to stop Falkland oil drilling",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
@@ -1044,10 +2500,10 @@
       "terms": [
         "Argentina",
         "Falklands",
-        "UK-held Falkland Islands",
         "Falkland Islands",
+        "International",
         "Argentina's",
-        "Court"
+        "Israeli-led"
       ],
       "attempts": [
         {
@@ -1133,101 +2589,58 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c18cdtz4",
+    "id": "cuqs9uy",
     "regions": [
-      "Europe",
       "Global"
     ],
     "regionEvidence": {
       "scores": {
         "Canada": 1,
         "India": 0,
-        "Europe": 4
+        "Europe": 0
       },
       "matched": {
         "Canada": [
           "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "ukraine",
-          "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-11-26T22:06:20.000Z",
-    "lastSeen": "2026-11-28T13:19:17.000Z",
-    "outletCount": 3,
+    "firstSeen": "2026-11-29T13:53:31.000Z",
+    "lastSeen": "2026-11-29T19:32:45.000Z",
+    "outletCount": 4,
     "outlets": [
-      "BBC News",
       "Fox News",
-      "Globe and Mail"
+      "Globe and Mail",
+      "Al Jazeera",
+      "South China Morning Post"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
+    "tierBasis": "reported independently by 4 outlets",
     "clustering": {
-      "min": 0.3878043676674421,
-      "max": 0.4905335477915668,
+      "min": 0.3602839620532863,
+      "max": 0.6649262375226325,
       "pairs": 3,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-        "u": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-27T18:00:40.000Z",
-        "retrievedAt": "2026-11-28T19:46:18.347Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"Of course it's up to the president of the United States, but... it's strange,\" Zelensky said, speaking in English.",
-          "On Thursday, Trump posted on his Truth Social platform that at his own summit with Putin in China last week he had urged Russia to \"pull back all military aggression …",
-          "He accepted that such strikes were \"very dangerous\" but said Ukraine's forces \"never attack\" without co-ordinating with its partners."
-        ],
-        "figures": [],
-        "wordsRead": 889
-      },
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-        "u": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-26T22:06:20.000Z",
-        "retrievedAt": "2026-11-28T19:46:18.347Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"Of course it's up to the President of …"
-        ],
-        "figures": [],
-        "wordsRead": 89
-      },
-      {
         "n": "Fox News",
         "b": "right",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-        "u": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer",
-        "publishedAt": "2026-11-28T13:19:17.000Z",
-        "retrievedAt": "2026-11-28T19:46:24.370Z",
+        "t": "Netanyahu's push for unity government collapses in Israel",
+        "u": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel",
+        "publishedAt": "2026-11-29T17:22:39.000Z",
+        "retrievedAt": "2026-11-29T20:12:23.292Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"They're gonna end up with a little bit different shaped Ukraine,\" Trump told Ross Douthat of CBS' \"60 Minutes.\"",
-          "\"It's a pity they made a focus on the Middle East and they helped them more, but it's their choice,\" he said.",
-          "\"It's not about Russia or not Russia,\" he added."
+          "Netanyahu initially pitched the power-sharing agreement on Saturday, writing on social media that he believes he should lead the Israeli government as head of the largest party, but said that …",
+          "Israeli Prime Minister Benjamin …"
         ],
         "figures": [],
-        "wordsRead": 619
+        "wordsRead": 352
       },
       {
         "n": "Globe and Mail",
@@ -1236,18 +2649,44 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Zelensky likens Trump calling Putin a ‘friend’ to friendship with Hitler during WWII",
-        "u": "https://www.theglobeandmail.com/world/article-zelensky-trump-putin-friend-remark-hitler/",
-        "publishedAt": "2026-11-27T11:59:48.000Z",
-        "retrievedAt": "2026-11-28T19:46:31.579Z",
+        "t": "Israel’s opposition leader Eisenkot plays down unity government option after Netanyahu meeting",
+        "u": "https://www.theglobeandmail.com/world/article-netanyahu-opposition-leader-eisenkot-hold-talks-on-forming-israeli/",
+        "publishedAt": "2026-11-29T13:53:31.000Z",
+        "retrievedAt": "2026-11-29T20:12:29.985Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "The Ukrainian president described Trump calling Putin “my friend” at a recent summit in China as “strange” because the Russian leader is “an aggressor and a killer.”",
-          "Zelensky said in an interview with the BBC broadcast Friday that he wants the U.S. to apply more pressure on Putin to stop his invasion of Ukraine, which began almost …",
-          "Russia launched close to 300 aerial attacks a week …"
+          "“The discussion was businesslike, with both sides seeking to bridge the substantial differences between them,” Netanyahu and Eisenkot said in a joint statement, without elaborating.",
+          "“The two discussed efforts to form a government and the negotiations between their parties’ teams, which are still underway,” Eisenkot’s party said in a statement.",
+          "“Every additional day, every additional hour and every additional minute that Netanyahu remains …"
         ],
         "figures": [],
-        "wordsRead": 670
+        "wordsRead": 632
+      },
+      {
+        "n": "Al Jazeera",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Where things stand after Eisenkot-Netanyahu coalition talks",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+        "publishedAt": "2026-11-29T19:32:45.000Z",
+        "retrievedAt": "2026-11-29T20:13:02.782Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+        "u": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+        "publishedAt": "2026-11-29T19:20:02.000Z",
+        "retrievedAt": "2026-11-29T20:13:09.431Z",
+        "read": "headline and feed excerpt"
       }
     ],
     "views": [
@@ -1263,31 +2702,13 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-            "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-            "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "outlet": "Globe and Mail",
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 3,
-            "headline": "Zelensky likens Trump calling Putin a ‘friend’ to friendship with Hitler during WWII",
-            "url": "https://www.theglobeandmail.com/world/article-zelensky-trump-putin-friend-remark-hitler/"
+            "evidenceIndex": 1,
+            "headline": "Israel’s opposition leader Eisenkot plays down unity government option after Netanyahu meeting",
+            "url": "https://www.theglobeandmail.com/world/article-netanyahu-opposition-leader-eisenkot-hold-talks-on-forming-israeli/"
           }
         ],
         "status": "sourced",
@@ -1302,903 +2723,9 @@
             "outletId": "foxnews",
             "lean": "right",
             "country": "US",
-            "evidenceIndex": 2,
-            "headline": "Zelenskyy compares Putin to Hitler as Trump pushes to end Ukraine war: 'He's an aggressor and a killer'",
-            "url": "https://www.foxnews.com/world/zelenskyy-compares-putin-hitler-trump-pushes-end-ukraine-war-aggressor-killer"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Zelensky",
-        "Trump-Putin",
-        "Hitler",
-        "Putin",
-        "Trump",
-        "Zelenskyy"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": true,
-          "found": [],
-          "terms": [
-            "Zelensky",
-            "Trump-Putin",
-            "Hitler",
-            "Putin",
-            "Trump",
-            "Zelenskyy"
-          ]
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c13t3zoq",
-    "regions": [
-      "Europe",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 4
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "serbia",
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-11-28T14:57:51.000Z",
-    "lastSeen": "2026-11-28T17:40:30.000Z",
-    "outletCount": 3,
-    "outlets": [
-      "Globe and Mail",
-      "Politico Europe",
-      "Al Jazeera"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
-    "clustering": {
-      "min": 0.38321369109764625,
-      "max": 0.47885615208810617,
-      "pairs": 2,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Anti-government protests in Albania turn violent",
-        "u": "https://www.theglobeandmail.com/world/article-albania-anti-government-protests-tirana/",
-        "publishedAt": "2026-11-28T17:40:30.000Z",
-        "retrievedAt": "2026-11-28T19:46:31.579Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“Everyone is angry at Rama,” said Gea Alibeaj, 26, a corporate lawyer.",
-          "He said that at least 500 protesters have been arrested in Tirana by the police since May “even though they were not violent.”",
-          "Gentian Sejrani, a human rights lawyer who was taking part in the Saturday protest, said: “I just want the prime minister to resign.”"
-        ],
-        "figures": [],
-        "wordsRead": 604
-      },
-      {
-        "n": "Politico Europe",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Albania’s Independence Day rocked by violent protests over corruption",
-        "u": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-        "publishedAt": "2026-11-28T17:23:47.000Z",
-        "retrievedAt": "2026-11-28T19:46:47.875Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“This year, 2026, was an amazing year for Albania, but 2027 can be the year of Albania,” Kos said.",
-          "“I know when I see the protests, and when I say the protests, I’m really against the violent …"
-        ],
-        "figures": [],
-        "wordsRead": 370
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Violence erupts at anti-government protests in Albania",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-        "publishedAt": "2026-11-28T14:57:51.000Z",
-        "retrievedAt": "2026-11-28T19:47:05.356Z",
-        "read": "headline and feed excerpt"
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
             "evidenceIndex": 0,
-            "headline": "Anti-government protests in Albania turn violent",
-            "url": "https://www.theglobeandmail.com/world/article-albania-anti-government-protests-tirana/"
-          },
-          {
-            "outlet": "Politico Europe",
-            "outletId": "politico-eu",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 1,
-            "headline": "Albania’s Independence Day rocked by violent protests over corruption",
-            "url": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "coverage sits on one side only (centre)"
-    },
-    "offAxis": [
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 2,
-        "headline": "Violence erupts at anti-government protests in Albania",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Albania",
-        "Independence Day",
-        "Anti-government",
-        "Violence"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "coknrqk",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-11-28T11:07:35.000Z",
-    "lastSeen": "2026-11-28T18:42:38.000Z",
-    "outletCount": 7,
-    "outlets": [
-      "NPR",
-      "BBC News",
-      "Washington Examiner",
-      "Fox News",
-      "Globe and Mail",
-      "Arab News",
-      "South China Morning Post"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 7 outlets",
-    "clustering": {
-      "min": 0.3755760792505615,
-      "max": 0.9568294688829014,
-      "pairs": 17,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "NPR",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-        "u": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-        "publishedAt": "2026-11-28T11:32:37.000Z",
-        "retrievedAt": "2026-11-28T19:46:16.892Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-        "u": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T14:10:01.000Z",
-        "retrievedAt": "2026-11-28T19:46:18.347Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Posting on X, Abdul Mateen Qani said that according to initial investigations, the blast was caused by \"negligence and carelessness\" at an …"
-        ],
-        "figures": [],
-        "wordsRead": 228
-      },
-      {
-        "n": "Washington Examiner",
-        "b": "lean_right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-        "u": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/",
-        "publishedAt": "2026-11-28T18:42:38.000Z",
-        "retrievedAt": "2026-11-28T19:46:23.052Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "KABUL, Afghanistan (AP) — An explosion at a primary …"
-        ],
-        "figures": [],
-        "wordsRead": 97
-      },
-      {
-        "n": "Fox News",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital",
-        "u": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
-        "publishedAt": "2026-11-28T15:25:06.000Z",
-        "retrievedAt": "2026-11-28T19:46:24.370Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "An explosion at a school in northeast Afghanistan has killed at least 10 people and injured 110 more, according to a spokesperson for the Taliban's Interior Ministry and …"
-        ],
-        "figures": [],
-        "wordsRead": 287
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Explosion at school in eastern Afghanistan kills 10 and wounds 110, mostly children",
-        "u": "https://www.theglobeandmail.com/world/article-explosion-at-school-in-eastern-afghanistan-kills-10-and-wounds-110/",
-        "publishedAt": "2026-11-28T13:42:43.000Z",
-        "retrievedAt": "2026-11-28T19:46:31.579Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“I ran straight into the dust, our own children were there,” he said.",
-          "“Pieces of wood and human flesh were flying everywhere,” he said from his son’s bedside in a hospital, adding that he ran toward the school.",
-          "“UNICEF is devastated by reports of an explosion near a school in Kunar province, Afghanistan, that has claimed …"
-        ],
-        "figures": [],
-        "wordsRead": 569
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-        "u": "https://www.arabnews.com/world/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110-3014390",
-        "publishedAt": "2026-11-28T15:00:05.000Z",
-        "retrievedAt": "2026-11-28T19:47:08.065Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“I ran straight into the dust, our own children were there,” he said.",
-          "“Pieces of wood and human flesh were flying everywhere,” said Sulaiman, adding that he ran toward the school.",
-          "KABUL: An explosion at a primary and middle school in the …"
-        ],
-        "figures": [],
-        "wordsRead": 422
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Afghanistan school explosion kills 7 pupils, over 90 injured",
-        "u": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
-        "publishedAt": "2026-11-28T11:07:35.000Z",
-        "retrievedAt": "2026-11-28T19:47:11.701Z",
-        "read": "headline and feed excerpt"
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "NPR",
-            "outletId": "npr",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-            "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-            "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 4,
-            "headline": "Explosion at school in eastern Afghanistan kills 10 and wounds 110, mostly children",
-            "url": "https://www.theglobeandmail.com/world/article-explosion-at-school-in-eastern-afghanistan-kills-10-and-wounds-110/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "Washington Examiner",
-            "outletId": "washexaminer",
-            "lean": "lean_right",
-            "country": "US",
-            "evidenceIndex": 2,
-            "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-            "url": "https://www.washingtonexaminer.com/news/world/4816936/afghanistan-middle-school-explosion/"
-          },
-          {
-            "outlet": "Fox News",
-            "outletId": "foxnews",
-            "lean": "right",
-            "country": "US",
-            "evidenceIndex": 3,
-            "headline": "Explosion near Afghan school kills at least 10, injures 110 as children rushed to hospital",
-            "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 5,
-        "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-        "url": "https://www.arabnews.com/world/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110-3014390",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 6,
-        "headline": "Afghanistan school explosion kills 7 pupils, over 90 injured",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Afghanistan",
-        "Explosion",
-        "Afghan"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": true,
-          "found": [],
-          "terms": [
-            "Afghanistan",
-            "Explosion",
-            "Afghan"
-          ]
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cgq9l7y",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-11-28T16:21:19.000Z",
-    "lastSeen": "2026-11-28T18:59:47.000Z",
-    "outletCount": 6,
-    "outlets": [
-      "Haaretz",
-      "JNS",
-      "Al Jazeera",
-      "Middle East Eye",
-      "Arab News",
-      "South China Morning Post"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 6 outlets",
-    "clustering": {
-      "min": 0.36677201888937816,
-      "max": 0.6718369589699219,
-      "pairs": 9,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Haaretz",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Netanyahu offers Eisenkot first turn as prime minister in rotational deal",
-        "u": "https://www.haaretz.com/israel-news/2026-11-28/ty-article/.premium/netanyahu-proposes-rotational-agreement-with-eisenkot-serving-first-as-pm/000001a2-22ef-d809-adef-6befad4f0000",
-        "publishedAt": "2026-11-28T16:21:19.000Z",
-        "retrievedAt": "2026-11-28T19:47:01.159Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "JNS",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Netanyahu offers Eisenkot first turn as prime minister in unity government",
-        "u": "https://www.jns.org/news/israel-news/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-unity-government",
-        "publishedAt": "2026-11-28T18:59:47.000Z",
-        "retrievedAt": "2026-11-28T19:47:03.902Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“Naturally,” Netanyahu wrote in a Hebrew-language post on X, “I should lead the unity government, or at least be first in the rotation,” meaning because his Likud faction won the …",
-          "“But given the gravity of the existential danger and the possibility that a government will be formed that lacks the ability to confront it, my responsibility as a leader requires …",
-          "“But everyone needs to be clear: This is just a ploy,” Liberman wrote in a statement."
-        ],
-        "figures": [],
-        "wordsRead": 2061
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-        "u": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-        "publishedAt": "2026-11-28T18:48:52.000Z",
-        "retrievedAt": "2026-11-28T19:47:05.356Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“If Likud is ready for genuine unity, I am prepared to see how serious it is over the next 24 hours,” Eisenkot said in a statement on Saturday.",
-          "“Given the gravity of the existential danger and the possibility that a government will be formed that lacks the ability to confront it, my responsibility as a …"
-        ],
-        "figures": [],
-        "wordsRead": 550
-      },
-      {
-        "n": "Middle East Eye",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Netanyahu says he is willing to let Eisenkot serve as prime minister first in proposed rotation",
-        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-says-he-willing-let-eisenkot-serve-prime-minister-first",
-        "publishedAt": "2026-11-28T17:17:02.000Z",
-        "retrievedAt": "2026-11-28T19:47:06.713Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Israel's Prime Minister Benjamin …"
-        ],
-        "figures": [],
-        "wordsRead": 49
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Netanyahu offers to rotate Israeli premiership with Eisenkot",
-        "u": "https://www.arabnews.com/middle-east/netanyahu-offers-to-rotate-israeli-premiership-with-eisenkot-3014401",
-        "publishedAt": "2026-11-28T17:27:37.000Z",
-        "retrievedAt": "2026-11-28T19:47:08.065Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Proposing a unity government in a social media post, Netanyahu said “my responsibility as a leader requires me to set everything aside... and agree that Gadi Eisenkot will serve first …",
-          "“Likud... has been unwilling to compromise and, over …"
-        ],
-        "figures": [],
-        "wordsRead": 398
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
-        "u": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
-        "publishedAt": "2026-11-28T17:33:20.000Z",
-        "retrievedAt": "2026-11-28T19:47:11.701Z",
-        "read": "headline and feed excerpt"
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
-            "evidenceIndex": 0,
-            "headline": "Netanyahu offers Eisenkot first turn as prime minister in rotational deal",
-            "url": "https://www.haaretz.com/israel-news/2026-11-28/ty-article/.premium/netanyahu-proposes-rotational-agreement-with-eisenkot-serving-first-as-pm/000001a2-22ef-d809-adef-6befad4f0000"
-          },
-          {
-            "outlet": "Middle East Eye",
-            "outletId": "middleeasteye",
-            "lean": "left",
-            "country": "UK",
-            "evidenceIndex": 3,
-            "headline": "Netanyahu says he is willing to let Eisenkot serve as prime minister first in proposed rotation",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-says-he-willing-let-eisenkot-serve-prime-minister-first"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "JNS",
-            "outletId": "jns",
-            "lean": "right",
-            "country": "IL",
-            "evidenceIndex": 1,
-            "headline": "Netanyahu offers Eisenkot first turn as prime minister in unity government",
-            "url": "https://www.jns.org/news/israel-news/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-unity-government"
+            "headline": "Netanyahu's push for unity government collapses in Israel",
+            "url": "https://www.foxnews.com/world/netanyahu-push-unity-government-collapses-israel"
           }
         ],
         "status": "sourced",
@@ -2216,18 +2743,8 @@
         "lean": "varies",
         "country": "QA",
         "evidenceIndex": 2,
-        "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-        "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 4,
-        "headline": "Netanyahu offers to rotate Israeli premiership with Eisenkot",
-        "url": "https://www.arabnews.com/middle-east/netanyahu-offers-to-rotate-israeli-premiership-with-eisenkot-3014401",
+        "headline": "Where things stand after Eisenkot-Netanyahu coalition talks",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
         "reason": "lean \"varies\" is not a left-right position"
       },
       {
@@ -2235,27 +2752,36 @@
         "outletId": "scmp",
         "lean": "varies",
         "country": "HK",
-        "evidenceIndex": 5,
-        "headline": "Netanyahu offers to rotate Israel PM role with Eisenkot, let rival go first",
-        "url": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
+        "evidenceIndex": 3,
+        "headline": "Israel’s Eisenkot plays down unity government option after meeting Netanyahu",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
+        "Israel",
         "Netanyahu",
         "Eisenkot",
-        "Israeli",
-        "Gadi Eisenkot",
-        "Israel PM"
+        "Eisenkot-Netanyahu",
+        "Netanyahu's",
+        "Where"
       ],
       "attempts": [
         {
           "source": "federal-register",
           "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Israel",
+            "Netanyahu",
+            "Eisenkot",
+            "Eisenkot-Netanyahu",
+            "Netanyahu's",
+            "Where"
+          ]
         },
         {
           "source": "csis-canada",
@@ -2334,7 +2860,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1lhwy39",
+    "id": "c1joksb",
     "regions": [
       "Global"
     ],
@@ -2350,8 +2876,8 @@
         ]
       }
     },
-    "firstSeen": "2026-11-28T14:19:31.000Z",
-    "lastSeen": "2026-11-28T17:29:28.000Z",
+    "firstSeen": "2026-11-28T16:53:20.000Z",
+    "lastSeen": "2026-11-29T17:32:53.000Z",
     "outletCount": 4,
     "outlets": [
       "BBC News",
@@ -2362,9 +2888,9 @@
     "tier": "multi",
     "tierBasis": "reported independently by 4 outlets",
     "clustering": {
-      "min": 0.4027899601229811,
-      "max": 0.5881301976293621,
-      "pairs": 6,
+      "min": 0.37011397734926016,
+      "max": 0.4313543572674437,
+      "pairs": 3,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -2378,7 +2904,7 @@
         "t": "Dozens killed in Myanmar military strikes on wedding venue and school",
         "u": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
         "publishedAt": "2026-11-28T16:53:20.000Z",
-        "retrievedAt": "2026-11-28T19:46:18.347Z",
+        "retrievedAt": "2026-11-29T20:12:17.451Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "Rescuers said at least 21 were confirmed dead, and at least 35 others injured, at the wedding site in Moe Bye village, in the country's southern Shan state, on Saturday …"
@@ -2393,30 +2919,17 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Dozens reported killed in series of Myanmar air attacks",
-        "u": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-        "publishedAt": "2026-11-28T17:29:28.000Z",
-        "retrievedAt": "2026-11-28T19:47:05.356Z",
+        "t": "Myanmar air raids kill at least 70 civilians, including children",
+        "u": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+        "publishedAt": "2026-11-29T17:32:53.000Z",
+        "retrievedAt": "2026-11-29T20:13:02.782Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "At least 30 people have been killed in two separate air attacks by the Myanmar military, according to witnesses and rescue officials.",
-          "A strike on a wedding venue in Moe Bye district in the northeast on Saturday killed 21 people, including five …"
+          "Local officials said 21 civilians, including children, were killed on Saturday when a fighter jet targeted a wedding venue in Le Kyi Lone village in Shan State.",
+          "Teachers and children were among 20 civilians killed …"
         ],
         "figures": [],
-        "wordsRead": 420
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-        "publishedAt": "2026-11-28T15:59:08.000Z",
-        "retrievedAt": "2026-11-28T19:47:05.356Z",
-        "read": "headline and feed excerpt"
+        "wordsRead": 359
       },
       {
         "n": "Arab News",
@@ -2425,11 +2938,17 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Airstrike on Myanmar wedding venue kills around 20: witnesses",
-        "u": "https://www.arabnews.com/world/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-3014386",
-        "publishedAt": "2026-11-28T14:19:31.000Z",
-        "retrievedAt": "2026-11-28T19:47:08.065Z",
-        "read": "headline and feed excerpt"
+        "t": "Death toll from Myanmar weekend airstrikes rises to 50",
+        "u": "https://www.arabnews.com/world/death-toll-from-myanmar-weekend-airstrikes-rises-to-50-3014489",
+        "publishedAt": "2026-11-29T11:44:58.000Z",
+        "retrievedAt": "2026-11-29T20:13:05.469Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The Saturday attacks followed one on Thursday in Magway region that the self-declared “National Unity Government” in exile said killed 20 civilians and nine members of the anti-military People’s Defense …",
+          "The bomb “landed directly on that house,” she said."
+        ],
+        "figures": [],
+        "wordsRead": 424
       },
       {
         "n": "South China Morning Post",
@@ -2438,10 +2957,10 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
-        "u": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
-        "publishedAt": "2026-11-28T15:25:22.000Z",
-        "retrievedAt": "2026-11-28T19:47:11.701Z",
+        "t": "50 dead following Myanmar weekend air strikes on wedding venue, market",
+        "u": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
+        "publishedAt": "2026-11-29T11:38:09.000Z",
+        "retrievedAt": "2026-11-29T20:13:09.431Z",
         "read": "headline and feed excerpt"
       }
     ],
@@ -2481,7 +3000,7 @@
     "axis": {
       "applies": false,
       "name": null,
-      "reason": "only 1 of 5 items come from outlets placed on the left-right axis"
+      "reason": "only 1 of 4 items come from outlets placed on the left-right axis"
     },
     "offAxis": [
       {
@@ -2490,18 +3009,8 @@
         "lean": "varies",
         "country": "QA",
         "evidenceIndex": 1,
-        "headline": "Dozens reported killed in series of Myanmar air attacks",
-        "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 2,
-        "headline": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+        "headline": "Myanmar air raids kill at least 70 civilians, including children",
+        "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
         "reason": "lean \"varies\" is not a left-right position"
       },
       {
@@ -2509,9 +3018,9 @@
         "outletId": "arabnews",
         "lean": "varies",
         "country": "SA",
-        "evidenceIndex": 3,
-        "headline": "Airstrike on Myanmar wedding venue kills around 20: witnesses",
-        "url": "https://www.arabnews.com/world/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-3014386",
+        "evidenceIndex": 2,
+        "headline": "Death toll from Myanmar weekend airstrikes rises to 50",
+        "url": "https://www.arabnews.com/world/death-toll-from-myanmar-weekend-airstrikes-rises-to-50-3014489",
         "reason": "lean \"varies\" is not a left-right position"
       },
       {
@@ -2519,9 +3028,9 @@
         "outletId": "scmp",
         "lean": "varies",
         "country": "HK",
-        "evidenceIndex": 4,
-        "headline": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
-        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
+        "evidenceIndex": 3,
+        "headline": "50 dead following Myanmar weekend air strikes on wedding venue, market",
+        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
@@ -2530,8 +3039,7 @@
       "terms": [
         "Myanmar",
         "Dozens",
-        "Airstrike",
-        "Video"
+        "Death"
       ],
       "attempts": [
         {
@@ -2617,7 +3125,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1k3ddiu",
+    "id": "c1gis7ov",
     "regions": [
       "Global"
     ],
@@ -2636,366 +3144,37 @@
         ]
       }
     },
-    "firstSeen": "2026-11-26T14:47:58.000Z",
-    "lastSeen": "2026-11-28T18:11:12.000Z",
+    "firstSeen": "2026-11-28T11:32:37.000Z",
+    "lastSeen": "2026-11-28T15:25:06.000Z",
     "outletCount": 4,
     "outlets": [
-      "Guardian US",
-      "Globe and Mail",
-      "Euronews",
-      "Arab News"
+      "NPR",
+      "BBC News",
+      "Fox News",
+      "Globe and Mail"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 4 outlets",
     "clustering": {
-      "min": 0.37303308320546946,
-      "max": 0.49680285339787955,
-      "pairs": 8,
+      "min": 0.3600432715163161,
+      "max": 0.8308311624100168,
+      "pairs": 6,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "Guardian US",
+        "n": "NPR",
         "b": "lean_left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
-        "u": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-        "publishedAt": "2026-11-28T15:20:13.000Z",
-        "retrievedAt": "2026-11-28T19:46:14.844Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The band’s performance was two years in the making after spending 18 months fundraising, including “lots of selling of fruit and various products”, the band’s director, Lafe Cook, told CNN.",
-          "The National Weather Service …"
-        ],
-        "figures": [
-          {
-            "value": "$800,000",
-            "context": "night, they announced that they raised more than $800,000 to cover the added costs of extending their stay."
-          }
-        ],
-        "wordsRead": 345
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Macy’s 100th Thanksgiving Day parade gets a do-over after storm forced postponement",
-        "u": "https://www.theglobeandmail.com/world/article-macys-100th-thanksgiving-day-parade-begins-after-storm-forced/",
-        "publishedAt": "2026-11-28T14:14:40.000Z",
-        "retrievedAt": "2026-11-28T19:46:31.579Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Macy’s milestone 100th Thanksgiving Day parade got a do-over, long after most of the turkey leftovers have been repurposed into sandwiches.",
-          "The parade stepped off Saturday morning with the same balloons and floats, 1,000 clowns and most of the original celebrities – plus the addition of LL Cool J and Gloria …",
-          "The crisp, dry fall day was worth …"
-        ],
-        "figures": [],
-        "wordsRead": 595
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Macy’s Thanksgiving Day Parade postponed to Saturday because of bad weather",
-        "u": "https://www.theglobeandmail.com/world/article-macys-thanksgiving-day-parade-postponed-weather/",
-        "publishedAt": "2026-11-26T14:47:58.000Z",
-        "retrievedAt": "2026-11-28T19:46:31.579Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The annual parade, originally scheduled for Thursday, has been moved “out of an abundance of caution” and following consultation with city officials about the severe weather, Macy’s said in a …",
-          "“Our team is now working through the complex operational logistics required to bring the Parade to life on Saturday, and we will share additional details as they are finalized,” the …",
-          "“It’s been his lifelong wish to go to New York and see all the …"
-        ],
-        "figures": [],
-        "wordsRead": 760
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Macy's Thanksgiving Day Parade postponed for first time in 100 years",
-        "u": "https://www.theglobeandmail.com/world/video-macys-thanksgiving-day-parade-postponed-for-first-time-in-100-years/",
-        "publishedAt": "2026-11-26T14:59:02.000Z",
-        "retrievedAt": "2026-11-28T19:46:31.579Z",
+        "t": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+        "u": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+        "publishedAt": "2026-11-28T11:32:37.000Z",
+        "retrievedAt": "2026-11-29T20:12:16.136Z",
         "read": "headline and feed excerpt"
       },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "New York City: Macy’s 100th Thanksgiving Day Parade takes place after historic weather delay",
-        "u": "https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay",
-        "publishedAt": "2026-11-28T15:48:12.000Z",
-        "retrievedAt": "2026-11-28T19:46:46.397Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"The safety of our participants and spectators is our top priority,\" Macy’s said in a statement on Wednesday.",
-          "A marching band from Hawaii raised more than $700,000 (€605,000) to extend its stay in New York, according to the Associated Press.",
-          "Heavy rain and strong winds forced organisers to postpone the iconic New York parade for the first time in its history, disrupting preparations for …"
-        ],
-        "figures": [],
-        "wordsRead": 648
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-        "u": "https://www.arabnews.com/offbeat/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns-3014412",
-        "publishedAt": "2026-11-28T18:11:12.000Z",
-        "retrievedAt": "2026-11-28T19:47:08.065Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“I’m pleased to say that we will deliver the 100th Macy’s Thanksgiving Day Parade that we’ve been planning for the last couple of years,” Will Coss, vice president and executive …",
-          "Macy’s milestone 100th Thanksgiving Day parade got a do-over, long after most of the turkey leftovers have been …"
-        ],
-        "figures": [],
-        "wordsRead": 491
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Guardian US",
-            "outletId": "guardian-us",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
-            "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "Macy’s 100th Thanksgiving Day parade gets a do-over after storm forced postponement",
-            "url": "https://www.theglobeandmail.com/world/article-macys-100th-thanksgiving-day-parade-begins-after-storm-forced/"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 2,
-            "headline": "Macy’s Thanksgiving Day Parade postponed to Saturday because of bad weather",
-            "url": "https://www.theglobeandmail.com/world/article-macys-thanksgiving-day-parade-postponed-weather/"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 3,
-            "headline": "Macy's Thanksgiving Day Parade postponed for first time in 100 years",
-            "url": "https://www.theglobeandmail.com/world/video-macys-thanksgiving-day-parade-postponed-for-first-time-in-100-years/"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 4,
-            "headline": "New York City: Macy’s 100th Thanksgiving Day Parade takes place after historic weather delay",
-            "url": "https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 5,
-        "headline": "Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-        "url": "https://www.arabnews.com/offbeat/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns-3014412",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Macy",
-        "Thanksgiving Day",
-        "Thanksgiving Day Parade",
-        "Macy's Thanksgiving Day Parade",
-        "Postponed Macy",
-        "New York City"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": true,
-          "found": [],
-          "terms": [
-            "Macy",
-            "Thanksgiving Day",
-            "Thanksgiving Day Parade",
-            "Macy's Thanksgiving Day Parade",
-            "Postponed Macy",
-            "New York City"
-          ]
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cx394jb",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-11-27T23:58:41.000Z",
-    "lastSeen": "2026-11-28T18:12:48.000Z",
-    "outletCount": 4,
-    "outlets": [
-      "BBC News",
-      "Globe and Mail",
-      "Haaretz",
-      "Middle East Eye"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
-    "clustering": {
-      "min": 0.39368616914522386,
-      "max": 0.7077158487061446,
-      "pairs": 7,
-      "prunedForCohesion": 0
-    },
-    "sources": [
       {
         "n": "BBC News",
         "b": "centre",
@@ -3003,18 +3182,34 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "u": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-11-28T10:34:58.000Z",
-        "retrievedAt": "2026-11-28T19:46:18.347Z",
+        "t": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+        "u": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-11-28T14:10:01.000Z",
+        "retrievedAt": "2026-11-29T20:12:17.451Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "In a statement, the Israel Defense Forces (IDF) said the two people were Hamas operatives \"acting as security guards at a clinic operated by MSF\".",
-          "The head of the World Health Organization (WHO) said that attacks on health facilities and health workers in Gaza were \"outrageous and unacceptable\".",
-          "In a post on X, Dr Tedros Adhanom Ghebreyesus wrote: \"Those risking their lives to save others must be …"
+          "Posting on X, Abdul Mateen Qani said that according to initial investigations, the blast was caused by \"negligence and carelessness\" at an …"
         ],
         "figures": [],
-        "wordsRead": 670
+        "wordsRead": 228
+      },
+      {
+        "n": "Fox News",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+        "u": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital",
+        "publishedAt": "2026-11-28T15:25:06.000Z",
+        "retrievedAt": "2026-11-29T20:12:23.292Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "An explosion at a school in northeast Afghanistan has killed at least 10 people and injured 110 more, according to a spokesperson for the Taliban's Interior Ministry and …"
+        ],
+        "figures": [],
+        "wordsRead": 283
       },
       {
         "n": "Globe and Mail",
@@ -3023,66 +3218,18 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Doctors Without Borders condemns Israeli drone strike that killed 2 clinic staff in Gaza",
-        "u": "https://www.theglobeandmail.com/world/article-doctors-without-borders-drone-strike-kills-2-gaza-clinic-staff/",
-        "publishedAt": "2026-11-28T17:42:52.000Z",
-        "retrievedAt": "2026-11-28T19:46:31.579Z",
+        "t": "Explosion at school in eastern Afghanistan kills 10 and wounds 110, mostly children",
+        "u": "https://www.theglobeandmail.com/world/article-explosion-at-school-in-eastern-afghanistan-kills-10-and-wounds-110/",
+        "publishedAt": "2026-11-28T13:42:43.000Z",
+        "retrievedAt": "2026-11-29T20:12:29.985Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“Our premises were clearly marked with MSF logos, and their location had been communicated to and was known by the Israeli military,” it said.",
-          "Israel’s military confirmed Friday’s strike but said the two MSF workers were “terrorists posing as humanitarian workers.”"
+          "“I ran straight into the dust, our own children were there,” he said.",
+          "“Pieces of wood and human flesh were flying everywhere,” he said from his son’s bedside in a hospital, adding that he ran toward the school.",
+          "“UNICEF is devastated by reports of an explosion near a school in Kunar province, Afghanistan, that has claimed …"
         ],
         "figures": [],
-        "wordsRead": 432
-      },
-      {
-        "n": "Haaretz",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "IDF says it killed two Hamas members working as guards at Gaza MSF clinic",
-        "u": "https://www.haaretz.com/israel-news/israel-security/2026-11-28/ty-article/.premium/idf-says-it-killed-two-hamas-members-working-as-guards-at-gaza-msf-clinic/000001a2-1f55-d809-adef-7ffd06be0000",
-        "publishedAt": "2026-11-27T23:58:41.000Z",
-        "retrievedAt": "2026-11-28T19:47:01.159Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Middle East Eye",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Doctors Without Borders condemns Israeli drone strike that killed two staff in Gaza",
-        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/doctors-without-borders-condemns-israeli-drone-strike-killed-two-staff",
-        "publishedAt": "2026-11-28T18:12:48.000Z",
-        "retrievedAt": "2026-11-28T19:47:06.713Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"Our premises were clearly marked with MSF logos, and their location had been communicated to and was …"
-        ],
-        "figures": [],
-        "wordsRead": 174
-      },
-      {
-        "n": "Middle East Eye",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Israeli army acknowledges Gaza strike that killed two MSF workers",
-        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-acknowledges-gaza-strike-killed-two-msf-workers",
-        "publishedAt": "2026-11-28T11:01:11.000Z",
-        "retrievedAt": "2026-11-28T19:47:06.713Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The Israeli military has confirmed it carried out a strike in Gaza City that killed two employees at a clinic run by Doctors Without Borders …"
-        ],
-        "figures": [],
-        "wordsRead": 250
+        "wordsRead": 569
       }
     ],
     "views": [
@@ -3091,31 +3238,13 @@
         "label": "Left / progressive",
         "outlets": [
           {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
-            "evidenceIndex": 2,
-            "headline": "IDF says it killed two Hamas members working as guards at Gaza MSF clinic",
-            "url": "https://www.haaretz.com/israel-news/israel-security/2026-11-28/ty-article/.premium/idf-says-it-killed-two-hamas-members-working-as-guards-at-gaza-msf-clinic/000001a2-1f55-d809-adef-7ffd06be0000"
-          },
-          {
-            "outlet": "Middle East Eye",
-            "outletId": "middleeasteye",
-            "lean": "left",
-            "country": "UK",
-            "evidenceIndex": 3,
-            "headline": "Doctors Without Borders condemns Israeli drone strike that killed two staff in Gaza",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/doctors-without-borders-condemns-israeli-drone-strike-killed-two-staff"
-          },
-          {
-            "outlet": "Middle East Eye",
-            "outletId": "middleeasteye",
-            "lean": "left",
-            "country": "UK",
-            "evidenceIndex": 4,
-            "headline": "Israeli army acknowledges Gaza strike that killed two MSF workers",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-acknowledges-gaza-strike-killed-two-msf-workers"
+            "outlet": "NPR",
+            "outletId": "npr",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+            "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
           }
         ],
         "status": "sourced",
@@ -3130,18 +3259,18 @@
             "outletId": "bbc",
             "lean": "centre",
             "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-            "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+            "evidenceIndex": 1,
+            "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+            "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Globe and Mail",
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "Doctors Without Borders condemns Israeli drone strike that killed 2 clinic staff in Gaza",
-            "url": "https://www.theglobeandmail.com/world/article-doctors-without-borders-drone-strike-kills-2-gaza-clinic-staff/"
+            "evidenceIndex": 3,
+            "headline": "Explosion at school in eastern Afghanistan kills 10 and wounds 110, mostly children",
+            "url": "https://www.theglobeandmail.com/world/article-explosion-at-school-in-eastern-afghanistan-kills-10-and-wounds-110/"
           }
         ],
         "status": "sourced",
@@ -3150,8 +3279,18 @@
       {
         "side": "right",
         "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "Fox News",
+            "outletId": "foxnews",
+            "lean": "right",
+            "country": "US",
+            "evidenceIndex": 2,
+            "headline": "Explosion near Afghan school kills at least 10, injures 110; children rushed to hospital",
+            "url": "https://www.foxnews.com/world/explosion-near-afghan-school-kills-least-10-injures-110-children-rushed-hospital"
+          }
+        ],
+        "status": "sourced",
         "text": null
       }
     ],
@@ -3163,18 +3302,21 @@
     "verification": {
       "attempted": true,
       "terms": [
-        "Israeli",
-        "Gaza",
-        "Doctors Without Borders",
-        "Gaza MSF",
-        "Hamas"
+        "Afghanistan",
+        "Explosion",
+        "Afghan"
       ],
       "attempts": [
         {
           "source": "federal-register",
           "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Afghanistan",
+            "Explosion",
+            "Afghan"
+          ]
         },
         {
           "source": "csis-canada",
