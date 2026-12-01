@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-29T20:12:09.859Z",
-  "finishedAt": "2026-11-29T20:18:21.425Z",
+  "startedAt": "2026-12-01T01:32:41.983Z",
+  "finishedAt": "2026-12-01T01:39:23.882Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,45 +17,44 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 895,
-    "totalItems": 894,
-    "clusters": 820,
+    "rssItems": 912,
+    "totalItems": 907,
+    "clusters": 812,
     "candidates": 12,
-    "articlesRead": 34
+    "articlesRead": 46
   },
   "balance": {
-    "left": 6,
+    "left": 8,
     "centre": 10,
-    "right": 7,
+    "right": 6,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 1
+      "filled": 0,
+      "availableInRegion": 0
     },
     "India": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 1
+      "filled": 3,
+      "availableInRegion": 3
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 12
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 37
+      "availableInRegion": 39
     }
   },
   "starvedSides": [],
   "notes": [
-    "25 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
+    "27 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -175,79 +174,67 @@
     {
       "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "OpIndia",
+      "url": "https://www.opindia.com/2026/11/india-posts-7-9-gdp-growth-in-september-quarter-fy-2026-27-what-is-driving-this-growth/",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
+      "url": "https://www.scmp.com/news/world/europe/article/3376319/former-french-president-sarkozy-could-return-jail-over-alleged-libya-deal",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-ex-philippines-president-duterte-pleads-not-guilty-to-crimes-against/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/2026-11-29/ty-article/.premium/pakistan-will-send-troops-to-saudi-arabia-amid-rising-houthi-threats/000001a2-2659-df92-a1ff-77ff01e60000",
+      "url": "https://www.haaretz.com/opinion/2026-11-30/ty-article-opinion/.premium/netanyahu-holding-out-a-hand-for-unity-dont-forget-whose-hand-it-is/000001a2-2895-df92-a1ff-79ffa1420000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376173/us-musician-and-beach-boys-co-founder-mike-love-dies-85",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/world-news/europe/2026-11-30/ty-article/french-eu-lawmaker-rima-hassan-convicted-of-terror-support-on-social-media/000001a2-2c5a-d4e3-a3a6-ff7bae3d0000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3376212/israels-eisenkot-plays-down-unity-government-option-after-meeting-netanyahu",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
       "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
-      "reason": "timeout after 20000ms"
     }
   ]
 }
