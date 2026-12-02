@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-01T01:32:41.983Z",
-  "finishedAt": "2026-12-01T01:39:23.882Z",
+  "startedAt": "2026-12-02T10:29:25.212Z",
+  "finishedAt": "2026-12-02T10:35:44.130Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 912,
-    "totalItems": 907,
-    "clusters": 812,
+    "rssItems": 1266,
+    "totalItems": 1266,
+    "clusters": 1100,
     "candidates": 12,
-    "articlesRead": 46
+    "articlesRead": 45
   },
   "balance": {
-    "left": 8,
+    "left": 10,
     "centre": 10,
-    "right": 6,
+    "right": 8,
     "none": 0
   },
   "regionFill": {
@@ -38,22 +38,22 @@
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 3
+      "availableInRegion": 9
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 12
+      "availableInRegion": 13
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 39
+      "availableInRegion": 65
     }
   },
   "starvedSides": [],
   "notes": [
-    "27 multi-outlet clusters were left out by --max-stories 12.",
+    "53 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
@@ -119,12 +119,6 @@
     },
     {
       "layer": "discovery",
-      "source": "Taipei Times",
-      "id": "taipeitimes",
-      "reason": "feed url not verified yet; skipped"
-    },
-    {
-      "layer": "discovery",
       "source": "Reuters",
       "id": "reuters",
       "reason": "no feed url in the roster"
@@ -149,17 +143,10 @@
     },
     {
       "layer": "discovery",
-      "source": "Washington Times",
-      "id": "washtimes",
-      "url": "https://www.washingtontimes.com/rss/headlines/news/world/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "discovery",
-      "source": "Indian Express",
-      "id": "indianexp",
-      "url": "https://indianexpress.com/feed/",
-      "reason": "HTTP 403"
+      "source": "Western Standard",
+      "id": "westernstd",
+      "url": "https://www.westernstandard.news/stories.rss",
+      "reason": "feed parsed but contained no usable items"
     },
     {
       "layer": "discovery",
@@ -169,7 +156,7 @@
     {
       "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "discovery",
@@ -178,21 +165,9 @@
     },
     {
       "layer": "article",
-      "source": "OpIndia",
-      "url": "https://www.opindia.com/2026/11/india-posts-7-9-gdp-growth-in-september-quarter-fy-2026-27-what-is-driving-this-growth/",
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/02/430194/world/undp-human-development-report-2026-india-enters-high-human-development-category-for-first-time/",
       "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3376319/former-french-president-sarkozy-could-return-jail-over-alleged-libya-deal",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
@@ -202,39 +177,57 @@
     },
     {
       "layer": "article",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/1/estonia-closes-border-russia-reports-moscow-staged-sabotage/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/1/turkey-agreed-remove-russian-defense-systems-buy-f-35-jets-trump-says/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376497/trump-says-turkey-agreed-get-rid-russian-s-400-defences-so-it-can-buy-f-35s",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/opinion/2026-11-30/ty-article-opinion/.premium/netanyahu-holding-out-a-hand-for-unity-dont-forget-whose-hand-it-is/000001a2-2895-df92-a1ff-79ffa1420000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/world-news/europe/2026-11-30/ty-article/french-eu-lawmaker-rima-hassan-convicted-of-terror-support-on-social-media/000001a2-2c5a-d4e3-a3a6-ff7bae3d0000",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-north-koreas-kim-jong-un-arrives-in-beijing-for-his-first-state-visit/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
-      "reason": "HTTP 403"
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-01/ty-article/.premium/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon/000001a2-30e6-d4e3-a3a6-f3ef1d9d0000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
 }
