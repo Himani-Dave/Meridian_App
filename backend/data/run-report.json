@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-03T14:48:56.729Z",
-  "finishedAt": "2026-12-03T14:54:21.345Z",
+  "startedAt": "2026-12-04T20:32:56.619Z",
+  "finishedAt": "2026-12-04T20:38:38.584Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,45 +17,44 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1079,
-    "totalItems": 1074,
-    "clusters": 969,
+    "rssItems": 1303,
+    "totalItems": 1299,
+    "clusters": 1147,
     "candidates": 12,
-    "articlesRead": 38
+    "articlesRead": 44
   },
   "balance": {
-    "left": 7,
-    "centre": 9,
-    "right": 2,
+    "left": 9,
+    "centre": 10,
+    "right": 6,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 0,
-      "availableInRegion": 0
+      "filled": 1,
+      "availableInRegion": 1
     },
     "India": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 3,
+      "availableInRegion": 7
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 13
+      "availableInRegion": 10
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 50
+      "availableInRegion": 68
     }
   },
   "starvedSides": [],
   "notes": [
-    "38 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "56 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -144,86 +143,78 @@
     },
     {
       "layer": "discovery",
-      "source": "Washington Times",
-      "id": "washtimes",
-      "url": "https://www.washingtontimes.com/rss/headlines/news/world/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "discovery",
-      "source": "Indian Express",
-      "id": "indianexp",
-      "url": "https://indianexpress.com/feed/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: Canada federal",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "article",
+      "source": "Western Standard",
+      "url": "https://www.westernstandard.news/news/unemployment-falls-to-64-as-fewer-canadians-look-for-work/79297",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/4/explosion-inside-russias-main-nuclear-research-center-kills-5/",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/3/edmundo-gonzalez-venezuelan-opposition-return-exile-2-years/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Guardian US",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Guardian US",
+      "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "New York Post",
+      "url": "https://nypost.com/video/5-most-humiliating-moments-from-jensen-huangs-senate-hearing/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376744/fresh-russian-strikes-kill-4-kyiv-shopping-centre",
+      "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-north-koreas-kim-jong-un-arrives-in-beijing-for-his-first-state-visit/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-warren-buffett-berkshire-hathaways-oracle-of-omaha-dies-at-96/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/us-news/2026-12-02/ty-article/.premium/warren-buffett-who-invested-billions-in-israel-and-inspired-jewish-giving-dies/000001a2-33ec-d763-a5aa-7bfcae570000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-billions-of-stars-revealed-in-latest-map-of-milky-way-by-gaia/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-us-senate-passes-epstein-bill-trump-signing-uncertain/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/world-news/2026-12-03/ty-article/.premium/bbc-taps-former-civil-servant-to-review-its-israel-palestine-coverage/000001a2-37ad-d4e3-a3a6-f7aff7070000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+      "reason": "HTTP 403"
     }
   ]
 }
