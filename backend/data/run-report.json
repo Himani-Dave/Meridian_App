@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-04T20:32:56.619Z",
-  "finishedAt": "2026-12-04T20:38:38.584Z",
+  "startedAt": "2026-12-05T20:09:17.715Z",
+  "finishedAt": "2026-12-05T20:14:05.866Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1303,
-    "totalItems": 1299,
-    "clusters": 1147,
+    "rssItems": 1218,
+    "totalItems": 1217,
+    "clusters": 1063,
     "candidates": 12,
-    "articlesRead": 44
+    "articlesRead": 46
   },
   "balance": {
-    "left": 9,
-    "centre": 10,
-    "right": 6,
+    "left": 8,
+    "centre": 12,
+    "right": 5,
     "none": 0
   },
   "regionFill": {
@@ -38,22 +38,22 @@
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 7
+      "availableInRegion": 5
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 10
+      "availableInRegion": 7
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 68
+      "availableInRegion": 54
     }
   },
   "starvedSides": [],
   "notes": [
-    "56 multi-outlet clusters were left out by --max-stories 12.",
+    "42 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
@@ -144,12 +144,12 @@
     {
       "layer": "discovery",
       "source": "GDELT: Canada federal",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "discovery",
@@ -158,27 +158,33 @@
     },
     {
       "layer": "article",
-      "source": "Western Standard",
-      "url": "https://www.westernstandard.news/news/unemployment-falls-to-64-as-fewer-canadians-look-for-work/79297",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Washington Times",
-      "url": "https://www.washingtontimes.com/news/2026/dec/4/explosion-inside-russias-main-nuclear-research-center-kills-5/",
+      "url": "https://www.washingtontimes.com/news/2026/dec/5/600000-russian-troops-killed-ukraine-since-moscow-invaded-uk-spy/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/5/trump-picks-un-ambassador-mike-waltz-press-secretary/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/4/f-16-goes-strait-hormuz-drone-boat-helps-rescue-pilot-says-us/",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
       "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Washington Times",
-      "url": "https://www.washingtontimes.com/news/2026/dec/3/edmundo-gonzalez-venezuelan-opposition-return-exile-2-years/",
-      "reason": "HTTP 403"
     },
     {
       "layer": "article",
@@ -191,30 +197,6 @@
       "source": "Guardian US",
       "url": "https://www.theguardian.com/technology/video/2026/dec/03/jensen-huang-nvidia-senate-hearing-in-three-minutes-video",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "New York Post",
-      "url": "https://nypost.com/video/5-most-humiliating-moments-from-jensen-huangs-senate-hearing/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
-      "reason": "HTTP 403"
     }
   ]
 }
