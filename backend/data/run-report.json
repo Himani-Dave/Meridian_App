@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-06T20:09:15.689Z",
-  "finishedAt": "2026-12-06T20:16:08.075Z",
+  "startedAt": "2026-12-08T01:39:26.098Z",
+  "finishedAt": "2026-12-08T01:45:38.324Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,45 +17,44 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 956,
-    "totalItems": 959,
-    "clusters": 831,
+    "rssItems": 1183,
+    "totalItems": 1181,
+    "clusters": 1051,
     "candidates": 12,
-    "articlesRead": 41
+    "articlesRead": 39
   },
   "balance": {
-    "left": 9,
-    "centre": 10,
-    "right": 3,
+    "left": 8,
+    "centre": 11,
+    "right": 5,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 0,
+      "availableInRegion": 0
     },
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 6
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 10
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 47
+      "availableInRegion": 60
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"India policy\": 100 articles, 6 from roster outlets, 94 from outlets not in the roster (discovery only, not ingested).",
-    "35 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "48 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -144,22 +143,13 @@
     },
     {
       "layer": "discovery",
-      "source": "Washington Times",
-      "id": "washtimes",
-      "url": "https://www.washingtontimes.com/rss/headlines/news/world/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "discovery",
-      "source": "Indian Express",
-      "id": "indianexp",
-      "url": "https://indianexpress.com/feed/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: Canada federal",
       "reason": "fetch failed"
+    },
+    {
+      "layer": "discovery",
+      "source": "GDELT: India policy",
+      "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
@@ -169,32 +159,68 @@
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/7/pakistanis-hold-candlelight-vigil-australian-two-south-africans/",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/world-news/europe/2026-12-03/ty-article/.premium/germany-set-to-approve-1-billion-euros-in-arms-exports-to-israel-this-year/000001a2-3d76-d919-afbb-fdffb0760000",
+      "source": "Washington Times",
+      "url": "https://www.washingtontimes.com/news/2026/dec/7/jessica-lancini-convicted-murderer-swaps-places-daughter-escape/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3377192/convicted-murderer-swaps-places-teenage-daughter-escape-belgian-prison",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-us-senate-democratic-leader-schumer-to-retire-in-2028/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-12-06/ty-article/senator-chuck-schumer-to-retire-in-2028/000001a2-4ae5-df29-afbb-7fedb9830000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-israels-eisenkot-announces-new-government-formed-for-parliament/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
@@ -206,12 +232,6 @@
       "layer": "article",
       "source": "Haaretz",
       "url": "https://www.haaretz.com/gaza/2026-12-06/ty-article/.premium/netanyahu-katz-say-israel-struck-hamas-chief-in-gaza-amid-shaky-cease-fire/000001a2-49d1-deb1-adee-ffdf096f0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/us-news/2026-12-05/ty-article/.premium/trump-taps-un-envoy-mike-waltz-as-new-white-house-press-secretary/000001a2-44f4-d919-afbb-d4ffd5780000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
