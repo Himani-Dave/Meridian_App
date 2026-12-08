@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-08T01:39:26.098Z",
-  "finishedAt": "2026-12-08T01:45:38.324Z",
+  "startedAt": "2026-12-08T23:21:39.249Z",
+  "finishedAt": "2026-12-08T23:27:14.475Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1183,
-    "totalItems": 1181,
-    "clusters": 1051,
+    "rssItems": 1047,
+    "totalItems": 1042,
+    "clusters": 922,
     "candidates": 12,
-    "articlesRead": 39
+    "articlesRead": 43
   },
   "balance": {
-    "left": 8,
-    "centre": 11,
-    "right": 5,
+    "left": 7,
+    "centre": 9,
+    "right": 8,
     "none": 0
   },
   "regionFill": {
@@ -38,22 +38,22 @@
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 6
+      "availableInRegion": 3
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 10
+      "availableInRegion": 4
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 60
+      "availableInRegion": 38
     }
   },
   "starvedSides": [],
   "notes": [
-    "48 multi-outlet clusters were left out by --max-stories 12.",
+    "26 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
@@ -67,6 +67,12 @@
       "layer": "discovery",
       "source": "Axios",
       "id": "axios",
+      "reason": "feed url not verified yet; skipped"
+    },
+    {
+      "layer": "discovery",
+      "source": "Washington Times",
+      "id": "washtimes",
       "reason": "feed url not verified yet; skipped"
     },
     {
@@ -91,6 +97,12 @@
       "layer": "discovery",
       "source": "The Wire",
       "id": "thewire-in",
+      "reason": "feed url not verified yet; skipped"
+    },
+    {
+      "layer": "discovery",
+      "source": "Indian Express",
+      "id": "indianexp",
       "reason": "feed url not verified yet; skipped"
     },
     {
@@ -144,7 +156,7 @@
     {
       "layer": "discovery",
       "source": "GDELT: Canada federal",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
@@ -158,81 +170,51 @@
     },
     {
       "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/week-asia/politics/article/3377310/ganges-water-deadlock-adds-india-bangladesh-friction-over-hasina",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
-      "source": "Washington Times",
-      "url": "https://www.washingtontimes.com/news/2026/dec/7/pakistanis-hold-candlelight-vigil-australian-two-south-africans/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Washington Times",
-      "url": "https://www.washingtontimes.com/news/2026/dec/7/jessica-lancini-convicted-murderer-swaps-places-daughter-escape/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3377192/convicted-murderer-swaps-places-teenage-daughter-escape-belgian-prison",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-us-senate-democratic-leader-schumer-to-retire-in-2028/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/us-news/2026-12-06/ty-article/senator-chuck-schumer-to-retire-in-2028/000001a2-4ae5-df29-afbb-7fedb9830000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-israels-eisenkot-announces-new-government-formed-for-parliament/",
+      "url": "https://www.theglobeandmail.com/world/video-a-far-right-party-will-lead-a-german-state-for-the-first-time-since/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-08/ty-article/.premium/netanyahu-vows-to-lead-vigorous-opposition-to-eisenkots-government/000001a2-56be-d619-adb3-7fbe9c650000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377187/tesla-spacex-end-mega-merger-talks-over-valuation-deadlock",
+      "url": "https://www.scmp.com/news/us/article/3377350/new-york-expands-national-guard-subway-patrols-after-chinese-chef-jacky-liangs-killing",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "reason": "timeout after 20000ms"
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-comic-book-icon-frank-miller-dies-at-69/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/gaza/2026-12-06/ty-article/.premium/netanyahu-katz-say-israel-struck-hamas-chief-in-gaza-amid-shaky-cease-fire/000001a2-49d1-deb1-adee-ffdf096f0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377351/frank-miller-comics-icon-behind-batman-dark-knight-returns-and-sin-city-dies-69",
+      "reason": "HTTP 403"
     }
   ]
 }
