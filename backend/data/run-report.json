@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-08T23:21:39.249Z",
-  "finishedAt": "2026-12-08T23:27:14.475Z",
+  "startedAt": "2026-12-10T02:42:30.734Z",
+  "finishedAt": "2026-12-10T02:48:10.460Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,44 +17,46 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1047,
-    "totalItems": 1042,
-    "clusters": 922,
+    "rssItems": 1079,
+    "totalItems": 1082,
+    "clusters": 969,
     "candidates": 12,
-    "articlesRead": 43
+    "articlesRead": 39
   },
   "balance": {
-    "left": 7,
+    "left": 10,
     "centre": 9,
-    "right": 8,
+    "right": 4,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 0,
-      "availableInRegion": 0
+      "filled": 2,
+      "availableInRegion": 2
     },
     "India": {
       "quota": 3,
-      "filled": 3,
-      "availableInRegion": 3
+      "filled": 1,
+      "availableInRegion": 2
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 6
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 38
+      "availableInRegion": 44
     }
   },
   "starvedSides": [],
   "notes": [
-    "26 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
+    "GDELT \"European Union\": 61 articles, 3 from roster outlets, 58 from outlets not in the roster (discovery only, not ingested).",
+    "32 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere.",
+    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -164,26 +166,9 @@
       "reason": "HTTP 429"
     },
     {
-      "layer": "discovery",
-      "source": "GDELT: European Union",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/week-asia/politics/article/3377310/ganges-water-deadlock-adds-india-bangladesh-friction-over-hasina",
-      "reason": "HTTP 403"
-    },
-    {
       "layer": "article",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
       "reason": "timeout after 20000ms"
     },
     {
@@ -195,25 +180,61 @@
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-08/ty-article/.premium/netanyahu-vows-to-lead-vigorous-opposition-to-eisenkots-government/000001a2-56be-d619-adb3-7fbe9c650000",
+      "url": "https://www.haaretz.com/world-news/europe/2026-12-08/ty-article/germanys-far-right-afd-falls-one-vote-short-of-historic-state-power/000001a2-5528-d3eb-a3af-557db4760000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/us/article/3377350/new-york-expands-national-guard-subway-patrols-after-chinese-chef-jacky-liangs-killing",
-      "reason": "HTTP 403"
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-comic-book-icon-frank-miller-dies-at-69/",
+      "url": "https://www.theglobeandmail.com/world/video-houthi-attack-hits-third-saudi-landmark-in-a-week-as-conflict/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Guardian US",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-dianas-revenge-dress-sells-for-us58-million-at-auction/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377351/frank-miller-comics-icon-behind-batman-dark-knight-returns-and-sin-city-dies-69",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-08/ty-article/.premium/top-haredi-party-rabbi-drops-opposition-to-joining-eisenkots-government/000001a2-5482-d92a-adeb-7cc347400000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
       "reason": "HTTP 403"
     }
   ]
