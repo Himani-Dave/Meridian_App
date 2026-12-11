@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-10T02:42:30.734Z",
-  "finishedAt": "2026-12-10T02:48:10.460Z",
+  "startedAt": "2026-12-11T05:35:57.937Z",
+  "finishedAt": "2026-12-11T05:41:28.388Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1079,
-    "totalItems": 1082,
-    "clusters": 969,
+    "rssItems": 1092,
+    "totalItems": 1086,
+    "clusters": 976,
     "candidates": 12,
-    "articlesRead": 39
+    "articlesRead": 34
   },
   "balance": {
-    "left": 10,
-    "centre": 9,
-    "right": 4,
+    "left": 9,
+    "centre": 10,
+    "right": 5,
     "none": 0
   },
   "regionFill": {
@@ -37,8 +37,8 @@
     },
     "India": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 2
+      "filled": 3,
+      "availableInRegion": 3
     },
     "Europe": {
       "quota": 3,
@@ -48,15 +48,13 @@
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 44
+      "availableInRegion": 40
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"European Union\": 61 articles, 3 from roster outlets, 58 from outlets not in the roster (discovery only, not ingested).",
-    "32 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
+    "28 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -157,6 +155,13 @@
     },
     {
       "layer": "discovery",
+      "source": "Western Standard",
+      "id": "westernstd",
+      "url": "https://www.westernstandard.news/stories.rss",
+      "reason": "feed parsed but contained no usable items"
+    },
+    {
+      "layer": "discovery",
       "source": "GDELT: Canada federal",
       "reason": "HTTP 429"
     },
@@ -166,9 +171,44 @@
       "reason": "HTTP 429"
     },
     {
+      "layer": "discovery",
+      "source": "GDELT: European Union",
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/10/431873/bharat/tamil-nadu-supreme-court-bars-flag-hoisting-at-kallathi-tree-in-thiruparankundram-dargah-committee-objects-to-verdict/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Guardian US",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-dianas-revenge-dress-sells-for-us58-million-at-auction/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
       "reason": "timeout after 20000ms"
     },
     {
@@ -179,62 +219,26 @@
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/world-news/europe/2026-12-08/ty-article/germanys-far-right-afd-falls-one-vote-short-of-historic-state-power/000001a2-5528-d3eb-a3af-557db4760000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-houthi-attack-hits-third-saudi-landmark-in-a-week-as-conflict/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
+      "url": "https://www.theglobeandmail.com/world/video-israelis-celebrate-as-eisenkot-ousts-netanyahu/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-dianas-revenge-dress-sells-for-us58-million-at-auction/",
+      "url": "https://www.theglobeandmail.com/world/video-israeli-parliament-set-to-vote-on-eisenkot-coalition-government/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/princess-dianas-revenge-dress-sells-for-7-2m-setting-a-world-record?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy",
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/11/431897/international/israel-gadi-eisenkot-sworn-in-as-15th-prime-minister-new-coalition-secures-knesset-approval/",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-08/ty-article/.premium/top-haredi-party-rabbi-drops-opposition-to-joining-eisenkots-government/000001a2-5482-d92a-adeb-7cc347400000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
       "reason": "HTTP 403"
     }
   ]
