@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-11T05:35:57.937Z",
-  "finishedAt": "2026-12-11T05:41:28.388Z",
+  "startedAt": "2026-12-12T05:33:42.074Z",
+  "finishedAt": "2026-12-12T05:38:48.744Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,44 +17,46 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1092,
-    "totalItems": 1086,
-    "clusters": 976,
+    "rssItems": 1059,
+    "totalItems": 1079,
+    "clusters": 955,
     "candidates": 12,
-    "articlesRead": 34
+    "articlesRead": 46
   },
   "balance": {
-    "left": 9,
+    "left": 6,
     "centre": 10,
-    "right": 5,
+    "right": 6,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 1,
+      "availableInRegion": 1
     },
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 3
+      "availableInRegion": 7
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 6
+      "availableInRegion": 8
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 40
+      "availableInRegion": 39
     }
   },
   "starvedSides": [],
   "notes": [
-    "28 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "GDELT \"Canada federal\": 57 articles, 10 from roster outlets, 47 from outlets not in the roster (discovery only, not ingested).",
+    "GDELT \"India policy\": 100 articles, 13 from roster outlets, 87 from outlets not in the roster (discovery only, not ingested).",
+    "27 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -155,36 +157,25 @@
     },
     {
       "layer": "discovery",
-      "source": "Western Standard",
-      "id": "westernstd",
-      "url": "https://www.westernstandard.news/stories.rss",
-      "reason": "feed parsed but contained no usable items"
-    },
-    {
-      "layer": "discovery",
-      "source": "GDELT: Canada federal",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "discovery",
-      "source": "GDELT: India policy",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: European Union",
       "reason": "HTTP 429"
     },
     {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
-      "reason": "HTTP 403"
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/politics/video-why-is-modis-visit-to-canada-sparking-protests/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Organiser",
-      "url": "https://organiser.org/2026/12/10/431873/bharat/tamil-nadu-supreme-court-bars-flag-hoisting-at-kallathi-tree-in-thiruparankundram-dargah-committee-objects-to-verdict/",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
       "reason": "HTTP 403"
     },
     {
@@ -207,39 +198,15 @@
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-a-far-right-party-will-lead-a-german-state-for-the-first-time-since/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-israelis-celebrate-as-eisenkot-ousts-netanyahu/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-israeli-parliament-set-to-vote-on-eisenkot-coalition-government/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Organiser",
-      "url": "https://organiser.org/2026/12/11/431897/international/israel-gadi-eisenkot-sworn-in-as-15th-prime-minister-new-coalition-secures-knesset-approval/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
       "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-eisenkot-unseats-netanyahu-and-becomes-israels-new-prime-minister/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
 }
