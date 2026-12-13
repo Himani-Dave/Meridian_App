@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-12T05:33:42.074Z",
-  "finishedAt": "2026-12-12T05:38:48.744Z",
+  "startedAt": "2026-12-13T04:08:18.986Z",
+  "finishedAt": "2026-12-13T04:14:00.334Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1059,
-    "totalItems": 1079,
-    "clusters": 955,
+    "rssItems": 1009,
+    "totalItems": 1009,
+    "clusters": 909,
     "candidates": 12,
-    "articlesRead": 46
+    "articlesRead": 43
   },
   "balance": {
-    "left": 6,
+    "left": 10,
     "centre": 10,
-    "right": 6,
+    "right": 3,
     "none": 0
   },
   "regionFill": {
@@ -37,26 +37,25 @@
     },
     "India": {
       "quota": 3,
-      "filled": 3,
-      "availableInRegion": 7
+      "filled": 1,
+      "availableInRegion": 2
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 8
+      "availableInRegion": 13
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 39
+      "availableInRegion": 42
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"Canada federal\": 57 articles, 10 from roster outlets, 47 from outlets not in the roster (discovery only, not ingested).",
-    "GDELT \"India policy\": 100 articles, 13 from roster outlets, 87 from outlets not in the roster (discovery only, not ingested).",
-    "27 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
+    "30 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere.",
+    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -157,56 +156,91 @@
     },
     {
       "layer": "discovery",
-      "source": "GDELT: European Union",
+      "source": "Western Standard",
+      "id": "westernstd",
+      "url": "https://www.westernstandard.news/stories.rss",
+      "reason": "feed parsed but contained no usable items"
+    },
+    {
+      "layer": "discovery",
+      "source": "GDELT: Canada federal",
       "reason": "HTTP 429"
     },
     {
+      "layer": "discovery",
+      "source": "GDELT: India policy",
+      "reason": "fetch failed"
+    },
+    {
+      "layer": "discovery",
+      "source": "GDELT: European Union",
+      "reason": "fetch failed"
+    },
+    {
       "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/politics/video-why-is-modis-visit-to-canada-sparking-protests/",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-dianas-revenge-dress-sells-for-us58-million-at-auction/",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3377754/japans-viral-baby-monkey-punch-dies",
+      "url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-eisenkot-unseats-netanyahu-and-becomes-israels-new-prime-minister/",
+      "url": "https://www.theglobeandmail.com/world/video-israelis-celebrate-as-eisenkot-ousts-netanyahu/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+      "reason": "HTTP 403"
     }
   ]
 }
