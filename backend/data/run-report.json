@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-14T03:33:18.436Z",
-  "finishedAt": "2026-12-14T03:37:56.714Z",
+  "startedAt": "2026-12-15T09:50:28.832Z",
+  "finishedAt": "2026-12-15T09:56:47.767Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,45 +17,44 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 955,
-    "totalItems": 962,
-    "clusters": 870,
+    "rssItems": 996,
+    "totalItems": 996,
+    "clusters": 879,
     "candidates": 12,
-    "articlesRead": 36
+    "articlesRead": 44
   },
   "balance": {
-    "left": 6,
-    "centre": 12,
-    "right": 2,
+    "left": 8,
+    "centre": 11,
+    "right": 6,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 0,
+      "availableInRegion": 0
     },
     "India": {
       "quota": 3,
       "filled": 2,
-      "availableInRegion": 3
+      "availableInRegion": 2
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 12
+      "availableInRegion": 9
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 44
+      "availableInRegion": 50
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"India policy\": 33 articles, 8 from roster outlets, 25 from outlets not in the roster (discovery only, not ingested).",
-    "32 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere.",
+    "38 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
     "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
@@ -169,74 +168,55 @@
     },
     {
       "layer": "discovery",
+      "source": "GDELT: India policy",
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/world-news/2026-12-14/ty-article/.premium/eu-parliament-sanctions-french-mep-over-israeli-flag-removal/000001a2-759a-d2a0-a7f3-7fbe631e0000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
-      "source": "Arab News",
-      "url": "https://www.arabnews.com/world/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says-3016367",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
-      "reason": "HTTP 403"
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-13/ty-article/.premium/eisenkot-is-expected-to-meet-with-trump-in-florida-next-week/000001a2-7078-dfa0-a5f2-f4fa08030000",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/morocco-announces-it-will-appoint-ambassador-to-israel/000001a2-761c-de8a-abe2-7e1cb9ef0000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3377916/israels-eisenkot-expected-meet-trump-florida-month-official-says",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/us-news/2026-12-11/ty-article/two-killed-in-shooting-at-milwaukee-islamic-center-police-source-says/000001a2-6702-d619-adb3-7f1a8e360000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377917/republicans-win-louisiana-run-offs-settle-final-balance-us-house",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87",
-      "reason": "HTTP 403"
     }
   ]
 }
