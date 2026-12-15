@@ -1,7 +1,7 @@
 # Feed validation report
 
-Run: 2026-12-08T02:45:11.959Z
-Verified: 38/56
+Run: 2026-12-15T10:29:04.804Z
+Verified: 37/56
 
 ## Balance by lean
 
@@ -10,7 +10,7 @@ Verified: 38/56
 - lean_right: 6/7 verified
 - left: 5/6 verified
 - pro_sovereignty: 1/1 verified
-- right: 9/11 verified
+- right: 8/11 verified
 - state: 1/2 verified
 - unrated: 0/1 verified
 - varies: 3/3 verified
@@ -31,6 +31,8 @@ Verified: 38/56
   - tried: `https://www.cbc.ca/webfeed/rss/rss-world`
 - **National Post** (lean_right) — refused by robots.txt — the ingest pipeline will refuse it too
   - tried: `https://nationalpost.com/feed`
+- **Western Standard** (right) — parses as a feed but has 0 items
+  - tried: `https://www.westernstandard.news/stories.rss`
 - **Le Devoir** (lean_left) — HTTP 403
   - tried: `https://www.ledevoir.com/rss/manchettes.xml`
 - **The Wire** (left) — 200 but not a feed (probably an HTML page)
