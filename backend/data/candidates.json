@@ -1,6 +1,278 @@
 [
   {
-    "id": "cxyjuc3",
+    "id": "c1k996kg",
+    "regions": [
+      "Canada",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 4,
+        "India": 0,
+        "Europe": 0
+      },
+      "matched": {
+        "Canada": [
+          "canada",
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-16T02:50:00.000Z",
+    "lastSeen": "2026-12-16T04:16:25.000Z",
+    "outletCount": 4,
+    "outlets": [
+      "Guardian US",
+      "Washington Examiner",
+      "Globe and Mail",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 4 outlets",
+    "clustering": {
+      "min": 0.48955555427991426,
+      "max": 0.7567533278521571,
+      "pairs": 6,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+        "u": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+        "publishedAt": "2026-12-16T04:16:25.000Z",
+        "retrievedAt": "2026-12-16T05:45:32.241Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The firings were announced in a memo on Tuesday by the US transportation department’s inspector general’s office, which said the two controllers “departed the facility before the end of their …",
+          "Because the truck lacked a transponder, a surface monitoring system in the …"
+        ],
+        "figures": [],
+        "wordsRead": 432
+      },
+      {
+        "n": "Washington Examiner",
+        "b": "lean_right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Two LaGuardia air traffic controllers fired for leaving early before deadly crash",
+        "u": "https://www.washingtonexaminer.com/policy/infrastructure/4835668/laguardia-air-traffic-controllers-fired-deadly-crash/",
+        "publishedAt": "2026-12-16T02:50:00.000Z",
+        "retrievedAt": "2026-12-16T05:45:38.760Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Only two of the four air traffic controllers scheduled to work were on duty when the plane collided with the vehicle while landing on March 22.",
+          "The Transportation Department has also fired four other employees for time card fraud, according to the memorandum."
+        ],
+        "figures": [],
+        "wordsRead": 458
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Two LaGuardia controllers were fired for leaving early on night Air Canada jet collided with truck, memo shows",
+        "u": "https://www.theglobeandmail.com/world/article-two-laguardia-controllers-were-fired-for-leaving-early-on-night-air/",
+        "publishedAt": "2026-12-16T03:01:49.000Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Department of Transportation’s inspector general’s office, which said the two controllers “departed the facility before the end of their assigned shifts and were not present during the accident” on March …",
+          "Because the truck lacked a transponder, a surface monitoring system in the control tower …"
+        ],
+        "figures": [],
+        "wordsRead": 451
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "US fires 2 air traffic controllers who left early on night of deadly LaGuardia crash",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
+        "publishedAt": "2026-12-16T03:23:06.000Z",
+        "retrievedAt": "2026-12-16T05:46:15.847Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+            "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 2,
+            "headline": "Two LaGuardia controllers were fired for leaving early on night Air Canada jet collided with truck, memo shows",
+            "url": "https://www.theglobeandmail.com/world/article-two-laguardia-controllers-were-fired-for-leaving-early-on-night-air/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "Washington Examiner",
+            "outletId": "washexaminer",
+            "lean": "lean_right",
+            "country": "US",
+            "evidenceIndex": 1,
+            "headline": "Two LaGuardia air traffic controllers fired for leaving early before deadly crash",
+            "url": "https://www.washingtonexaminer.com/policy/infrastructure/4835668/laguardia-air-traffic-controllers-fired-deadly-crash/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 3,
+        "headline": "US fires 2 air traffic controllers who left early on night of deadly LaGuardia crash",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Two LaGuardia",
+        "Air Canada",
+        "LaGuardia"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Two LaGuardia",
+            "Air Canada",
+            "LaGuardia"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1mqipaf",
     "regions": [
       "India",
       "Global"
@@ -8,80 +280,34 @@
     "regionEvidence": {
       "scores": {
         "Canada": 1,
-        "India": 6,
-        "Europe": 1
+        "India": 3,
+        "Europe": 0
       },
       "matched": {
         "Canada": [
           "(an outlet from the region covered it)"
         ],
         "India": [
-          "india",
-          "modi"
-        ],
-        "Europe": [
-          "(an outlet from the region covered it)"
+          "india"
         ]
       }
     },
-    "firstSeen": "2026-12-12T18:03:06.000Z",
-    "lastSeen": "2026-12-15T07:59:46.000Z",
-    "outletCount": 8,
+    "firstSeen": "2026-12-14T21:15:38.000Z",
+    "lastSeen": "2026-12-14T21:15:38.000Z",
+    "outletCount": 2,
     "outlets": [
-      "BBC News",
       "Globe and Mail",
-      "Euronews",
-      "Al Jazeera",
-      "Arab News",
-      "South China Morning Post",
-      "Taipei Times",
       "Nikkei Asia"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 8 outlets",
+    "tierBasis": "reported independently by 2 outlets",
     "clustering": {
-      "min": 0.36320170697324095,
-      "max": 0.7603425258574359,
-      "pairs": 11,
+      "min": 0.49128403947981014,
+      "max": 0.49128403947981014,
+      "pairs": 1,
       "prunedForCohesion": 0
     },
     "sources": [
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "US signs trade deals with Vietnam and India at G20",
-        "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T04:05:57.000Z",
-        "retrievedAt": "2026-12-15T09:50:35.842Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "On Monday, US Trade Representative Jamieson Greer said that the deal \"advances the shared goal of increasing annual bilateral trade to $500 billion by 2030\".",
-          "Separately, Trump also announced an interim trade agreement with India, describing it as \"one of the biggest deals ever\"."
-        ],
-        "figures": [
-          {
-            "value": "$500 billion",
-            "context": "he signing, but Trump said it was worth \"at least $500 billion\", and included Indian purchases of new Boeing air"
-          },
-          {
-            "value": "35%",
-            "context": "owing last month's warning that duties could reach 35%. The Trump administration had previously recommen"
-          },
-          {
-            "value": "20%",
-            "context": "Trump administration had previously recommended a 20% tariff if the two countries struck a trade deal."
-          },
-          {
-            "value": "46%",
-            "context": "announcement last year that the US would impose a 46% retaliatory tariff."
-          }
-        ],
-        "wordsRead": 445
-      },
       {
         "n": "Globe and Mail",
         "b": "centre",
@@ -92,7 +318,7 @@
         "t": "U.S. signs trade deal with India at G20",
         "u": "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/",
         "publishedAt": "2026-12-14T21:15:38.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "Jamieson Greer said India had committed to eliminating or reducing tariffs on “all U.S. industrial goods and a wide range of U.S. food and agricultural products.”",
@@ -124,131 +350,6 @@
         "wordsRead": 701
       },
       {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Trump expected to sign trade deal with Vietnam at G20 summit",
-        "u": "https://www.theglobeandmail.com/world/article-trump-g20-vietnam-trade-deal/",
-        "publishedAt": "2026-12-12T18:03:06.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "While Trump is expected to host a dinner for all the leaders in attendance on Monday night, he will also have a more intimate meal with Xi on Tuesday, according …",
-          "Kelly told reporters on Saturday that Trump’s dinner would reciprocate the lunch that the Chinese leader hosted when Trump visited Shenzhen, China, last …"
-        ],
-        "figures": [],
-        "wordsRead": 540
-      },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit",
-        "u": "https://www.euronews.com/2026/12/15/us-and-india-sign-trade-deal-worth-at-least-500-billion-on-sidelines-of-g20-summit",
-        "publishedAt": "2026-12-15T07:59:46.000Z",
-        "retrievedAt": "2026-12-15T09:50:58.790Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"In addition, India committed to purchase $500 billion (€465 billion) of US energy products, aircraft and aircraft parts, technology products, and coal over the next five years,\" Greer said.",
-          "US Trade Representative Jamieson Greer said India had agreed to \"eliminate …"
-        ],
-        "figures": [
-          {
-            "value": "$239.8 billion",
-            "context": "s and services between the two countries reaching $239.8 billion (€203 billion) in 2025, according to the US Trade"
-          },
-          {
-            "value": "€203 billion",
-            "context": "etween the two countries reaching $239.8 billion (€203 billion) in 2025, according to the US Trade Representativ"
-          },
-          {
-            "value": "$500 billion",
-            "context": "rendra Modi, Trump said the deal was worth around $500 billion (€465 billion) and included purchases of Boeing a"
-          },
-          {
-            "value": "€465 billion",
-            "context": "rump said the deal was worth around $500 billion (€465 billion) and included purchases of Boeing aircraft. US Tr"
-          },
-          {
-            "value": "$500 billion",
-            "context": "oducts. \"In addition, India committed to purchase $500 billion (€465 billion) of US energy products, aircraft an"
-          },
-          {
-            "value": "€465 billion",
-            "context": "dition, India committed to purchase $500 billion (€465 billion) of US energy products, aircraft and aircraft par"
-          }
-        ],
-        "wordsRead": 405
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "India and US sign $500bn trade deal",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
-        "publishedAt": "2026-12-15T04:58:19.000Z",
-        "retrievedAt": "2026-12-15T09:51:15.898Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "US, India sign trade deal on G20 summit sidelines",
-        "u": "https://www.arabnews.com/world/us-india-sign-trade-deal-on-g20-summit-sidelines-3016490",
-        "publishedAt": "2026-12-14T21:56:25.000Z",
-        "retrievedAt": "2026-12-15T09:51:18.447Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The White House separately said earlier that Trump would ink a trade agreement with Vietnam, which this month unveiled plans for an 86-story “Trump Tower” in Hanoi."
-        ],
-        "figures": [
-          {
-            "value": "$500 billion",
-            "context": "me Minister Narendra Modi that it was worth some “$500 billion.” Trump also said the deal involved the purchase"
-          }
-        ],
-        "wordsRead": 295
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "What Vietnam’s US trade deal leaves unresolved after G20 signing",
-        "u": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
-        "publishedAt": "2026-12-15T06:49:01.000Z",
-        "retrievedAt": "2026-12-15T09:51:22.652Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "US, Vietnam set to ink trade deal",
-        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869508",
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "retrievedAt": "2026-12-15T09:51:25.632Z",
-        "read": "headline only"
-      },
-      {
         "n": "Nikkei Asia",
         "b": "centre",
         "labelSource": {
@@ -258,8 +359,13 @@
         "t": "US signs trade deals with Vietnam and India at G20 in Miami",
         "u": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami",
         "publishedAt": null,
-        "retrievedAt": "2026-12-15T09:51:26.869Z",
-        "read": "headline only"
+        "retrievedAt": "2026-12-16T05:46:19.641Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "NEW YORK/WASHINGTON -- The …"
+        ],
+        "figures": [],
+        "wordsRead": 44
       }
     ],
     "views": [
@@ -275,47 +381,20 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "US signs trade deals with Vietnam and India at G20",
-            "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "outlet": "Globe and Mail",
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 1,
+            "evidenceIndex": 0,
             "headline": "U.S. signs trade deal with India at G20",
             "url": "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 2,
-            "headline": "Trump expected to sign trade deal with Vietnam at G20 summit",
-            "url": "https://www.theglobeandmail.com/world/article-trump-g20-vietnam-trade-deal/"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 3,
-            "headline": "US and India sign trade deal worth 'at least $500 billion' on sidelines of G20 summit",
-            "url": "https://www.euronews.com/2026/12/15/us-and-india-sign-trade-deal-worth-at-least-500-billion-on-sidelines-of-g20-summit"
           },
           {
             "outlet": "Nikkei Asia",
             "outletId": "nikkeiasia",
             "lean": "centre",
             "country": "JP",
-            "evidenceIndex": 8,
+            "evidenceIndex": 1,
             "headline": "US signs trade deals with Vietnam and India at G20 in Miami",
             "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami"
           }
@@ -336,55 +415,12 @@
       "name": null,
       "reason": "coverage sits on one side only (centre)"
     },
-    "offAxis": [
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 4,
-        "headline": "India and US sign $500bn trade deal",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 5,
-        "headline": "US, India sign trade deal on G20 summit sidelines",
-        "url": "https://www.arabnews.com/world/us-india-sign-trade-deal-on-g20-summit-sidelines-3016490",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 6,
-        "headline": "What Vietnam’s US trade deal leaves unresolved after G20 signing",
-        "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 7,
-        "headline": "US, Vietnam set to ink trade deal",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869508",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
-      }
-    ],
+    "offAxis": [],
     "verification": {
       "attempted": true,
       "terms": [
         "India",
         "Vietnam",
-        "What Vietnam",
-        "Trump",
         "Miami"
       ],
       "attempts": [
@@ -396,8 +432,6 @@
           "terms": [
             "India",
             "Vietnam",
-            "What Vietnam",
-            "Trump",
             "Miami"
           ]
         },
@@ -478,7 +512,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1nwogro",
+    "id": "c12gnqso",
     "regions": [
       "India",
       "Global"
@@ -486,253 +520,32 @@
     "regionEvidence": {
       "scores": {
         "Canada": 0,
-        "India": 3,
+        "India": 4,
         "Europe": 1
       },
       "matched": {
         "India": [
-          "india"
+          "india",
+          "(an outlet from the region covered it)"
         ],
         "Europe": [
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-14T17:19:09.000Z",
-    "lastSeen": "2026-12-15T00:00:00.000Z",
+    "firstSeen": "2026-12-14T08:23:41.000Z",
+    "lastSeen": "2026-12-16T02:53:00.000Z",
     "outletCount": 2,
     "outlets": [
-      "Euronews",
-      "Taipei Times"
+      "BBC News",
+      "Scroll.in"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 2 outlets",
     "clustering": {
-      "min": 0.5055452706739144,
-      "max": 0.5055452706739144,
-      "pairs": 1,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
-        "u": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
-        "publishedAt": "2026-12-14T17:19:09.000Z",
-        "retrievedAt": "2026-12-15T09:50:58.790Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Agnimitra Paul, a state minister, said \"57 people are still inside,\" describing it as \"a very difficult and grim situation.\"",
-          "\"We are waiting for information about those trapped inside, but authorities are avoiding …"
-        ],
-        "figures": [],
-        "wordsRead": 335
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Rescuers rush to reach 48 trapped after mine blast",
-        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869509",
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "retrievedAt": "2026-12-15T09:51:25.632Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“We are waiting for information about those trapped inside, but authorities are avoiding us,” said Simran Das, 27, whose husband was among the missing.",
-          "“Out of the five rescued, two have died,” state minister Ajay Poddar said.",
-          "“It was a matter of time until the disaster struck ... safety norms were compromised here,” he said."
-        ],
-        "figures": [],
-        "wordsRead": 867
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 0,
-            "headline": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
-            "url": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "only 1 of 2 items come from outlets placed on the left-right axis"
-    },
-    "offAxis": [
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 1,
-        "headline": "Rescuers rush to reach 48 trapped after mine blast",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869509",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Rescuers",
-        "India"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cltm5vc",
-    "regions": [
-      "Europe",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 15
-      },
-      "matched": {
-        "Europe": [
-          "european commission",
-          "germany",
-          "italy",
-          "ukraine",
-          "europe",
-          "european",
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-15T03:00:00.000Z",
-    "lastSeen": "2026-12-15T08:08:27.000Z",
-    "outletCount": 5,
-    "outlets": [
-      "BBC News",
-      "Euronews",
-      "Politico Europe",
-      "Brussels Signal",
-      "Al Jazeera"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
-    "clustering": {
-      "min": 0.37563581241749017,
-      "max": 0.4937027509258506,
-      "pairs": 4,
+      "min": 0.4335665080020411,
+      "max": 0.4676303452317601,
+      "pairs": 2,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -743,104 +556,79 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T08:08:27.000Z",
-        "retrievedAt": "2026-12-15T09:50:35.842Z",
+        "t": "Massive search operation after mine explosion in West Bengal",
+        "u": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T11:15:07.000Z",
+        "retrievedAt": "2026-12-16T05:45:35.015Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Ukraine's Volodymyr Zelensky, who wasn't invited to attend, said only \"pressure from the world, and first and foremost from America\" can end the conflict.",
-          "Addressing the assembled leaders at the dinner, Trump said there were people in the room \"I do not like... there are a few that I don't even respect in the …",
-          "He also said he \"condemns the illegal invasion of Ukraine unreservedly, and we will stand by Ukraine for as long as it takes\"."
+          "Families of more than 50 miners are anxiously waiting for rescuers …"
         ],
         "figures": [],
-        "wordsRead": 926
+        "wordsRead": 115
       },
       {
-        "n": "Euronews",
-        "b": "centre",
+        "n": "Scroll.in",
+        "b": "left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Europe Today: European leaders confront Putin at G20 summit",
-        "u": "https://www.euronews.com/2026/12/15/europe-today-european-leaders-confront-putin-at-g20-summit",
-        "publishedAt": "2026-12-15T07:02:58.000Z",
-        "retrievedAt": "2026-12-15T09:50:58.790Z",
+        "t": "Bengal mine blast: Seven dead, search for over 50 continues",
+        "u": "https://scroll.in/latest/1097779/bengal-mine-blast-seven-dead-search-for-over-50-continues?utm_source=rss&utm_medium=public",
+        "publishedAt": "2026-12-16T02:53:00.000Z",
+        "retrievedAt": "2026-12-16T05:45:46.943Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "European leaders have confronted Russian President Vladimir Putin over the war in Ukraine as US President Donald Trump opened the G20 summit at his golf resort in Miami."
+          "“Officials had earlier expected to reach the final level within 12 to 14 hours by this morning, but the incident involving the five rescue personnel and the dangerous gas …"
         ],
         "figures": [],
-        "wordsRead": 288
+        "wordsRead": 297
       },
       {
-        "n": "Politico Europe",
-        "b": "centre",
+        "n": "Scroll.in",
+        "b": "left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Europe finally spoke to Putin at the G20 — he just wasn’t listening",
-        "u": "https://www.politico.eu/article/europe-vladimir-putin-g20-summit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-        "publishedAt": "2026-12-15T03:00:00.000Z",
-        "retrievedAt": "2026-12-15T09:51:00.209Z",
+        "t": "Bengal coal mine blast: One killed, over 50 trapped",
+        "u": "https://scroll.in/latest/1097732/bengal-coal-mine-blast-two-killed-over-50-trapped?utm_source=rss&utm_medium=public",
+        "publishedAt": "2026-12-14T08:23:41.000Z",
+        "retrievedAt": "2026-12-16T05:45:46.943Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "French President Emmanuel Macron told the group that Moscow had to end its “12-year war of aggression against Ukraine,” referring to Russia’s annexation of Ukraine’s Crimean peninsula in 2014.",
-          "“I want to thank all the leaders at the G20 who were honest, pushed back on Putin, and supported Ukraine,” he said in a post on social media .",
-          "“Dear Donald, you have stated time and again that you want to end this war,” she said."
+          "One worker was killed and more than 50 are feared trapped after an explosion in …"
         ],
         "figures": [],
-        "wordsRead": 1097
-      },
-      {
-        "n": "Brussels Signal",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "European leaders confront Putin at G20 as he denies ‘invasion’ of Ukraine",
-        "u": "https://brusselssignal.eu/2026/12/european-leaders-confront-putin-at-g20-as-he-denies-invasion-of-ukraine/",
-        "publishedAt": "2026-12-15T05:00:33.000Z",
-        "retrievedAt": "2026-12-15T09:51:08.692Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“There is one person who could end the killing now and bring about a permanent ceasefire, and that is President Putin,” he said.",
-          "Italy, Germany, Britain and the European Commission told the Russian president that only he could end the war, as Donald Trump announced short holiday truces agreed with Moscow.",
-          "Echoing summit host Trump’s view that nobody was winning the war, Burnham said Russian forces had barely …"
-        ],
-        "figures": [],
-        "wordsRead": 683
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-        "u": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
-        "publishedAt": "2026-12-15T07:03:02.000Z",
-        "retrievedAt": "2026-12-15T09:51:15.898Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "A trilateral meeting between Russia, the United States and China was held at the highest level on November 19 in Shenzhen on the sidelines of the APEC Forum at PRC …",
-          "In a defiant speech to the forum of world leaders, Russian President Vladimir Putin addressed the G20 on Monday about the ongoing war with Ukraine , sanctions and the global …",
-          "It is obvious that the global economic architecture is shifting, driven by several fundamental trends."
-        ],
-        "figures": [],
-        "wordsRead": 990
+        "wordsRead": 157
       }
     ],
     "views": [
       {
         "side": "left",
         "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "Scroll.in",
+            "outletId": "scroll-in",
+            "lean": "left",
+            "country": "IN",
+            "evidenceIndex": 1,
+            "headline": "Bengal mine blast: Seven dead, search for over 50 continues",
+            "url": "https://scroll.in/latest/1097779/bengal-mine-blast-seven-dead-search-for-over-50-continues?utm_source=rss&utm_medium=public"
+          },
+          {
+            "outlet": "Scroll.in",
+            "outletId": "scroll-in",
+            "lean": "left",
+            "country": "IN",
+            "evidenceIndex": 2,
+            "headline": "Bengal coal mine blast: One killed, over 50 trapped",
+            "url": "https://scroll.in/latest/1097732/bengal-coal-mine-blast-two-killed-over-50-trapped?utm_source=rss&utm_medium=public"
+          }
+        ],
+        "status": "sourced",
         "text": null
       },
       {
@@ -853,514 +641,8 @@
             "lean": "centre",
             "country": "UK",
             "evidenceIndex": 0,
-            "headline": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-            "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 1,
-            "headline": "Europe Today: European leaders confront Putin at G20 summit",
-            "url": "https://www.euronews.com/2026/12/15/europe-today-european-leaders-confront-putin-at-g20-summit"
-          },
-          {
-            "outlet": "Politico Europe",
-            "outletId": "politico-eu",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 2,
-            "headline": "Europe finally spoke to Putin at the G20 — he just wasn’t listening",
-            "url": "https://www.politico.eu/article/europe-vladimir-putin-g20-summit/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "Brussels Signal",
-            "outletId": "brusselssig",
-            "lean": "right",
-            "country": "EU",
-            "evidenceIndex": 3,
-            "headline": "European leaders confront Putin at G20 as he denies ‘invasion’ of Ukraine",
-            "url": "https://brusselssignal.eu/2026/12/european-leaders-confront-putin-at-g20-as-he-denies-invasion-of-ukraine/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 4,
-        "headline": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-        "url": "https://www.aljazeera.com/news/2026/12/15/full-speech-putin-tells-g20-ukraine-war-was-not-an-invasion?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Putin",
-        "European",
-        "Ukraine",
-        "Europe Today",
-        "G20 Ukraine",
-        "Europe"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c16p0sdd",
-    "regions": [
-      "Europe",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 11
-      },
-      "matched": {
-        "Europe": [
-          "european parliament",
-          "france",
-          "strasbourg",
-          "european",
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-14T17:04:09.000Z",
-    "lastSeen": "2026-12-14T22:06:03.000Z",
-    "outletCount": 3,
-    "outlets": [
-      "Euronews",
-      "Haaretz",
-      "Arab News"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
-    "clustering": {
-      "min": 0.3745057468405293,
-      "max": 0.46624453082205186,
-      "pairs": 2,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "French MEP Rima Hassan sanctioned for removing Israeli flag at October 7 event",
-        "u": "https://www.euronews.com/2026/12/14/french-mep-rima-hassan-sanctioned-for-removing-israeli-flag-at-october-7-event",
-        "publishedAt": "2026-12-14T17:04:09.000Z",
-        "retrievedAt": "2026-12-15T09:50:58.790Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“By throwing to the ground the Israeli flag and letting the European flag fall, she undermined the dignity and reputation of the European Parliament,” Metsola said.",
-          "\"Taking down the Israeli flag on the European Parliament’s premises was not an act of 'degradation' but one of protest against the …"
-        ],
-        "figures": [
-          {
-            "value": "€5,000",
-            "context": "days of her daily allowance, amounting to around €5,000. French MEP Rima Hassan was sanctioned on Monday"
-          },
-          {
-            "value": "€350",
-            "context": "r two months and will lose her daily allowance of €350 for 15 days, amounting to €5,250. European Parliam"
-          },
-          {
-            "value": "€5,250",
-            "context": "daily allowance of €350 for 15 days, amounting to €5,250. European Parliament President Roberta Metsola an"
-          }
-        ],
-        "wordsRead": 489
-      },
-      {
-        "n": "Haaretz",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "EU Parliament sanctions French MEP over Israeli flag removal",
-        "u": "https://www.haaretz.com/world-news/2026-12-14/ty-article/.premium/eu-parliament-sanctions-french-mep-over-israeli-flag-removal/000001a2-759a-d2a0-a7f3-7fbe631e0000",
-        "publishedAt": "2026-12-14T18:26:12.000Z",
-        "retrievedAt": "2026-12-15T09:51:11.846Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "EU parliament sanctions French lawmaker over Israeli flag incident",
-        "u": "https://www.arabnews.com/world/eu-parliament-sanctions-french-lawmaker-over-israeli-flag-incident-3016491",
-        "publishedAt": "2026-12-14T22:06:03.000Z",
-        "retrievedAt": "2026-12-15T09:51:18.447Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The parliament said its president, Roberta Metsola, imposed a penalty on Rima Hassan, a Palestinian-origin lawmaker with the France Unbowed (LFI) party, for “compromising the maintenance of security …"
-        ],
-        "figures": [],
-        "wordsRead": 284
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
-            "evidenceIndex": 1,
-            "headline": "EU Parliament sanctions French MEP over Israeli flag removal",
-            "url": "https://www.haaretz.com/world-news/2026-12-14/ty-article/.premium/eu-parliament-sanctions-french-mep-over-israeli-flag-removal/000001a2-759a-d2a0-a7f3-7fbe631e0000"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 0,
-            "headline": "French MEP Rima Hassan sanctioned for removing Israeli flag at October 7 event",
-            "url": "https://www.euronews.com/2026/12/14/french-mep-rima-hassan-sanctioned-for-removing-israeli-flag-at-october-7-event"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 2,
-        "headline": "EU parliament sanctions French lawmaker over Israeli flag incident",
-        "url": "https://www.arabnews.com/world/eu-parliament-sanctions-french-lawmaker-over-israeli-flag-incident-3016491",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Israeli",
-        "French MEP Rima Hassan",
-        "EU Parliament",
-        "French MEP",
-        "October",
-        "French"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c1h5lis3",
-    "regions": [
-      "Europe",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 3
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "serbia"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-13T12:47:50.000Z",
-    "lastSeen": "2026-12-15T09:11:17.000Z",
-    "outletCount": 2,
-    "outlets": [
-      "NPR",
-      "Globe and Mail"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 2 outlets",
-    "clustering": {
-      "min": 0.44922567987300666,
-      "max": 0.44922567987300666,
-      "pairs": 1,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "NPR",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Explosions in explosives factory in Serbia kill 14, displace thousands",
-        "u": "https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands",
-        "publishedAt": "2026-12-15T09:11:17.000Z",
-        "retrievedAt": "2026-12-15T09:50:34.606Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Serbia increases security at military facilities after explosives factory blasts kill 14",
-        "u": "https://www.theglobeandmail.com/world/article-serbia-factory-explosion-1213/",
-        "publishedAt": "2026-12-13T12:47:50.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“It was a disaster, everything is destroyed,” said Nenad Jevdjenovic, whose house was 500 metres in a straight line from the complex.",
-          "Acting Health Minister Zlatibor Loncar said that Saturday’s influx of patients from Baric was “unlike anything I have seen in the past 30 years.”",
-          "Another explosion followed and “threw us around the house like ragdolls,” he said."
-        ],
-        "figures": [],
-        "wordsRead": 901
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "NPR",
-            "outletId": "npr",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "Explosions in explosives factory in Serbia kill 14, displace thousands",
-            "url": "https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "Serbia increases security at military facilities after explosives factory blasts kill 14",
-            "url": "https://www.theglobeandmail.com/world/article-serbia-factory-explosion-1213/"
+            "headline": "Massive search operation after mine explosion in West Bengal",
+            "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
           }
         ],
         "status": "sourced",
@@ -1382,19 +664,17 @@
     "verification": {
       "attempted": true,
       "terms": [
-        "Serbia",
-        "Explosions"
+        "Bengal",
+        "West Bengal",
+        "Massive",
+        "Seven"
       ],
       "attempts": [
         {
           "source": "federal-register",
           "name": "US Federal Register",
-          "attempted": true,
-          "found": [],
-          "terms": [
-            "Serbia",
-            "Explosions"
-          ]
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
         },
         {
           "source": "csis-canada",
@@ -1473,64 +753,45 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "cysus3m",
+    "id": "c13qwmnk",
     "regions": [
+      "Europe",
       "Global"
     ],
     "regionEvidence": {
       "scores": {
         "Canada": 1,
         "India": 0,
-        "Europe": 1
+        "Europe": 4
       },
       "matched": {
         "Canada": [
           "(an outlet from the region covered it)"
         ],
         "Europe": [
+          "ukraine",
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-14T21:04:50.000Z",
-    "lastSeen": "2026-12-15T02:06:56.000Z",
-    "outletCount": 6,
+    "firstSeen": "2026-12-15T15:07:14.000Z",
+    "lastSeen": "2026-12-15T21:32:38.000Z",
+    "outletCount": 4,
     "outlets": [
-      "Guardian US",
       "BBC News",
-      "The Daily Caller",
       "Globe and Mail",
-      "Arab News",
+      "Euronews",
       "South China Morning Post"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 6 outlets",
+    "tierBasis": "reported independently by 4 outlets",
     "clustering": {
-      "min": 0.3600065520859973,
-      "max": 0.6653140677081923,
-      "pairs": 10,
+      "min": 0.45953071695998793,
+      "max": 0.5402563510014522,
+      "pairs": 4,
       "prunedForCohesion": 0
     },
     "sources": [
-      {
-        "n": "Guardian US",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Judge dismisses Trump officials’ classified leak charges against James Comey",
-        "u": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
-        "publishedAt": "2026-12-14T22:09:26.000Z",
-        "retrievedAt": "2026-12-15T09:50:32.880Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“To bring a charge … the government must either institute an information within five years of the commission of the offense … or a grand jury must return an indictment …",
-          "“This frivolous prosecution further demonstrates that the Department of Justice has abandoned its principles repeatedly in order to attempt a …"
-        ],
-        "figures": [],
-        "wordsRead": 517
-      },
       {
         "n": "BBC News",
         "b": "centre",
@@ -1538,36 +799,18 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Judge throws out classified leak case against former FBI boss James Comey",
-        "u": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T02:06:56.000Z",
-        "retrievedAt": "2026-12-15T09:50:35.842Z",
+        "t": "Russia and Ukraine begin largest prisoner exchange of the war",
+        "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T21:32:38.000Z",
+        "retrievedAt": "2026-12-16T05:45:35.015Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"It's impossible for us to win in the Washington court…it's very unfair,\" Trump said on Monday, speaking to reporters from the G20 summit he is hosting in Florida.",
-          "\"Courts do not saw a sentence in two, discard half, and then graft the remainder onto a different provision,\" …"
+          "Ukrainian President Volodymyr Zelensky said \"seriously ill and severely wounded\" people were among the Ukrainians who were freed.",
+          "\"I know how eagerly their loved ones are waiting for them at home and how much they long to embrace their family members once again,\" Lantratova said in a Telegram …",
+          "The first stage of a …"
         ],
         "figures": [],
-        "wordsRead": 479
-      },
-      {
-        "n": "The Daily Caller",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Trump-Appointed Judge Throws Out Comey Charge",
-        "u": "https://dailycaller.com/2026/12/14/judge-throws-out-comey-charge",
-        "publishedAt": "2026-12-14T21:18:37.000Z",
-        "retrievedAt": "2026-12-15T09:50:44.563Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“Judge McFadden’s ruling was not on the merits but instead held that the serious allegations of James Comey leaking national defense information occurred outside the statute of limitations and was …",
-          "“The Court simply holds that the …"
-        ],
-        "figures": [],
-        "wordsRead": 372
+        "wordsRead": 547
       },
       {
         "n": "Globe and Mail",
@@ -1576,37 +819,38 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "U.S. judge dismisses Trump administration’s latest prosecution of ex-FBI chief Comey",
-        "u": "https://www.theglobeandmail.com/world/article-trump-fbi-comey-judge/",
-        "publishedAt": "2026-12-14T21:05:15.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
+        "t": "Russia, Ukraine exchange 500 POWs each in first stage of prisoner swap",
+        "u": "https://www.theglobeandmail.com/world/article-russia-ukraine-war-prisoner-swap/",
+        "publishedAt": "2026-12-15T20:39:01.000Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "McFadden, a Trump appointee, said the charging document was “a legal nullity and cannot serve as a basis for prosecuting Comey,” adding that the Justice Department had adopted a view …",
-          "Comey has disputed the allegations, and his lawyers have said that no charges were brought after the episode was investigated twice during Trump’s first 2017-2021 term.",
-          "Justice Department’s case accusing former …"
+          "Zelensky also urged Ukraine’s partners to condemn Russian attacks that he said were aimed at “ordinary civilian targets” in the capital and elsewhere, even as Witkoff and Kushner were headed …",
+          "He said he initially feared he was being transferred to another prison but “eventually, we realized that it was all over.”",
+          "Some have been held in Russian captivity since 2022,” Zelensky said in his message that thanked the United States for its mediation."
         ],
         "figures": [],
-        "wordsRead": 621
+        "wordsRead": 976
       },
       {
-        "n": "Arab News",
-        "b": "varies",
+        "n": "Euronews",
+        "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Judge dismisses classified leak case against ex-FBI director James Comey",
-        "u": "https://www.arabnews.com/world/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey-3016487",
-        "publishedAt": "2026-12-14T21:39:56.000Z",
-        "retrievedAt": "2026-12-15T09:51:18.447Z",
+        "t": "Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says",
+        "u": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says",
+        "publishedAt": "2026-12-15T15:39:40.000Z",
+        "retrievedAt": "2026-12-16T05:45:54.119Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“Today’s ruling does not bar a grand jury from investigating Comey or a timely indictment against him,” McFadden wrote.",
-          "Trump was asked during the Group of 20 summit at …"
+          "\"We believe and hope that they are out there, that they are alive, and that they will come back,\" she said.",
+          "\"He's been missing for a year and four months now, on the Sumy front near Yunakivka,\" he said, referring to a village in northern Ukraine.",
+          "When asked what he would say to his son …"
         ],
         "figures": [],
-        "wordsRead": 293
+        "wordsRead": 551
       },
       {
         "n": "South China Morning Post",
@@ -1615,10 +859,10 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "US judge dismisses Justice Department’s latest case against ex-FBI chief Comey",
-        "u": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
-        "publishedAt": "2026-12-14T21:04:50.000Z",
-        "retrievedAt": "2026-12-15T09:51:22.652Z",
+        "t": "Russia and Ukraine undertake major prisoner swap in Belarus",
+        "u": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
+        "publishedAt": "2026-12-15T15:07:14.000Z",
+        "retrievedAt": "2026-12-16T05:46:15.847Z",
         "read": "headline and feed excerpt"
       }
     ],
@@ -1626,18 +870,8 @@
       {
         "side": "left",
         "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Guardian US",
-            "outletId": "guardian-us",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "Judge dismisses Trump officials’ classified leak charges against James Comey",
-            "url": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations"
-          }
-        ],
-        "status": "sourced",
+        "outlets": [],
+        "status": "not sourced",
         "text": null
       },
       {
@@ -1649,18 +883,27 @@
             "outletId": "bbc",
             "lean": "centre",
             "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "Judge throws out classified leak case against former FBI boss James Comey",
-            "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+            "evidenceIndex": 0,
+            "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Globe and Mail",
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 3,
-            "headline": "U.S. judge dismisses Trump administration’s latest prosecution of ex-FBI chief Comey",
-            "url": "https://www.theglobeandmail.com/world/article-trump-fbi-comey-judge/"
+            "evidenceIndex": 1,
+            "headline": "Russia, Ukraine exchange 500 POWs each in first stage of prisoner swap",
+            "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-war-prisoner-swap/"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 2,
+            "headline": "Ukraine and Russia swap 500 POWs each in large-scale exchange, Zelenskyy says",
+            "url": "https://www.euronews.com/2026/12/15/ukraine-and-russia-swap-500-pows-each-in-large-scale-exchange-zelenskyy-says"
           }
         ],
         "status": "sourced",
@@ -1669,15 +912,257 @@
       {
         "side": "right",
         "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "coverage sits on one side only (centre)"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 3,
+        "headline": "Russia and Ukraine undertake major prisoner swap in Belarus",
+        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Ukraine",
+        "Russia",
+        "POWs",
+        "Zelenskyy",
+        "Belarus"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1qxku2q",
+    "regions": [
+      "Europe",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 1,
+        "Europe": 4
+      },
+      "matched": {
+        "India": [
+          "(an outlet from the region covered it)"
+        ],
+        "Europe": [
+          "ukraine",
+          "european"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-15T23:18:47.000Z",
+    "lastSeen": "2026-12-16T02:15:17.000Z",
+    "outletCount": 3,
+    "outlets": [
+      "Fox News",
+      "The Hindu",
+      "Arab News"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 3 outlets",
+    "clustering": {
+      "min": 0.38464904149566076,
+      "max": 0.5664771580635011,
+      "pairs": 2,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Fox News",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+        "u": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
+        "publishedAt": "2026-12-15T23:18:47.000Z",
+        "retrievedAt": "2026-12-16T05:45:40.009Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"The problem with this legitimacy is that he (Putin) demonstrates that he's looking for how to find reasons not to end the war,\" Zelenskyy said.",
+          "In an interview with Reuters , Zelenskyy pushed back against pressure from Washington and Moscow after Trump said at the G20 summit in Florida that \"it takes two to tango\" …",
+          "On Tuesday, Trump also told reporters at a closing G20 news conference that he made the ‘two to tango’ comment because he is …"
+        ],
+        "figures": [],
+        "wordsRead": 791
+      },
+      {
+        "n": "The Hindu",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
+        "u": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
+        "publishedAt": "2026-12-16T02:15:17.000Z",
+        "retrievedAt": "2026-12-16T05:45:48.217Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Trump said, adding that his relationship with Putin, who ordered the invasion of Ukraine in 2022, was “a positive, not a negative.”",
+          "On Tuesday (December 15, 2026), the 80-year-old U.S. leader said he was “neutral” in the five-year-old conflict but repeatedly defended his relationship with Mr.",
+          "“Let me tell you, I’m here to make peace,” Mr."
+        ],
+        "figures": [],
+        "wordsRead": 837
+      },
+      {
+        "n": "Arab News",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
+        "u": "https://www.arabnews.com/world/trump-deepens-zelensky-rift-as-ukraine-war-hijacks-g20-summit-3016637",
+        "publishedAt": "2026-12-16T00:10:19.000Z",
+        "retrievedAt": "2026-12-16T05:46:12.407Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "British Prime Minister Andy Burnham, whose country takes over leadership of the G20 next year, said the day’s “excellent” talks were “soured only by a wildly inaccurate and highly insulting …",
+          "“I think Zelensky should go through an election,” said Trump, brushing off the fact that rights groups and observers have cast doubt on Russian elections.",
+          "“If they’re going to do guardrails, we’re …"
+        ],
+        "figures": [],
+        "wordsRead": 638
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
         "outlets": [
           {
-            "outlet": "The Daily Caller",
-            "outletId": "dailycaller",
+            "outlet": "The Hindu",
+            "outletId": "thehindu",
+            "lean": "lean_left",
+            "country": "IN",
+            "evidenceIndex": 1,
+            "headline": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
+            "url": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "Fox News",
+            "outletId": "foxnews",
             "lean": "right",
             "country": "US",
-            "evidenceIndex": 2,
-            "headline": "Trump-Appointed Judge Throws Out Comey Charge",
-            "url": "https://dailycaller.com/2026/12/14/judge-throws-out-comey-charge"
+            "evidenceIndex": 0,
+            "headline": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+            "url": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election"
           }
         ],
         "status": "sourced",
@@ -1694,31 +1179,20 @@
         "outletId": "arabnews",
         "lean": "varies",
         "country": "SA",
-        "evidenceIndex": 4,
-        "headline": "Judge dismisses classified leak case against ex-FBI director James Comey",
-        "url": "https://www.arabnews.com/world/judge-dismisses-classified-leak-case-against-ex-fbi-director-james-comey-3016487",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 5,
-        "headline": "US judge dismisses Justice Department’s latest case against ex-FBI chief Comey",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378069/us-judge-dismisses-justice-departments-latest-prosecution-ex-fbi-chief-james-comey",
+        "evidenceIndex": 2,
+        "headline": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
+        "url": "https://www.arabnews.com/world/trump-deepens-zelensky-rift-as-ukraine-war-hijacks-g20-summit-3016637",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "James Comey",
-        "Judge",
+        "Ukraine",
         "Trump",
-        "Comey",
-        "Trump-Appointed Judge Throws Out",
-        "Justice Department"
+        "Zelenskyy",
+        "Zelensky",
+        "Putin"
       ],
       "attempts": [
         {
@@ -1727,12 +1201,11 @@
           "attempted": true,
           "found": [],
           "terms": [
-            "James Comey",
-            "Judge",
+            "Ukraine",
             "Trump",
-            "Comey",
-            "Trump-Appointed Judge Throws Out",
-            "Justice Department"
+            "Zelenskyy",
+            "Zelensky",
+            "Putin"
           ]
         },
         {
@@ -1812,7 +1285,212 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c12j5z7e",
+    "id": "c1qgp21j",
+    "regions": [
+      "Europe",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 3
+      },
+      "matched": {
+        "Europe": [
+          "spain"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-16T02:37:15.000Z",
+    "lastSeen": "2026-12-16T04:09:44.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "Al Jazeera",
+      "Arab News"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.7177931143886355,
+      "max": 0.7177931143886355,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Al Jazeera",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Barcelona team bus attacked by Zaragoza fans",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
+        "publishedAt": "2026-12-16T02:37:15.000Z",
+        "retrievedAt": "2026-12-16T05:46:09.908Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "Arab News",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Barcelona team bus attacked before match against Zaragoza",
+        "u": "https://www.arabnews.com/football/barcelona-team-bus-attacked-before-match-against-zaragoza-3016648",
+        "publishedAt": "2026-12-16T04:09:44.000Z",
+        "retrievedAt": "2026-12-16T05:46:12.407Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“Real Zaragoza strongly condemns the acts of vandalism suffered by the FC Barcelona bus upon …"
+        ],
+        "figures": [],
+        "wordsRead": 152
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "only 0 of 2 items come from outlets placed on the left-right axis"
+    },
+    "offAxis": [
+      {
+        "outlet": "Al Jazeera",
+        "outletId": "aljazeera",
+        "lean": "varies",
+        "country": "QA",
+        "evidenceIndex": 0,
+        "headline": "Barcelona team bus attacked by Zaragoza fans",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
+        "reason": "lean \"varies\" is not a left-right position"
+      },
+      {
+        "outlet": "Arab News",
+        "outletId": "arabnews",
+        "lean": "varies",
+        "country": "SA",
+        "evidenceIndex": 1,
+        "headline": "Barcelona team bus attacked before match against Zaragoza",
+        "url": "https://www.arabnews.com/football/barcelona-team-bus-attacked-before-match-against-zaragoza-3016648",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Barcelona",
+        "Zaragoza"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "cc57kmb",
     "regions": [
       "Global"
     ],
@@ -1831,23 +1509,687 @@
         ]
       }
     },
-    "firstSeen": "2026-12-14T07:35:31.000Z",
-    "lastSeen": "2026-12-14T22:18:11.000Z",
-    "outletCount": 6,
+    "firstSeen": "2026-12-15T19:48:41.000Z",
+    "lastSeen": "2026-12-16T02:56:01.000Z",
+    "outletCount": 7,
     "outlets": [
-      "NPR",
-      "BBC News",
-      "Fox News",
+      "Mother Jones",
+      "Guardian US",
       "The Daily Caller",
       "Globe and Mail",
+      "Euronews",
+      "Al Jazeera",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 7 outlets",
+    "clustering": {
+      "min": 0.3762153843289444,
+      "max": 0.8331946528872457,
+      "pairs": 14,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Mother Jones",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Border Patrol Agent Charged With Murder of Alex Pretti",
+        "u": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
+        "publishedAt": "2026-12-15T22:09:51.000Z",
+        "retrievedAt": "2026-12-16T05:45:31.003Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Ochoa called the people on the scene “agitators, if not insurrectionists” in a statement he gave to federal investigators in June.",
+          "Since they had things like protective goggles, he believed this was “maybe a well-funded criminal conspiracy because this equipment costs money.”",
+          "On the day of the shooting, according to the state of Minnesota’s criminal complaint against Ochoa, Pretti was filming immigration officers."
+        ],
+        "figures": [],
+        "wordsRead": 705
+      },
+      {
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+        "u": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+        "publishedAt": "2026-12-15T22:18:24.000Z",
+        "retrievedAt": "2026-12-16T05:45:32.241Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“At 9:01:08, Mr Pretti said his apparent last words: ‘We didn’t do anything,’” according to the complaint.",
+          "“Mr Ochoa will return to Minneapolis, and he will face charges here,” Moriarty said.",
+          "“But the evidence put forward today confirms what our eyes saw in January: the execution of our son, whose last act was to help a fellow Minnesotan,” their statement said."
+        ],
+        "figures": [],
+        "wordsRead": 1184
+      },
+      {
+        "n": "The Daily Caller",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Border Patrol Agent Charged With Murder In Killing Of Alex Pretti",
+        "u": "https://dailycaller.com/2026/12/15/border-patrol-agent-charged-murder-killing-alex-pretti-jesus-och",
+        "publishedAt": "2026-12-15T21:07:55.000Z",
+        "retrievedAt": "2026-12-16T05:45:42.518Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Acting Deputy Attorney General Trent McCotter said the Department of Justice will “fight politicized local DAs who weaponize prosecutions against federal officers while ignoring rampant crime in their own cities.”",
+          "A spokesperson for The Department of Homeland Security told the Daily Caller that “Minnesota’s failed sanctuary policies …"
+        ],
+        "figures": [],
+        "wordsRead": 479
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "U.S. Border Patrol agent charged in shooting death of Alex Pretti in Minneapolis",
+        "u": "https://www.theglobeandmail.com/world/article-ice-alex-pretti-minneapolis-shooting/",
+        "publishedAt": "2026-12-15T19:48:41.000Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“The path to justice for Alex has been torturous and cruel for our family,” said Mr.",
+          "“Federal officers acting in the course of their official duties can only be investigated and charged by other Federal agencies,” the department said in a post on X.",
+          "The union that represents Border Patrol workers, the National Border Patrol Council, wrote in a post on X that they “stand with and will continue to defend our member, Border …"
+        ],
+        "figures": [],
+        "wordsRead": 1362
+      },
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+        "u": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+        "publishedAt": "2026-12-15T21:05:12.000Z",
+        "retrievedAt": "2026-12-16T05:45:54.119Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "In a statement, Minneapolis Mayor Jacob Frey said Pretti had \"dedicated his life to caring for others and died trying to protect his Minneapolis neighbors.\""
+        ],
+        "figures": [],
+        "wordsRead": 254
+      },
+      {
+        "n": "Al Jazeera",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "US Border Patrol agent charged with murder of Alex Pretti",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+        "publishedAt": "2026-12-16T02:56:01.000Z",
+        "retrievedAt": "2026-12-16T05:46:09.908Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+        "publishedAt": "2026-12-15T20:02:01.000Z",
+        "retrievedAt": "2026-12-16T05:46:15.847Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Mother Jones",
+            "outletId": "motherjones",
+            "lean": "left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Border Patrol Agent Charged With Murder of Alex Pretti",
+            "url": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/"
+          },
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 1,
+            "headline": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
+            "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 3,
+            "headline": "U.S. Border Patrol agent charged in shooting death of Alex Pretti in Minneapolis",
+            "url": "https://www.theglobeandmail.com/world/article-ice-alex-pretti-minneapolis-shooting/"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 4,
+            "headline": "US immigration officer charged over fatal shooting of nurse Alex Pretti",
+            "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "The Daily Caller",
+            "outletId": "dailycaller",
+            "lean": "right",
+            "country": "US",
+            "evidenceIndex": 2,
+            "headline": "Border Patrol Agent Charged With Murder In Killing Of Alex Pretti",
+            "url": "https://dailycaller.com/2026/12/15/border-patrol-agent-charged-murder-killing-alex-pretti-jesus-och"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "Al Jazeera",
+        "outletId": "aljazeera",
+        "lean": "varies",
+        "country": "QA",
+        "evidenceIndex": 5,
+        "headline": "US Border Patrol agent charged with murder of Alex Pretti",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+        "reason": "lean \"varies\" is not a left-right position"
+      },
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 6,
+        "headline": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Alex Pretti",
+        "Border Patrol Agent Charged",
+        "With Murder In Killing",
+        "U.S. Border Patrol",
+        "US Border Patrol",
+        "Of Alex Pretti"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Alex Pretti",
+            "Border Patrol Agent Charged",
+            "With Murder In Killing",
+            "U.S. Border Patrol",
+            "US Border Patrol",
+            "Of Alex Pretti"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c16v79ml",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 1,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ],
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-15T11:57:30.000Z",
+    "lastSeen": "2026-12-15T17:53:02.000Z",
+    "outletCount": 5,
+    "outlets": [
+      "BBC News",
+      "The Daily Caller",
+      "Globe and Mail",
+      "Euronews",
       "Haaretz"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 6 outlets",
+    "tierBasis": "reported independently by 5 outlets",
     "clustering": {
-      "min": 0.36694653980227065,
-      "max": 0.5897905667830851,
-      "pairs": 14,
+      "min": 0.389918996807278,
+      "max": 0.6034605682193064,
+      "pairs": 7,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Three people injured after planes clip tails at JFK airport in New York",
+        "u": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T12:51:18.000Z",
+        "retrievedAt": "2026-12-16T05:45:35.015Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The tails of two planes collided on the tarmac at New York's John F Kennedy airport, leaving three people …"
+        ],
+        "figures": [],
+        "wordsRead": 196
+      },
+      {
+        "n": "The Daily Caller",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Injuries Reported After Two Planes Collide At JFK International Airport",
+        "u": "https://dailycaller.com/2026/12/15/jfk-airport-crash-planes-collide-delta-endeavor-boeing-injuries",
+        "publishedAt": "2026-12-15T12:55:34.000Z",
+        "retrievedAt": "2026-12-16T05:45:42.518Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The voice of another male boomed through the radio transmission and said, “Yeah guys, we just went by you, it doesn’t - uh - it doesn’t look good.”",
+          "A female flight control operator said …"
+        ],
+        "figures": [],
+        "wordsRead": 346
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Tails of two planes collide on the ground at New York’s JFK Airport",
+        "u": "https://www.theglobeandmail.com/world/article-new-york-jfk-airport-planes-clip-tails/",
+        "publishedAt": "2026-12-15T13:15:35.000Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“You know if anything hit us from behind?” the pilot says to the control tower in audio provided by LiveATC.net, which streams recorded audio from airports.",
+          "“As safety comes before all else, Endeavor Air and Delta will fully co-operate with authorities as they review …"
+        ],
+        "figures": [],
+        "wordsRead": 441
+      },
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Three injured after two planes collide at JFK International Airport",
+        "u": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
+        "publishedAt": "2026-12-15T17:53:02.000Z",
+        "retrievedAt": "2026-12-16T05:45:54.119Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "JFK said the airport was \"operating normally following an incident overnight in which two aircraft tails made contact on the ramp outside a terminal.\"",
+          "“JFK Airport is operating normally …"
+        ],
+        "figures": [],
+        "wordsRead": 292
+      },
+      {
+        "n": "Haaretz",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Three injured as El Al plane and regional jet collide on JFK airport tarmac",
+        "u": "https://www.haaretz.com/israel-news/2026-12-15/ty-article/.premium/three-injured-as-el-al-plane-and-regional-jet-collide-on-jfk-airport-tarmac/000001a2-796c-d04e-adbf-797fd0420000",
+        "publishedAt": "2026-12-15T11:57:30.000Z",
+        "retrievedAt": "2026-12-16T05:46:06.155Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Haaretz",
+            "outletId": "haaretz",
+            "lean": "left",
+            "country": "IL",
+            "evidenceIndex": 4,
+            "headline": "Three injured as El Al plane and regional jet collide on JFK airport tarmac",
+            "url": "https://www.haaretz.com/israel-news/2026-12-15/ty-article/.premium/three-injured-as-el-al-plane-and-regional-jet-collide-on-jfk-airport-tarmac/000001a2-796c-d04e-adbf-797fd0420000"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 0,
+            "headline": "Three people injured after planes clip tails at JFK airport in New York",
+            "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 2,
+            "headline": "Tails of two planes collide on the ground at New York’s JFK Airport",
+            "url": "https://www.theglobeandmail.com/world/article-new-york-jfk-airport-planes-clip-tails/"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 3,
+            "headline": "Three injured after two planes collide at JFK International Airport",
+            "url": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "The Daily Caller",
+            "outletId": "dailycaller",
+            "lean": "right",
+            "country": "US",
+            "evidenceIndex": 1,
+            "headline": "Injuries Reported After Two Planes Collide At JFK International Airport",
+            "url": "https://dailycaller.com/2026/12/15/jfk-airport-crash-planes-collide-delta-endeavor-boeing-injuries"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Three",
+        "New York",
+        "Injuries Reported After Two",
+        "JFK International Airport",
+        "Planes Collide At JFK",
+        "International Airport"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Three",
+            "New York",
+            "Injuries Reported After Two",
+            "JFK International Airport",
+            "Planes Collide At JFK",
+            "International Airport"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1lc2rzm",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 1,
+        "India": 0,
+        "Europe": 0
+      },
+      "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-14T07:35:31.000Z",
+    "lastSeen": "2026-12-15T21:41:15.000Z",
+    "outletCount": 5,
+    "outlets": [
+      "NPR",
+      "Fox News",
+      "Globe and Mail",
+      "Haaretz",
+      "Arab News"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 5 outlets",
+    "clustering": {
+      "min": 0.37203346937171405,
+      "max": 0.5801733377832794,
+      "pairs": 7,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -1861,28 +2203,8 @@
         "t": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
         "u": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
         "publishedAt": "2026-12-14T12:42:40.000Z",
-        "retrievedAt": "2026-12-15T09:50:34.606Z",
+        "retrievedAt": "2026-12-16T05:45:33.756Z",
         "read": "headline and feed excerpt"
-      },
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-        "u": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-14T16:03:02.000Z",
-        "retrievedAt": "2026-12-15T09:50:35.842Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Prime Minister Gadi Eisenkot said his cabinet was \"taking responsibility for our past\".",
-          "The five-member commission will \"comprehensively investigate the facts, circumstances and causes that led to the disaster\" of 7 October, as well as \"the actions taken to address them, and the …",
-          "Eyal Nouri, whose aunt Adina Moshe saw her husband Said killed in the attack before she was taken to Gaza as a hostage, told the BBC: \"We deserve as victims …"
-        ],
-        "figures": [],
-        "wordsRead": 846
       },
       {
         "n": "Fox News",
@@ -1894,7 +2216,7 @@
         "t": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
         "u": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
         "publishedAt": "2026-12-14T14:04:03.000Z",
-        "retrievedAt": "2026-12-15T09:50:41.610Z",
+        "retrievedAt": "2026-12-16T05:45:40.009Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "\"The pain of the war cannot be erased, and the failures of the past cannot be erased, but we can learn from them for the future – first, so that …",
@@ -1902,26 +2224,7 @@
           "\"This isn't a genuine investigative committee aimed at uncovering the truth,\" his Likud party said in a statement."
         ],
         "figures": [],
-        "wordsRead": 978
-      },
-      {
-        "n": "The Daily Caller",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Three Years After Oct. 7, Israel Approves Independent Probe Into Security Failures",
-        "u": "https://dailycaller.com/2026/12/14/israel-investigation-security-failures-oct-7-three-years-later",
-        "publishedAt": "2026-12-14T22:18:11.000Z",
-        "retrievedAt": "2026-12-15T09:50:44.563Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“We cannot erase the failures of the past and we cannot erase the pain of the war, but we can take responsibility for our past and our future,” Eisenkot said …",
-          "Eyal Eshel, the mother of a victim, expressed hope that the commission would “investigate everyone and investigate everything …"
-        ],
-        "figures": [],
-        "wordsRead": 492
+        "wordsRead": 946
       },
       {
         "n": "Globe and Mail",
@@ -1933,7 +2236,7 @@
         "t": "What to know about Israel’s commission of inquiry into Oct. 7 attack",
         "u": "https://www.theglobeandmail.com/world/article-israel-inquiry-oct-7-attack-netanyahu/",
         "publishedAt": "2026-12-14T19:06:10.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "Eisenkot said the investigation was the “surest way to learn and prevent another disaster.”",
@@ -1953,7 +2256,7 @@
         "t": "Israel’s new government launches inquiry into security failures around Oct. 7 attacks",
         "u": "https://www.theglobeandmail.com/world/article-israel-new-government-inquiry-oct-7-attacks/",
         "publishedAt": "2026-12-14T12:32:50.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "“Those of us who suffered the most deserve to know that anyone whose decisions or negligence made this possible will be held responsible, no matter how senior they are,” he …",
@@ -1973,7 +2276,7 @@
         "t": "What to know about Israel's October 7 state inquiry",
         "u": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/all-you-need-to-know-about-israels-october-7-state-inquiry/000001a2-73b7-d6e4-a3e3-73bf22a80000",
         "publishedAt": "2026-12-14T09:42:28.000Z",
-        "retrievedAt": "2026-12-15T09:51:11.846Z",
+        "retrievedAt": "2026-12-16T05:46:06.155Z",
         "read": "headline and feed excerpt"
       },
       {
@@ -1986,7 +2289,20 @@
         "t": "Eisenkot cabinet approves October 7 state inquiry, over three years after attack",
         "u": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/eisenkot-government-to-establish-october-7-state-probe/000001a2-7340-dfa0-a5f2-f7c2d5740000",
         "publishedAt": "2026-12-14T07:35:31.000Z",
-        "retrievedAt": "2026-12-15T09:51:11.846Z",
+        "retrievedAt": "2026-12-16T05:46:06.155Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "Arab News",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Could Oct. 7 inquiry spell the end of Benjamin Netanyahu’s political career?",
+        "u": "https://www.arabnews.com/middle-east/could-oct-7-inquiry-spell-the-end-of-benjamin-netanyahus-political-career-3016537",
+        "publishedAt": "2026-12-15T21:41:15.000Z",
+        "retrievedAt": "2026-12-16T05:46:12.407Z",
         "read": "headline and feed excerpt"
       }
     ],
@@ -2009,7 +2325,7 @@
             "outletId": "haaretz",
             "lean": "left",
             "country": "IL",
-            "evidenceIndex": 6,
+            "evidenceIndex": 4,
             "headline": "What to know about Israel's October 7 state inquiry",
             "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/all-you-need-to-know-about-israels-october-7-state-inquiry/000001a2-73b7-d6e4-a3e3-73bf22a80000"
           },
@@ -2018,7 +2334,7 @@
             "outletId": "haaretz",
             "lean": "left",
             "country": "IL",
-            "evidenceIndex": 7,
+            "evidenceIndex": 5,
             "headline": "Eisenkot cabinet approves October 7 state inquiry, over three years after attack",
             "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/eisenkot-government-to-establish-october-7-state-probe/000001a2-7340-dfa0-a5f2-f7c2d5740000"
           }
@@ -2031,20 +2347,11 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-            "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "outlet": "Globe and Mail",
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 4,
+            "evidenceIndex": 2,
             "headline": "What to know about Israel’s commission of inquiry into Oct. 7 attack",
             "url": "https://www.theglobeandmail.com/world/article-israel-inquiry-oct-7-attack-netanyahu/"
           },
@@ -2053,7 +2360,7 @@
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 5,
+            "evidenceIndex": 3,
             "headline": "Israel’s new government launches inquiry into security failures around Oct. 7 attacks",
             "url": "https://www.theglobeandmail.com/world/article-israel-new-government-inquiry-oct-7-attacks/"
           }
@@ -2070,641 +2377,9 @@
             "outletId": "foxnews",
             "lean": "right",
             "country": "US",
-            "evidenceIndex": 2,
+            "evidenceIndex": 1,
             "headline": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
             "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack"
-          },
-          {
-            "outlet": "The Daily Caller",
-            "outletId": "dailycaller",
-            "lean": "right",
-            "country": "US",
-            "evidenceIndex": 3,
-            "headline": "Three Years After Oct. 7, Israel Approves Independent Probe Into Security Failures",
-            "url": "https://dailycaller.com/2026/12/14/israel-investigation-security-failures-oct-7-three-years-later"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Israel's",
-        "October",
-        "Israel",
-        "What",
-        "Israel Approves Independent Probe",
-        "Into Security Failures"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": true,
-          "found": [],
-          "terms": [
-            "Israel's",
-            "October",
-            "Israel",
-            "What",
-            "Israel Approves Independent Probe",
-            "Into Security Failures"
-          ]
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c7njbc4",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-14T03:04:36.000Z",
-    "lastSeen": "2026-12-14T15:30:22.000Z",
-    "outletCount": 5,
-    "outlets": [
-      "NPR",
-      "BBC News",
-      "Fox News",
-      "Globe and Mail",
-      "Euronews"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
-    "clustering": {
-      "min": 0.3777297322225536,
-      "max": 0.5188765989559859,
-      "pairs": 8,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "NPR",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-        "u": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-        "publishedAt": "2026-12-14T06:46:24.000Z",
-        "retrievedAt": "2026-12-15T09:50:34.606Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-        "u": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-14T15:03:43.000Z",
-        "retrievedAt": "2026-12-15T09:50:35.842Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"Aside from the prefabricated steel shed outside in the yard, our entire house collapsed,\" Guo, who lives in Liujiacha village in Huining, told news agency AFP.",
-          "Chinese President Xi Jinping, who is in the US to attend the G20 …"
-        ],
-        "figures": [],
-        "wordsRead": 391
-      },
-      {
-        "n": "Fox News",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
-        "u": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
-        "publishedAt": "2026-12-14T10:15:09.000Z",
-        "retrievedAt": "2026-12-15T09:50:41.610Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The quake hit Huining County in Gansu province at 5:13 a.m. local time at a depth of 6.2 miles, according to state media.",
-          "Most of the casualties occurred in Gansu, where officials confirmed 59 fatalities …"
-        ],
-        "figures": [],
-        "wordsRead": 357
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "China earthquake death toll rises to 62 as rescuers search in freezing temperatures",
-        "u": "https://www.theglobeandmail.com/world/article-china-earthquake-death-toll-gansu-province/",
-        "publishedAt": "2026-12-14T12:47:01.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Xi said to ensure that those impacted are “kept warm in the cold weather,” according to CCTV.",
-          "By evening – 12 hours after the quake – crews had wrapped up two rounds of searches and the rescue operation was largely over, officials told a news conference from …"
-        ],
-        "figures": [],
-        "wordsRead": 496
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "At least 39 dead, 88 injured after strong earthquake in northwest China",
-        "u": "https://www.theglobeandmail.com/world/article-northwest-china-strong-earthquake/",
-        "publishedAt": "2026-12-14T03:04:36.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Xi said to ensure that those impacted are “kept warm in the cold weather.”",
-          "A strong earthquake struck northwestern China’s Gansu province early Monday, killing at least 39 people …"
-        ],
-        "figures": [],
-        "wordsRead": 293
-      },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
-        "u": "https://www.euronews.com/video/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
-        "publishedAt": "2026-12-14T15:30:22.000Z",
-        "retrievedAt": "2026-12-15T09:50:58.790Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "At least 62 people have been killed and 121 injured …"
-        ],
-        "figures": [],
-        "wordsRead": 102
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "NPR",
-            "outletId": "npr",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-            "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-            "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 3,
-            "headline": "China earthquake death toll rises to 62 as rescuers search in freezing temperatures",
-            "url": "https://www.theglobeandmail.com/world/article-china-earthquake-death-toll-gansu-province/"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 4,
-            "headline": "At least 39 dead, 88 injured after strong earthquake in northwest China",
-            "url": "https://www.theglobeandmail.com/world/article-northwest-china-strong-earthquake/"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 5,
-            "headline": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
-            "url": "https://www.euronews.com/video/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "Fox News",
-            "outletId": "foxnews",
-            "lean": "right",
-            "country": "US",
-            "evidenceIndex": 2,
-            "headline": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
-            "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "China",
-        "Strong",
-        "Deadly"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": true,
-          "found": [],
-          "terms": [
-            "China",
-            "Strong",
-            "Deadly"
-          ]
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cgy9ge9",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-14T20:02:27.000Z",
-    "lastSeen": "2026-12-15T08:04:33.000Z",
-    "outletCount": 5,
-    "outlets": [
-      "Euronews",
-      "Brussels Signal",
-      "Haaretz",
-      "JNS",
-      "Arab News"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
-    "clustering": {
-      "min": 0.39646538117370766,
-      "max": 0.6073393254301673,
-      "pairs": 6,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
-        "u": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
-        "publishedAt": "2026-12-15T04:26:12.000Z",
-        "retrievedAt": "2026-12-15T09:50:58.790Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"After 7 October, the greatest disaster to befall the Jewish people since the Holocaust, when the entire world sought only to support us, catastrophic mismanagement and persistent irresponsibility caused the …",
-          "\"On the other hand, the suffering of the residents of Gaza, 1.4 million people living in tents without electricity, heating or sewage systems, is a …"
-        ],
-        "figures": [],
-        "wordsRead": 561
-      },
-      {
-        "n": "Brussels Signal",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Morocco names its first ambassador to Israel",
-        "u": "https://brusselssignal.eu/2026/12/morocco-names-its-first-ambassador-to-israel/",
-        "publishedAt": "2026-12-15T08:04:33.000Z",
-        "retrievedAt": "2026-12-15T09:51:08.692Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Jared Kushner, Trump’s son-in-law and special envoy, said it was “wonderful to see the relationship continue to deepen” almost six years after the original agreement and urged both sides to …",
-          "US envoy Steve Witkoff said: “None of this happens without President Trump’s leadership on the Abraham Accords.”",
-          "King Mohammed VI named career diplomat Zineb Bentahila to the post on December 14, one of 17 ambassadors …"
-        ],
-        "figures": [],
-        "wordsRead": 668
-      },
-      {
-        "n": "Haaretz",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Morocco appoints ambassador to Israel, in first since normalizing ties in 2020",
-        "u": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/morocco-announces-it-will-appoint-ambassador-to-israel/000001a2-761c-de8a-abe2-7e1cb9ef0000",
-        "publishedAt": "2026-12-14T20:02:27.000Z",
-        "retrievedAt": "2026-12-15T09:51:11.846Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "JNS",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Morocco appoints first ambassador to Israel",
-        "u": "https://www.jns.org/news/israel-news/morocco-appoints-first-ambassador-to-israel",
-        "publishedAt": "2026-12-14T22:23:00.000Z",
-        "retrievedAt": "2026-12-15T09:51:14.563Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“The Abraham Accords were never intended to be simply agreements between governments but rather the foundation for lasting friendships between peoples,” Jared Kushner wrote.",
-          "“This is an opportunity to write a new chapter in relations between the two countries,” he wrote, in Hebrew.",
-          "“This step sends a clear message of peace, and …"
-        ],
-        "figures": [],
-        "wordsRead": 523
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Morocco appoints first ever ambassador to Israel",
-        "u": "https://www.arabnews.com/middle-east/morocco-appoints-first-ever-ambassador-to-israel-3016475",
-        "publishedAt": "2026-12-14T20:24:11.000Z",
-        "retrievedAt": "2026-12-15T09:51:18.447Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“After October 7, the greatest disaster to befall the Jewish people since the Holocaust, when the entire world sought only to support us, catastrophic mismanagement and persistent irresponsibility caused the …",
-          "“On the other hand, the suffering of the residents of Gaza — 1.4 million people living in …"
-        ],
-        "figures": [],
-        "wordsRead": 482
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
-            "evidenceIndex": 2,
-            "headline": "Morocco appoints ambassador to Israel, in first since normalizing ties in 2020",
-            "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/morocco-announces-it-will-appoint-ambassador-to-israel/000001a2-761c-de8a-abe2-7e1cb9ef0000"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 0,
-            "headline": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
-            "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "Brussels Signal",
-            "outletId": "brusselssig",
-            "lean": "right",
-            "country": "EU",
-            "evidenceIndex": 1,
-            "headline": "Morocco names its first ambassador to Israel",
-            "url": "https://brusselssignal.eu/2026/12/morocco-names-its-first-ambassador-to-israel/"
-          },
-          {
-            "outlet": "JNS",
-            "outletId": "jns",
-            "lean": "right",
-            "country": "IL",
-            "evidenceIndex": 3,
-            "headline": "Morocco appoints first ambassador to Israel",
-            "url": "https://www.jns.org/news/israel-news/morocco-appoints-first-ambassador-to-israel"
           }
         ],
         "status": "sourced",
@@ -2721,26 +2396,36 @@
         "outletId": "arabnews",
         "lean": "varies",
         "country": "SA",
-        "evidenceIndex": 4,
-        "headline": "Morocco appoints first ever ambassador to Israel",
-        "url": "https://www.arabnews.com/middle-east/morocco-appoints-first-ever-ambassador-to-israel-3016475",
+        "evidenceIndex": 6,
+        "headline": "Could Oct. 7 inquiry spell the end of Benjamin Netanyahu’s political career?",
+        "url": "https://www.arabnews.com/middle-east/could-oct-7-inquiry-spell-the-end-of-benjamin-netanyahus-political-career-3016537",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Morocco",
         "Israel",
-        "Zineb Bentahila",
-        "Abraham Accords"
+        "What",
+        "Benjamin Netanyahu",
+        "Israel's October",
+        "Eisenkot's",
+        "Netanyahu"
       ],
       "attempts": [
         {
           "source": "federal-register",
           "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Israel",
+            "What",
+            "Benjamin Netanyahu",
+            "Israel's October",
+            "Eisenkot's",
+            "Netanyahu"
+          ]
         },
         {
           "source": "csis-canada",
@@ -2819,7 +2504,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1sgx25h",
+    "id": "c15hnaxi",
     "regions": [
       "Global"
     ],
@@ -2838,21 +2523,21 @@
         ]
       }
     },
-    "firstSeen": "2026-12-14T16:59:44.000Z",
-    "lastSeen": "2026-12-15T05:58:40.000Z",
+    "firstSeen": "2026-12-15T17:36:26.000Z",
+    "lastSeen": "2026-12-15T19:33:23.000Z",
     "outletCount": 4,
     "outlets": [
       "Guardian US",
       "BBC News",
       "Globe and Mail",
-      "Al Jazeera"
+      "South China Morning Post"
     ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
+    "tier": "primary",
+    "tierBasis": "confirmed against 5 primary document(s)",
     "clustering": {
-      "min": 0.38702707450340945,
-      "max": 0.6325394143396029,
-      "pairs": 4,
+      "min": 0.378581331179058,
+      "max": 0.5657601184114025,
+      "pairs": 6,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -2863,43 +2548,21 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Warren Buffett’s will sets aside millions for his longtime employees",
-        "u": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-        "publishedAt": "2026-12-15T00:34:43.000Z",
-        "retrievedAt": "2026-12-15T09:50:32.880Z",
+        "t": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+        "u": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
+        "publishedAt": "2026-12-15T17:36:26.000Z",
+        "retrievedAt": "2026-12-16T05:45:32.241Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“We spoke often about the complexity of philanthropic work and how success is measured in metrics that aren’t always immediately visible or measured,” his son Peter Buffett wrote in a …",
-          "Warren Buffett ’s will spells out that his wife will receive $100m and his three kids will each get $20m, but the billionaire also set aside money for all the …",
-          "Debbie Bosanek, Buffett’s assistant of decades, will …"
+          "Lawyers for the broadcaster said the president was originally scheduled to be interviewed on 16 October before his team cancelled the deposition “due to other matters of national importance”, according …"
         ],
         "figures": [
           {
-            "value": "$100",
-            "context": "ett ’s will spells out that his wife will receive $100m and his three kids will each get $20m, but …"
-          },
-          {
-            "value": "$20",
-            "context": "ll receive $100m and his three kids will each get $20m, but the billionaire also set aside money for al"
-          },
-          {
-            "value": "$3",
-            "context": "nek, Buffett’s assistant of decades, will receive $3m and longtime chief financial officer Marc Hambur"
-          },
-          {
-            "value": "$2",
-            "context": "ime chief financial officer Marc Hamburg will get $2m. All of the roughly two dozen employees at Berks"
-          },
-          {
-            "value": "$100,000",
-            "context": "ire’s headquarters in Omaha will receive at least $100,000 as long as they have been with the company at leas"
-          },
-          {
-            "value": "$153bn",
-            "context": "ren give all his Berkshire shares worth more than $153bn to charity over the next eight years. It spells o"
+            "value": "$10bn",
+            "context": "– for the president to be deposed as part of his $10bn defamation lawsuit against the BBC, according to"
           }
         ],
-        "wordsRead": 692
+        "wordsRead": 319
       },
       {
         "n": "BBC News",
@@ -2908,43 +2571,26 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Billionaire Warren Buffett leaves millions for longtime employees",
-        "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-14T23:27:58.000Z",
-        "retrievedAt": "2026-12-15T09:50:35.842Z",
+        "t": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "u": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-15T18:22:58.000Z",
+        "retrievedAt": "2026-12-16T05:45:35.015Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"More than 99% of my wealth will go to philanthropy during my lifetime or at death,\" he wrote.",
-          "Buffett pledged to gradually give the vast majority of his wealth to charitable causes 20 years ago, a decision he later said he \"couldn't be happier with\".",
-          "At the time, he …"
+          "The parties agreed that the president's deposition \"will consist of seven hours 'on the record'\", according to an order signed on Tuesday by US Judge Jeffrey T Kuntz.",
+          "\"The parties and their counsel must co-operate in the process\", the order said, noting that the court …"
         ],
         "figures": [
           {
-            "value": "$3",
-            "context": "lars to longtime employees in his will, including $3m (£2.3m) for his personal assistant. The former C"
+            "value": "$10bn",
+            "context": "answer questions under oath on 19 January in his $10bn (£7.8bn) defamation lawsuit against the BBC, his"
           },
           {
-            "value": "£2.3",
-            "context": "to longtime employees in his will, including $3m (£2.3m) for his personal assistant. The former CEO of B"
-          },
-          {
-            "value": "$100,000",
-            "context": ", who died earlier this month, set aside at least $100,000 each for nearly two dozen employees at the company"
-          },
-          {
-            "value": "$2",
-            "context": "in Nebraska. His chief financial officer was left $2m, while his personal trainer gets $100,000. Buffe"
-          },
-          {
-            "value": "$100,000",
-            "context": "cer was left $2m, while his personal trainer gets $100,000. Buffett's will, last updated in 2024, was filed"
-          },
-          {
-            "value": "$157bn",
-            "context": "th at the age of 96. His fortune was estimated at $157bn. His wife will receive $100m and each of …"
+            "value": "£7.8bn",
+            "context": "questions under oath on 19 January in his $10bn (£7.8bn) defamation lawsuit against the BBC, his lawyer h"
           }
         ],
-        "wordsRead": 493
+        "wordsRead": 455
       },
       {
         "n": "Globe and Mail",
@@ -2953,87 +2599,35 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
-        "u": "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
-        "publishedAt": "2026-12-14T16:59:44.000Z",
-        "retrievedAt": "2026-12-15T09:50:45.954Z",
+        "t": "Trump set for January deposition in US$10-billion defamation lawsuit against BBC",
+        "u": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/",
+        "publishedAt": "2026-12-15T19:33:23.000Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“We spoke often about the complexity of philanthropic work and how success is measured in metrics that aren’t always immediately visible or measured,” his son Peter Buffett wrote in a …",
-          "Buffett had long said that more than 99 per cent of his massive fortune in Berkshire Hathaway stock would be given to charities after his death, and a copy of …",
-          "Buffett said he paid about US$7-million in taxes."
+          "Charles Tobin, an attorney for the BBC, said that with two months left in the discovery period, “we still haven’t been able to depose the plaintiff.”",
+          "The 33-page lawsuit accused the BBC of broadcasting a “false, defamatory, deceptive, disparaging, inflammatory, and malicious depiction of President Trump,” calling it “a brazen attempt …"
         ],
         "figures": [
           {
-            "value": "US$100",
-            "context": "fett’s will spells out that his wife will receive US$100-million and his three kids will each get US$20-mi"
-          },
-          {
-            "value": "US$20",
-            "context": "e US$100-million and his three kids will each get US$20-million, but the billionaire also set aside money"
-          },
-          {
-            "value": "US$3",
-            "context": ". Buffett’s assistant Debbie Bosanek will receive US$3-million and long-time chief financial officer Mar"
-          },
-          {
-            "value": "US$2",
-            "context": "ime chief financial officer Marc Hamburg will get US$2-million, and all of the roughly two dozen employe"
-          },
-          {
-            "value": "US$100,000",
-            "context": "ire’s headquarters in Omaha will receive at least US$100,000. The will filed in court does not change his over"
-          },
-          {
-            "value": "US$160",
-            "context": "ildren give all his Berkshire shares worth nearly US$160-billion to charity over the next eight years. The"
+            "value": "US$10",
+            "context": "p to sit for a deposition starting Jan. 19 in his US$10-billion defamation lawsuit against the BBC. Feder"
           }
         ],
-        "wordsRead": 756
+        "wordsRead": 516
       },
       {
-        "n": "Al Jazeera",
+        "n": "South China Morning Post",
         "b": "varies",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Legendary investor Warren Buffett’s will revealed",
-        "u": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
-        "publishedAt": "2026-12-15T05:58:40.000Z",
-        "retrievedAt": "2026-12-15T09:51:15.898Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Legendary American investor Warren Buffett left $160m to his immediate family and millions of dollars to close colleagues, associates and friends in his will, while upholding his pledge to give …",
-          "Buffett, the former CEO of Berkshire Hathaway …"
-        ],
-        "figures": [
-          {
-            "value": "$160",
-            "context": "Legendary American investor Warren Buffett left $160m to his immediate family and millions of dollars"
-          },
-          {
-            "value": "$100",
-            "context": "re Hathaway who died on December 1 aged 96 , left $100m to his wife, Astrid, and $20m for each …"
-          },
-          {
-            "value": "$20",
-            "context": "r 1 aged 96 , left $100m to his wife, Astrid, and $20m for each of his three children, Susie …"
-          },
-          {
-            "value": "$20",
-            "context": "the greatest investors of all time, also directed $20m be used to establish a fund to cover emergency m"
-          },
-          {
-            "value": "99 percent",
-            "context": "ith his longstanding pledge to give away more than 99 percent of his wealth to philanthropic causes, Buffett di"
-          },
-          {
-            "value": "$10",
-            "context": "ffett directed his Berkshire Hathaway shares plus $10m go to a new charitable organisation, the Buffett"
-          }
-        ],
-        "wordsRead": 385
+        "t": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+        "publishedAt": "2026-12-15T18:28:47.000Z",
+        "retrievedAt": "2026-12-16T05:46:15.847Z",
+        "read": "headline and feed excerpt"
       }
     ],
     "views": [
@@ -3047,8 +2641,8 @@
             "lean": "lean_left",
             "country": "US",
             "evidenceIndex": 0,
-            "headline": "Warren Buffett’s will sets aside millions for his longtime employees",
-            "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
+            "headline": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
+            "url": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition"
           }
         ],
         "status": "sourced",
@@ -3064,8 +2658,8 @@
             "lean": "centre",
             "country": "UK",
             "evidenceIndex": 1,
-            "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+            "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+            "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Globe and Mail",
@@ -3073,8 +2667,8 @@
             "lean": "centre",
             "country": "CA",
             "evidenceIndex": 2,
-            "headline": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
-            "url": "https://www.theglobeandmail.com/world/article-warren-buffett-will/"
+            "headline": "Trump set for January deposition in US$10-billion defamation lawsuit against BBC",
+            "url": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/"
           }
         ],
         "status": "sourced",
@@ -3094,35 +2688,77 @@
     },
     "offAxis": [
       {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
         "lean": "varies",
-        "country": "QA",
+        "country": "HK",
         "evidenceIndex": 3,
-        "headline": "Legendary investor Warren Buffett’s will revealed",
-        "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+        "headline": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Warren Buffett",
-        "Billionaire Warren Buffett",
-        "Legendary",
-        "Omaha"
+        "Trump",
+        "January"
       ],
       "attempts": [
         {
           "source": "federal-register",
           "name": "US Federal Register",
           "attempted": true,
-          "found": [],
+          "found": [
+            {
+              "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+              "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25326/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl",
+              "published": "2026-12-14",
+              "publisher": "Transportation Department, Federal Aviation Administration",
+              "docType": "Proposed Rule",
+              "ref": "2026-25326",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Harvest Fuel Relief Program, Payment Rates for Title I Commodities",
+              "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24365/harvest-fuel-relief-program-payment-rates-for-title-i-commodities",
+              "published": "2026-12-01",
+              "publisher": "Agriculture Department, Commodity Credit Corporation",
+              "docType": "Notice",
+              "ref": "2026-24365",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
+              "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
+              "published": "2026-12-14",
+              "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
+              "docType": "Notice",
+              "ref": "2026-25329",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+              "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
+              "published": "2026-11-24",
+              "publisher": "Labor Department, Employee Benefits Security Administration",
+              "docType": "Proposed Rule",
+              "ref": "2026-23936",
+              "read": "metadata only — document not retrieved or read"
+            },
+            {
+              "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+              "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+              "published": "2026-12-11",
+              "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
+              "docType": "Notice",
+              "ref": "2026-25224",
+              "read": "metadata only — document not retrieved or read"
+            }
+          ],
           "terms": [
-            "Warren Buffett",
-            "Billionaire Warren Buffett",
-            "Legendary",
-            "Omaha"
+            "Trump",
+            "January"
           ]
         },
         {
@@ -3186,174 +2822,78 @@
           "reason": "does not apply to this story's countries or terms"
         }
       ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+      "primary": [
+        {
+          "title": "Amendment of Class C Airspace; President Donald J. Trump International Airport, FL",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25326/amendment-of-class-c-airspace-president-donald-j-trump-international-airport-fl",
+          "published": "2026-12-14",
+          "publisher": "Transportation Department, Federal Aviation Administration",
+          "docType": "Proposed Rule",
+          "ref": "2026-25326",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Harvest Fuel Relief Program, Payment Rates for Title I Commodities",
+          "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24365/harvest-fuel-relief-program-payment-rates-for-title-i-commodities",
+          "published": "2026-12-01",
+          "publisher": "Agriculture Department, Commodity Credit Corporation",
+          "docType": "Notice",
+          "ref": "2026-24365",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
+          "published": "2026-12-14",
+          "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
+          "docType": "Notice",
+          "ref": "2026-25329",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+          "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
+          "published": "2026-11-24",
+          "publisher": "Labor Department, Employee Benefits Security Administration",
+          "docType": "Proposed Rule",
+          "ref": "2026-23936",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        },
+        {
+          "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+          "published": "2026-12-11",
+          "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
+          "docType": "Notice",
+          "ref": "2026-25224",
+          "read": "metadata only — document not retrieved or read",
+          "source": "US Federal Register"
+        }
+      ],
+      "gap": null
     },
     "disputedCandidates": [
       {
         "kind": "currency",
         "about": [
-          "wife",
-          "will"
+          "defamation",
+          "against"
         ],
         "spread": 1,
         "readings": [
           {
-            "outlet": "Guardian US",
-            "value": "$20m",
-            "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
+            "outlet": "Globe and Mail",
+            "value": "US$10",
+            "url": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/"
           },
           {
-            "outlet": "BBC News",
-            "value": "$157bn",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "wife",
-          "each"
-        ],
-        "spread": 1,
-        "readings": [
-          {
-            "outlet": "BBC News",
-            "value": "$157bn",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Al Jazeera",
-            "value": "$20m",
-            "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "will",
-          "each"
-        ],
-        "spread": 0.999,
-        "readings": [
-          {
-            "outlet": "Guardian US",
-            "value": "$100m",
-            "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
-          },
-          {
-            "outlet": "BBC News",
-            "value": "$157bn",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "wife",
-          "fortune"
-        ],
-        "spread": 0.999,
-        "readings": [
-          {
-            "outlet": "BBC News",
-            "value": "$157bn",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Al Jazeera",
-            "value": "$160m",
-            "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "wife",
-          "each"
-        ],
-        "spread": 0.999,
-        "readings": [
-          {
-            "outlet": "BBC News",
-            "value": "$157bn",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Al Jazeera",
-            "value": "$100m",
-            "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "dozen",
-          "employees"
-        ],
-        "spread": 0.95,
-        "readings": [
-          {
-            "outlet": "Guardian US",
-            "value": "$2m",
-            "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
-          },
-          {
-            "outlet": "BBC News",
-            "value": "$100,000",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "three",
-          "each"
-        ],
-        "spread": 0.8,
-        "readings": [
-          {
-            "outlet": "Guardian US",
-            "value": "$100m",
-            "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
-          },
-          {
-            "outlet": "Al Jazeera",
-            "value": "$20m",
-            "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "wife",
-          "will"
-        ],
-        "spread": 0.8,
-        "readings": [
-          {
-            "outlet": "Guardian US",
-            "value": "$20m",
-            "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
-          },
-          {
-            "outlet": "BBC News",
-            "value": "$100m",
-            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+            "outlet": "South China Morning Post",
+            "value": "US$10 billion",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc"
           }
         ],
         "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
@@ -3371,100 +2911,115 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1pcwzjg",
+    "id": "c1kipfyk",
     "regions": [
       "Global"
     ],
     "regionEvidence": {
       "scores": {
-        "Canada": 0,
+        "Canada": 1,
         "India": 0,
-        "Europe": 1
+        "Europe": 0
       },
       "matched": {
-        "Europe": [
+        "Canada": [
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-15T00:12:24.000Z",
-    "lastSeen": "2026-12-15T08:12:20.000Z",
+    "firstSeen": "2026-12-15T22:31:40.000Z",
+    "lastSeen": "2026-12-16T00:37:55.000Z",
     "outletCount": 3,
     "outlets": [
-      "BBC News",
-      "Washington Examiner",
-      "Euronews"
+      "Guardian US",
+      "Globe and Mail",
+      "Arab News"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.3846697889508131,
-      "max": 0.48568602665497135,
-      "pairs": 2,
+      "min": 0.5788803750138715,
+      "max": 0.8788172806996688,
+      "pairs": 3,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "BBC News",
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Federal grand jury declined to indict James Comey over alleged leak",
+        "u": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+        "publishedAt": "2026-12-15T23:40:41.000Z",
+        "retrievedAt": "2026-12-16T05:45:32.241Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The justice department in a filing unsealed in October said investigators found evidence that Comey “sought to correct misinformation which had appeared in the press by way of Reuters the …",
+          "A federal grand jury declined to return an indictment last week against former FBI director James Comey , a prosecutor told a …"
+        ],
+        "figures": [],
+        "wordsRead": 537
+      },
+      {
+        "n": "Globe and Mail",
         "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "'Some of them I do not like', Trump on G20 leaders",
-        "u": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-15T07:42:28.000Z",
-        "retrievedAt": "2026-12-15T09:50:35.842Z",
+        "t": "U.S. grand jury refused to indict ex-FBI chief Comey over classified leak case, prosecutor says",
+        "u": "https://www.theglobeandmail.com/world/article-james-comey-fbi-trump-grand-jury/",
+        "publishedAt": "2026-12-15T22:31:40.000Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "US President Donald Trump hosted world leaders and top tech executives …"
+          "“It is a form of punishment for someone to sit and languish and not get an answer,” he said.",
+          "“A thorough investigation was conducted, and we take seriously violations of our national security and espionage laws,” the department said.",
+          "The Justice Department in a filing unsealed in October said investigators found evidence that Comey “sought to correct misinformation which had appeared in the press by way of Reuters the …"
         ],
         "figures": [],
-        "wordsRead": 117
+        "wordsRead": 1030
       },
       {
-        "n": "Washington Examiner",
-        "b": "lean_right",
+        "n": "Arab News",
+        "b": "varies",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Trump treats G20 leaders and guests to filets and Bocelli at Mar-a-Lago",
-        "u": "https://www.washingtonexaminer.com/news/white-house/4834261/trump-g20-leaders-filets-bocelli-mar-a-lago/",
-        "publishedAt": "2026-12-15T00:12:24.000Z",
-        "retrievedAt": "2026-12-15T09:50:40.247Z",
+        "t": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+        "u": "https://www.arabnews.com/world/grand-jury-refused-to-indict-ex-fbi-chief-comey-in-classified-leak-case-prosecutor-says-3016638",
+        "publishedAt": "2026-12-16T00:37:55.000Z",
+        "retrievedAt": "2026-12-16T05:46:12.407Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "President Donald Trump capped off the …"
+          "“We have a grand jury that has made a decision, an informed decision” and yet the Justice Department never “circled back” to inform the court, US Magistrate Judge Zia Faruqui …",
+          "“It is a form of punishment for someone to sit and languish and not get an answer,” he said.",
+          "“A thorough investigation was conducted, and we take seriously violations of our national security and espionage laws,” the department said."
         ],
         "figures": [],
-        "wordsRead": 66
-      },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
-        "u": "https://www.euronews.com/video/2026/12/15/us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach",
-        "publishedAt": "2026-12-15T08:12:20.000Z",
-        "retrievedAt": "2026-12-15T09:50:58.790Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "World leaders attending the G20 summit gathered at Donald Trump's Mar-a-Lago estate in Palm Beach, on Monday 14 December for a formal banquet and the …"
-        ],
-        "figures": [],
-        "wordsRead": 250
+        "wordsRead": 1048
       }
     ],
     "views": [
       {
         "side": "left",
         "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Federal grand jury declined to indict James Comey over alleged leak",
+            "url": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury"
+          }
+        ],
+        "status": "sourced",
         "text": null
       },
       {
@@ -3472,22 +3027,13 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "BBC News",
-            "outletId": "bbc",
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
             "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "'Some of them I do not like', Trump on G20 leaders",
-            "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 2,
-            "headline": "US: Trump hosts G20 leaders for formal banquet in Palm Beach",
-            "url": "https://www.euronews.com/video/2026/12/15/us-trump-hosts-g20-leaders-for-formal-banquet-in-palm-beach"
+            "country": "CA",
+            "evidenceIndex": 1,
+            "headline": "U.S. grand jury refused to indict ex-FBI chief Comey over classified leak case, prosecutor says",
+            "url": "https://www.theglobeandmail.com/world/article-james-comey-fbi-trump-grand-jury/"
           }
         ],
         "status": "sourced",
@@ -3496,18 +3042,8 @@
       {
         "side": "right",
         "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "Washington Examiner",
-            "outletId": "washexaminer",
-            "lean": "lean_right",
-            "country": "US",
-            "evidenceIndex": 1,
-            "headline": "Trump treats G20 leaders and guests to filets and Bocelli at Mar-a-Lago",
-            "url": "https://www.washingtonexaminer.com/news/white-house/4834261/trump-g20-leaders-filets-bocelli-mar-a-lago/"
-          }
-        ],
-        "status": "sourced",
+        "outlets": [],
+        "status": "not sourced",
         "text": null
       }
     ],
@@ -3515,15 +3051,25 @@
       "applies": true,
       "name": "left-right"
     },
-    "offAxis": [],
+    "offAxis": [
+      {
+        "outlet": "Arab News",
+        "outletId": "arabnews",
+        "lean": "varies",
+        "country": "SA",
+        "evidenceIndex": 2,
+        "headline": "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+        "url": "https://www.arabnews.com/world/grand-jury-refused-to-indict-ex-fbi-chief-comey-in-classified-leak-case-prosecutor-says-3016638",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Trump",
-        "Mar-a-Lago",
-        "Palm Beach",
-        "Bocelli",
-        "Some"
+        "Comey",
+        "James Comey",
+        "Federal",
+        "Grand"
       ],
       "attempts": [
         {
@@ -3532,11 +3078,10 @@
           "attempted": true,
           "found": [],
           "terms": [
-            "Trump",
-            "Mar-a-Lago",
-            "Palm Beach",
-            "Bocelli",
-            "Some"
+            "Comey",
+            "James Comey",
+            "Federal",
+            "Grand"
           ]
         },
         {
@@ -3616,92 +3161,85 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "cqa3ydt",
+    "id": "cemo1rq",
     "regions": [
       "Global"
     ],
     "regionEvidence": {
       "scores": {
-        "Canada": 0,
+        "Canada": 1,
         "India": 0,
         "Europe": 1
       },
       "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ],
         "Europe": [
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-14T22:04:46.000Z",
-    "lastSeen": "2026-12-14T22:34:48.000Z",
+    "firstSeen": "2026-12-15T00:01:05.000Z",
+    "lastSeen": "2026-12-15T21:48:15.000Z",
     "outletCount": 3,
     "outlets": [
-      "Haaretz",
-      "Middle East Eye",
-      "Arab News"
+      "Guardian US",
+      "Globe and Mail",
+      "Euronews"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.3704563473186765,
-      "max": 0.43890305606585533,
+      "min": 0.39550230793065044,
+      "max": 0.46448684419311087,
       "pairs": 2,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "Haaretz",
-        "b": "left",
+        "n": "Guardian US",
+        "b": "lean_left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Israeli Air Force strikes underground Hezbollah weapons sites in Lebanon's Bekaa Valley, IDF says",
-        "u": "https://www.haaretz.com/israel-news/israel-security/2026-12-15/ty-article/idf-strikes-underground-hezbollah-weapons-sites-in-lebanons-bekaa/000001a2-7686-d2a0-a7f3-7fa6e7d10000",
-        "publishedAt": "2026-12-14T22:04:46.000Z",
-        "retrievedAt": "2026-12-15T09:51:11.846Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "It said the aim was \"to prevent the rehabilitation of the organization's weapons production capabilities.\""
-        ],
-        "figures": [],
-        "wordsRead": 160
+        "t": "Video shows moments before Jacky Liang was attacked on subway – video",
+        "u": "https://www.theguardian.com/us-news/video/2026/dec/15/video-shows-moments-before-jacky-liang-was-attacked-on-subway-video",
+        "publishedAt": "2026-12-15T21:48:15.000Z",
+        "retrievedAt": "2026-12-16T05:45:32.241Z",
+        "read": "headline and feed excerpt"
       },
       {
-        "n": "Middle East Eye",
-        "b": "left",
+        "n": "Globe and Mail",
+        "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Israel strikes Lebanon's Bekaa Valley for first time since September",
-        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september",
-        "publishedAt": "2026-12-14T22:34:48.000Z",
-        "retrievedAt": "2026-12-15T09:51:17.151Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Israeli forces carried out an air …"
-        ],
-        "figures": [],
-        "wordsRead": 62
+        "t": "Teenager charged in NYC subway killing should be tried in adult court, judge rules",
+        "u": "https://www.theglobeandmail.com/world/video-teenager-charged-in-nyc-subway-killing-should-be-tried-in-adult-court/",
+        "publishedAt": "2026-12-15T00:01:05.000Z",
+        "retrievedAt": "2026-12-16T05:45:44.052Z",
+        "read": "headline and feed excerpt"
       },
       {
-        "n": "Arab News",
-        "b": "varies",
+        "n": "Euronews",
+        "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Israeli military says it struck Hezbollah infrastructure in eastern Lebanon",
-        "u": "https://www.arabnews.com/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-in-eastern-lebanon-3016498",
-        "publishedAt": "2026-12-14T22:32:01.000Z",
-        "retrievedAt": "2026-12-15T09:51:18.447Z",
+        "t": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
+        "u": "https://www.euronews.com/video/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s",
+        "publishedAt": "2026-12-15T16:11:57.000Z",
+        "retrievedAt": "2026-12-16T05:45:54.119Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "CAIRO: The Israeli military said on Monday ​it struck underground infrastructure it said was being used by …"
+          "A 17-year-old accused of fatally beating Chinese immigrant Jie Cai Liang in New York will …"
         ],
         "figures": [],
-        "wordsRead": 178
+        "wordsRead": 156
       }
     ],
     "views": [
@@ -3710,22 +3248,13 @@
         "label": "Left / progressive",
         "outlets": [
           {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
             "evidenceIndex": 0,
-            "headline": "Israeli Air Force strikes underground Hezbollah weapons sites in Lebanon's Bekaa Valley, IDF says",
-            "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-15/ty-article/idf-strikes-underground-hezbollah-weapons-sites-in-lebanons-bekaa/000001a2-7686-d2a0-a7f3-7fa6e7d10000"
-          },
-          {
-            "outlet": "Middle East Eye",
-            "outletId": "middleeasteye",
-            "lean": "left",
-            "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "Israel strikes Lebanon's Bekaa Valley for first time since September",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strikes-lebanons-bekaa-first-time-september"
+            "headline": "Video shows moments before Jacky Liang was attacked on subway – video",
+            "url": "https://www.theguardian.com/us-news/video/2026/dec/15/video-shows-moments-before-jacky-liang-was-attacked-on-subway-video"
           }
         ],
         "status": "sourced",
@@ -3734,8 +3263,27 @@
       {
         "side": "centre",
         "label": "Centre",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 1,
+            "headline": "Teenager charged in NYC subway killing should be tried in adult court, judge rules",
+            "url": "https://www.theglobeandmail.com/world/video-teenager-charged-in-nyc-subway-killing-should-be-tried-in-adult-court/"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 2,
+            "headline": "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York subway beating",
+            "url": "https://www.euronews.com/video/2026/12/15/surveillance-video-shows-confrontation-before-chinese-chef-jie-cai-liangs-fatal-new-york-s"
+          }
+        ],
+        "status": "sourced",
         "text": null
       },
       {
@@ -3747,38 +3295,34 @@
       }
     ],
     "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "coverage sits on one side only (left)"
+      "applies": true,
+      "name": "left-right"
     },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 2,
-        "headline": "Israeli military says it struck Hezbollah infrastructure in eastern Lebanon",
-        "url": "https://www.arabnews.com/middle-east/israeli-military-says-it-struck-hezbollah-infrastructure-in-eastern-lebanon-3016498",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
+    "offAxis": [],
     "verification": {
       "attempted": true,
       "terms": [
-        "Lebanon's Bekaa Valley",
-        "Hezbollah",
-        "Israeli Air Force",
-        "September",
-        "Israeli",
-        "Lebanon"
+        "Jie Cai Liang's",
+        "Surveillance",
+        "Jacky Liang",
+        "Teenager",
+        "New York",
+        "Chinese"
       ],
       "attempts": [
         {
           "source": "federal-register",
           "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Jie Cai Liang's",
+            "Surveillance",
+            "Jacky Liang",
+            "Teenager",
+            "New York",
+            "Chinese"
+          ]
         },
         {
           "source": "csis-canada",
