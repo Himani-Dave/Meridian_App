@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-16T05:45:28.143Z",
-  "finishedAt": "2026-12-16T05:50:02.623Z",
+  "startedAt": "2026-12-16T20:54:46.265Z",
+  "finishedAt": "2026-12-16T21:00:20.365Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,17 +17,17 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1037,
-    "totalItems": 1036,
-    "clusters": 953,
+    "rssItems": 1054,
+    "totalItems": 1051,
+    "clusters": 949,
     "candidates": 12,
-    "articlesRead": 34
+    "articlesRead": 39
   },
   "balance": {
     "left": 9,
     "centre": 10,
-    "right": 5,
-    "none": 1
+    "right": 3,
+    "none": 0
   },
   "regionFill": {
     "Canada": {
@@ -43,17 +43,17 @@
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 7
+      "availableInRegion": 8
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 41
+      "availableInRegion": 46
     }
   },
   "starvedSides": [],
   "notes": [
-    "29 multi-outlet clusters were left out by --max-stories 12.",
+    "34 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere.",
     "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
@@ -163,7 +163,7 @@
     {
       "layer": "discovery",
       "source": "GDELT: Canada federal",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
@@ -178,68 +178,38 @@
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips",
       "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/barcelona-team-bus-attacked-by-zaragoza-fans?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/2026-12-15/ty-article/.premium/three-injured-as-el-al-plane-and-regional-jet-collide-on-jfk-airport-tarmac/000001a2-796c-d04e-adbf-797fd0420000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/all-you-need-to-know-about-israels-october-7-state-inquiry/000001a2-73b7-d6e4-a3e3-73bf22a80000",
+      "url": "https://www.haaretz.com/world-news/europe/2026-12-16/ty-article/.premium/french-far-right-to-attend-holocaust-survivors-tribute-despite-family-objection/000001a2-7fcf-d3e4-adb3-ffcf4e7d0000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-14/ty-article/.premium/eisenkot-government-to-establish-october-7-state-probe/000001a2-7340-dfa0-a5f2-f7c2d5740000",
+      "url": "https://www.haaretz.com/israel-news/2026-12-16/ty-article/.premium/four-un-peacekeepers-killed-by-accidental-idf-artillery-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+      "url": "https://www.scmp.com/news/world/africa/article/3378378/5-die-kenya-after-eating-anthrax-infected-hippo-meat",
       "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/15/video-shows-moments-before-jacky-liang-was-attacked-on-subway-video",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-teenager-charged-in-nyc-subway-killing-should-be-tried-in-adult-court/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
 }
