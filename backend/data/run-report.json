@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-16T20:54:46.265Z",
-  "finishedAt": "2026-12-16T21:00:20.365Z",
+  "startedAt": "2026-12-17T17:48:35.133Z",
+  "finishedAt": "2026-12-17T17:53:23.112Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,45 +17,45 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1054,
-    "totalItems": 1051,
-    "clusters": 949,
+    "rssItems": 1088,
+    "totalItems": 1086,
+    "clusters": 986,
     "candidates": 12,
-    "articlesRead": 39
+    "articlesRead": 43
   },
   "balance": {
-    "left": 9,
+    "left": 11,
     "centre": 10,
-    "right": 3,
+    "right": 5,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 1
+      "filled": 0,
+      "availableInRegion": 0
     },
     "India": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 3,
+      "availableInRegion": 3
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 8
+      "availableInRegion": 12
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 46
+      "availableInRegion": 39
     }
   },
   "starvedSides": [],
   "notes": [
-    "34 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "GDELT \"European Union\": 84 articles, 2 from roster outlets, 82 from outlets not in the roster (discovery only, not ingested).",
+    "27 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -171,44 +171,51 @@
       "reason": "HTTP 429"
     },
     {
-      "layer": "discovery",
-      "source": "GDELT: European Union",
-      "reason": "HTTP 429"
-    },
-    {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips",
+      "source": "OpIndia",
+      "url": "https://www.opindia.com/2026/12/how-fta-with-eu-benefits-india/",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "reason": "timeout after 20000ms"
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/17/433160/bharat/delhi-riots-conspiracy-case-no-interim-bail-for-umar-khalid-sharjeel-imam-sg-invokes-threat-to-indias-sovereignty/",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/world-news/europe/2026-12-16/ty-article/.premium/french-far-right-to-attend-holocaust-survivors-tribute-despite-family-objection/000001a2-7fcf-d3e4-adb3-ffcf4e7d0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/2026-12-16/ty-article/.premium/four-un-peacekeepers-killed-by-accidental-idf-artillery-fire-in-southern-syria/000001a2-7f4e-d04e-adbf-7f5f0c280000",
+      "source": "Guardian US",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/africa/article/3378378/5-die-kenya-after-eating-anthrax-infected-hippo-meat",
+      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-california-police-chase-uncovers-more-than-us200-million-worth-of/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-uk-will-abolish-parliaments-unelected-house-of-lords-burnham-says/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
       "reason": "HTTP 403"
     }
   ]
