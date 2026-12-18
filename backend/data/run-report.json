@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-17T17:48:35.133Z",
-  "finishedAt": "2026-12-17T17:53:23.112Z",
+  "startedAt": "2026-12-18T17:32:33.823Z",
+  "finishedAt": "2026-12-18T17:38:52.641Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,17 +17,17 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1088,
-    "totalItems": 1086,
-    "clusters": 986,
+    "rssItems": 1046,
+    "totalItems": 1051,
+    "clusters": 949,
     "candidates": 12,
-    "articlesRead": 43
+    "articlesRead": 39
   },
   "balance": {
-    "left": 11,
-    "centre": 10,
-    "right": 5,
-    "none": 0
+    "left": 7,
+    "centre": 11,
+    "right": 4,
+    "none": 1
   },
   "regionFill": {
     "Canada": {
@@ -37,25 +37,26 @@
     },
     "India": {
       "quota": 3,
-      "filled": 3,
-      "availableInRegion": 3
+      "filled": 2,
+      "availableInRegion": 2
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 12
+      "availableInRegion": 8
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 39
+      "availableInRegion": 43
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"European Union\": 84 articles, 2 from roster outlets, 82 from outlets not in the roster (discovery only, not ingested).",
-    "27 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
+    "GDELT \"India policy\": 100 articles, 9 from roster outlets, 91 from outlets not in the roster (discovery only, not ingested).",
+    "31 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
+    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -167,44 +168,50 @@
     },
     {
       "layer": "discovery",
-      "source": "GDELT: India policy",
+      "source": "GDELT: European Union",
       "reason": "HTTP 429"
     },
     {
       "layer": "article",
-      "source": "OpIndia",
-      "url": "https://www.opindia.com/2026/12/how-fta-with-eu-benefits-india/",
+      "source": "Scroll.in",
+      "url": "https://scroll.in/latest/1097846/rush-hour-sc-allows-sambhal-mosque-survey-bengal-mine-blast-toll-rises-to-42-and-more?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Organiser",
-      "url": "https://organiser.org/2026/12/17/433160/bharat/delhi-riots-conspiracy-case-no-interim-bail-for-umar-khalid-sharjeel-imam-sg-invokes-threat-to-indias-sovereignty/",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Guardian US",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
+      "url": "https://www.theguardian.com/news/video/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
-      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/video-california-police-chase-uncovers-more-than-us200-million-worth-of/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Scroll.in",
+      "url": "https://scroll.in/latest/1097802/us-two-indians-arrested-with-stolen-nvidia-chips-worth-over-200-million?utm_source=rss&utm_medium=public",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
@@ -215,8 +222,26 @@
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378531/trump-fires-tammy-bruce-his-deputy-un-ambassador-official-says-following-turmoil",
+      "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
       "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-17/ty-article/.premium/israel-halts-artillery-fire-in-syria-after-four-un-peacekeepers-killed/000001a2-82eb-de8a-abe2-9afbc9980000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-protesters-celebrate-philippine-vp-dutertes-conviction/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
 }
