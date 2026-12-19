@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-18T17:32:33.823Z",
-  "finishedAt": "2026-12-18T17:38:52.641Z",
+  "startedAt": "2026-12-19T16:47:21.381Z",
+  "finishedAt": "2026-12-19T16:52:48.606Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,17 +17,17 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1046,
-    "totalItems": 1051,
-    "clusters": 949,
+    "rssItems": 1035,
+    "totalItems": 1033,
+    "clusters": 912,
     "candidates": 12,
-    "articlesRead": 39
+    "articlesRead": 50
   },
   "balance": {
-    "left": 7,
-    "centre": 11,
-    "right": 4,
-    "none": 1
+    "left": 6,
+    "centre": 12,
+    "right": 5,
+    "none": 0
   },
   "regionFill": {
     "Canada": {
@@ -37,26 +37,25 @@
     },
     "India": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 0,
+      "availableInRegion": 0
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 8
+      "availableInRegion": 10
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 43
+      "availableInRegion": 44
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"India policy\": 100 articles, 9 from roster outlets, 91 from outlets not in the roster (discovery only, not ingested).",
-    "31 multi-outlet clusters were left out by --max-stories 12.",
+    "32 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "Region \"India\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -168,61 +167,78 @@
     },
     {
       "layer": "discovery",
+      "source": "GDELT: India policy",
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "discovery",
       "source": "GDELT: European Union",
       "reason": "HTTP 429"
     },
     {
       "layer": "article",
-      "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097846/rush-hour-sc-allows-sambhal-mosque-survey-bengal-mine-blast-toll-rises-to-42-and-more?utm_source=rss&utm_medium=public",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
       "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/syria/2026-12-19/ty-article/syria-and-nepal-urge-un-led-probe-into-idf-killing-of-peacekeepers/000001a2-8e89-deb3-adbe-cecdc9d50000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/syria/2026-12-18/ty-article/nepal-minister-to-visit-syria-israel-amid-protests-over-killing-of-peacekeepers/000001a2-884d-d329-a1a6-bbcf69e00000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-17/ty-article/.premium/israel-halts-artillery-fire-in-syria-after-four-un-peacekeepers-killed/000001a2-82eb-de8a-abe2-9afbc9980000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-12-19/ty-article/trump-admin-bypasses-congress-to-push-through-7-billion-in-arms-sales-to-israel/000001a2-8d5d-dbce-a3e2-ff7d5ca40000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/news/video/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-california-police-chase-uncovers-more-than-us200-million-worth-of/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097802/us-two-indians-arrested-with-stolen-nvidia-chips-worth-over-200-million?utm_source=rss&utm_medium=public",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-uk-will-abolish-parliaments-unelected-house-of-lords-burnham-says/",
+      "url": "https://www.theglobeandmail.com/world/video-trump-vetoes-epstein-files-bill-risking-congressional-override/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
       "reason": "HTTP 403"
     },
     {
@@ -230,12 +246,6 @@
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
       "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-17/ty-article/.premium/israel-halts-artillery-fire-in-syria-after-four-un-peacekeepers-killed/000001a2-82eb-de8a-abe2-9afbc9980000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
