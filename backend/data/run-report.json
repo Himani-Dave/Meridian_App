@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-20T17:03:24.683Z",
-  "finishedAt": "2026-12-20T17:08:14.363Z",
+  "startedAt": "2026-12-21T20:56:18.398Z",
+  "finishedAt": "2026-12-21T21:00:06.065Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,45 +17,44 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 942,
-    "totalItems": 939,
-    "clusters": 846,
+    "rssItems": 953,
+    "totalItems": 951,
+    "clusters": 862,
     "candidates": 12,
-    "articlesRead": 40
+    "articlesRead": 32
   },
   "balance": {
-    "left": 5,
-    "centre": 12,
-    "right": 4,
+    "left": 7,
+    "centre": 9,
+    "right": 5,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 0,
-      "availableInRegion": 0
+      "filled": 1,
+      "availableInRegion": 1
     },
     "India": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 1
+      "filled": 3,
+      "availableInRegion": 4
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 11
+      "availableInRegion": 7
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 46
+      "availableInRegion": 56
     }
   },
   "starvedSides": [],
   "notes": [
-    "34 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
+    "44 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -168,71 +167,53 @@
     {
       "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/one-killed-several-injured-in-beirut-clashes-following-hezbollah-rally-3017126",
-      "reason": "HTTP 403"
+      "reason": "fetch failed"
     },
     {
       "layer": "article",
       "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097874/nine-killed-in-bangladesh-as-sheikh-hasinas-supporters-clash-with-security-forces?utm_source=rss&utm_medium=public",
+      "url": "https://scroll.in/latest/1097880/fir-filed-against-air-india-staff-for-theft-of-critical-aircraft-parts-worth-rs-2-5-crore-reuters?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Arab News",
-      "url": "https://www.arabnews.com/world/bangladesh-deploys-security-personnel-after-protest-deaths-3017087",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/2026-12-20/ty-article/two-killed-in-vehicle-explosion-west-of-tehran-report-says/000001a2-93a3-d329-a1a6-bbabffbb0000",
+      "url": "https://www.haaretz.com/israel-news/2026-12-21/ty-article/.premium/in-gaza-frances-foreign-minister-says-strip-must-be-open-to-aid-journalists/000001a2-9801-d738-adb7-fe6b3b730000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "OpIndia",
+      "url": "https://www.opindia.com/2026/12/open-ai-agents-virtual-wedding-training-daughter-model-fiasco-explained/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Guardian US",
+      "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]

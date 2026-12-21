@@ -1,96 +1,332 @@
 [
   {
-    "id": "c6vieqg",
+    "id": "c1kb4gc9",
+    "regions": [
+      "Canada",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 4,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Canada": [
+          "ontario",
+          "(an outlet from the region covered it)"
+        ],
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-20T16:26:55.000Z",
+    "lastSeen": "2026-12-21T15:23:05.000Z",
+    "outletCount": 3,
+    "outlets": [
+      "Guardian US",
+      "BBC News",
+      "Globe and Mail"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 3 outlets",
+    "clustering": {
+      "min": 0.4224029453684819,
+      "max": 0.6112563277421811,
+      "pairs": 3,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+        "u": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+        "publishedAt": "2026-12-20T23:07:02.000Z",
+        "retrievedAt": "2026-12-21T20:56:22.873Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“President Trump will continue to celebrate and honor 250 years of the greatest country on Earth,” said Taylor Rogers, a White House deputy press secretary.",
+          "“The name is more than 400 years old, predating both the Confederation of Canada and the Declaration of Independence of the United States of America,” Carney said.",
+          "“Lake Ontario has been an important part of this community for generations ,” Adam Bello, Monroe …"
+        ],
+        "figures": [],
+        "wordsRead": 685
+      },
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+        "u": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T15:23:05.000Z",
+        "retrievedAt": "2026-12-21T20:56:26.199Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"The President has no authority to unilaterally rename geographic features on a whim, out of pique, for personal convenience, or as a tool in a trade war,\" the plaintiffs wrote.",
+          "\"The President is putting America First—across the board—just as he promised,\" spokeswoman Taylor …"
+        ],
+        "figures": [],
+        "wordsRead": 438
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Upstate New York governments sue Trump over ‘petty and unlawful’ renaming of Lake Ontario",
+        "u": "https://www.theglobeandmail.com/world/us-politics/article-new-york-sue-trump-lake-ontario/",
+        "publishedAt": "2026-12-20T16:26:55.000Z",
+        "retrievedAt": "2026-12-21T20:56:37.570Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“President Trump will continue to celebrate and honour 250 years of the greatest country on Earth,” said Taylor Rogers.",
+          "“Our community was denied a voice in a decision that directly affects us, and we believe the administration disregarded the legal process …"
+        ],
+        "figures": [],
+        "wordsRead": 410
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+            "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 1,
+            "headline": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+            "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 2,
+            "headline": "Upstate New York governments sue Trump over ‘petty and unlawful’ renaming of Lake Ontario",
+            "url": "https://www.theglobeandmail.com/world/us-politics/article-new-york-sue-trump-lake-ontario/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Lake Ontario",
+        "Trump",
+        "Lake America",
+        "Upstate New York"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Lake Ontario",
+            "Trump",
+            "Lake America",
+            "Upstate New York"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1s6yqrr",
     "regions": [
       "India",
       "Global"
     ],
     "regionEvidence": {
       "scores": {
-        "Canada": 0,
-        "India": 7,
+        "Canada": 1,
+        "India": 3,
         "Europe": 0
       },
       "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ],
         "India": [
-          "india",
-          "new delhi",
-          "delhi"
+          "india"
         ]
       }
     },
-    "firstSeen": "2026-12-20T12:01:22.000Z",
-    "lastSeen": "2026-12-21T00:00:00.000Z",
+    "firstSeen": "2026-12-21T19:55:31.000Z",
+    "lastSeen": "2026-12-21T20:11:39.000Z",
     "outletCount": 2,
     "outlets": [
-      "Focus Taiwan (CNA)",
-      "Taipei Times"
+      "Globe and Mail",
+      "Arab News"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 2 outlets",
     "clustering": {
-      "min": 0.8230847930484171,
-      "max": 0.8230847930484171,
+      "min": 0.6225926304111169,
+      "max": 0.6225926304111169,
       "pairs": 1,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "Focus Taiwan (CNA)",
+        "n": "Globe and Mail",
         "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
-        "u": "https://focustaiwan.tw/politics/202612200011",
-        "publishedAt": "2026-12-20T12:01:22.000Z",
-        "retrievedAt": "2026-12-20T17:04:23.427Z",
+        "t": "Investigation links deadly Barrick mining camp attack to India, Pakistan says",
+        "u": "https://www.theglobeandmail.com/world/article-pakistan-investigation-links-barrick-mining-camp-attack-to-india/",
+        "publishedAt": "2026-12-21T20:11:39.000Z",
+        "retrievedAt": "2026-12-21T20:56:37.570Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Chen made the remarks at a seminar titled \"The New Security Order in East Asia,\" hosted by the Indian think tank Council for Strategic and Defense Research (CSDR) in New …",
-          "He warned that any crisis in the Taiwan Strait …"
+          "“We have the names of all those 29 people who were killed,” Chaudhry said.",
+          "Pakistani officials said Monday that their investigation into a deadly attack on a copper and gold mining camp that killed eight hostages, including three foreigners, had uncovered “concrete evidence” of …",
+          "Chaudhry described the killings as “cold-blooded, premeditated murder” and an act of transnational terrorism."
         ],
-        "figures": [
-          {
-            "value": "60 percent",
-            "context": "global semiconductor supply chain, producing about 60 percent of the world's chips and 90 percent of its most a"
-          },
-          {
-            "value": "90 percent",
-            "context": "roducing about 60 percent of the world's chips and 90 percent of its most advanced chips."
-          }
-        ],
-        "wordsRead": 408
+        "figures": [],
+        "wordsRead": 709
       },
       {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
+        "n": "Arab News",
+        "b": "varies",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Taiwan Strait stability vital to India’s interests: Taiwan envoy",
-        "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869845",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "retrievedAt": "2026-12-20T17:04:24.766Z",
+        "t": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+        "u": "https://www.arabnews.com/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages-3017323",
+        "publishedAt": "2026-12-21T19:55:31.000Z",
+        "retrievedAt": "2026-12-21T20:57:25.473Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Chen made the remarks at a seminar titled “The New Security Order in East Asia,” hosted by the Indian think tank Council for Strategic and Defense Research (CSDR) in New …",
-          "He warned that any crisis in the Taiwan Strait would affect countries far beyond the region, given Taiwan’s central role in the global semiconductor supply chain, producing about 60 percent …",
-          "The event, moderated by CSDR founder Happymon Jacob, brought together about …"
+          "“We have the names of all those 29 people who were killed,” Chaudhry said.",
+          "ISLAMABAD: Pakistani officials said Monday that their investigation into a deadly attack on a copper and gold mining camp that killed eight hostages, including three foreigners, had uncovered “concrete evidence” …",
+          "At a televised news conference, Pakistani officials shared transcripts of WhatsApp messages and played recordings of what they said …"
         ],
-        "figures": [
-          {
-            "value": "60 percent",
-            "context": "global semiconductor supply chain, producing about 60 percent of the world’s chips and 90 percent of its most a"
-          },
-          {
-            "value": "90 percent",
-            "context": "roducing about 60 percent of the world’s chips and 90 percent of its most advanced chips."
-          }
-        ],
-        "wordsRead": 730
+        "figures": [],
+        "wordsRead": 648
       }
     ],
     "views": [
@@ -106,13 +342,13 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "Focus Taiwan (CNA)",
-            "outletId": "focustaiwan",
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
             "lean": "centre",
-            "country": "TW",
+            "country": "CA",
             "evidenceIndex": 0,
-            "headline": "Taiwan Strait stability vital to India's interests: Taiwan envoy",
-            "url": "https://focustaiwan.tw/politics/202612200011"
+            "headline": "Investigation links deadly Barrick mining camp attack to India, Pakistan says",
+            "url": "https://www.theglobeandmail.com/world/article-pakistan-investigation-links-barrick-mining-camp-attack-to-india/"
           }
         ],
         "status": "sourced",
@@ -133,23 +369,24 @@
     },
     "offAxis": [
       {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
+        "outlet": "Arab News",
+        "outletId": "arabnews",
+        "lean": "varies",
+        "country": "SA",
         "evidenceIndex": 1,
-        "headline": "Taiwan Strait stability vital to India’s interests: Taiwan envoy",
-        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869845",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
+        "headline": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+        "url": "https://www.arabnews.com/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages-3017323",
+        "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Taiwan Strait",
-        "Taiwan",
-        "India's",
-        "India"
+        "Pakistan",
+        "India",
+        "Investigation",
+        "Afghanistan",
+        "Barrick"
       ],
       "attempts": [
         {
@@ -222,54 +459,7 @@
       "primary": [],
       "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
     },
-    "disputedCandidates": [
-      {
-        "kind": "percent",
-        "about": [
-          "world",
-          "percent",
-          "most",
-          "roducing"
-        ],
-        "spread": 0.333,
-        "readings": [
-          {
-            "outlet": "Focus Taiwan (CNA)",
-            "value": "60 percent",
-            "url": "https://focustaiwan.tw/politics/202612200011"
-          },
-          {
-            "outlet": "Taipei Times",
-            "value": "90 percent",
-            "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869845"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "percent",
-        "about": [
-          "most",
-          "roducing",
-          "about",
-          "percent"
-        ],
-        "spread": 0.333,
-        "readings": [
-          {
-            "outlet": "Focus Taiwan (CNA)",
-            "value": "90 percent",
-            "url": "https://focustaiwan.tw/politics/202612200011"
-          },
-          {
-            "outlet": "Taipei Times",
-            "value": "60 percent",
-            "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869845"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      }
-    ],
+    "disputedCandidates": [],
     "headline": null,
     "sub": null,
     "cat": null,
@@ -282,7 +472,434 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1u47qc9",
+    "id": "cfkxmmr",
+    "regions": [
+      "India",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 5,
+        "Europe": 0
+      },
+      "matched": {
+        "India": [
+          "india",
+          "crore",
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-21T05:22:20.000Z",
+    "lastSeen": "2026-12-21T08:02:43.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "Scroll.in",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.44929421377491907,
+      "max": 0.44929421377491907,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Scroll.in",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "FIR filed against Air India staff for theft of critical aircraft parts worth Rs 2.5 crore: Reuters",
+        "u": "https://scroll.in/latest/1097880/fir-filed-against-air-india-staff-for-theft-of-critical-aircraft-parts-worth-rs-2-5-crore-reuters?utm_source=rss&utm_medium=public",
+        "publishedAt": "2026-12-21T08:02:43.000Z",
+        "retrievedAt": "2026-12-21T20:56:40.619Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Air India reports staff to police over theft of plane parts",
+        "u": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+        "publishedAt": "2026-12-21T05:22:20.000Z",
+        "retrievedAt": "2026-12-21T20:57:28.814Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Scroll.in",
+            "outletId": "scroll-in",
+            "lean": "left",
+            "country": "IN",
+            "evidenceIndex": 0,
+            "headline": "FIR filed against Air India staff for theft of critical aircraft parts worth Rs 2.5 crore: Reuters",
+            "url": "https://scroll.in/latest/1097880/fir-filed-against-air-india-staff-for-theft-of-critical-aircraft-parts-worth-rs-2-5-crore-reuters?utm_source=rss&utm_medium=public"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "only 1 of 2 items come from outlets placed on the left-right axis"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 1,
+        "headline": "Air India reports staff to police over theft of plane parts",
+        "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Air India",
+        "Reuters"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1n9eebl",
+    "regions": [
+      "India",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 7,
+        "Europe": 0
+      },
+      "matched": {
+        "India": [
+          "bjp",
+          "uttar pradesh",
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-21T11:32:00.000Z",
+    "lastSeen": "2026-12-21T16:50:52.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "Scroll.in",
+      "The Hindu"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.38803448434267707,
+      "max": 0.38803448434267707,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Scroll.in",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Uttar Pradesh polls: Seat-sharing talks with Congress positive, says Akhilesh Yadav",
+        "u": "https://scroll.in/latest/1097895/uttar-pradesh-polls-seat-sharing-talks-with-congress-positive-says-akhilesh-yadav?utm_source=rss&utm_medium=public",
+        "publishedAt": "2026-12-21T11:32:00.000Z",
+        "retrievedAt": "2026-12-21T20:56:40.619Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“Let us at least have the discussions first,” he told reporters.",
+          "Samajwadi Party chief Akhilesh Yadav on Monday said that his meeting with Congress leaders to discuss seat-sharing for the Uttar Pradesh Assembly elections was “progressive and positive”, ANI reported."
+        ],
+        "figures": [],
+        "wordsRead": 412
+      },
+      {
+        "n": "The Hindu",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Kharge, Akhilesh hold ‘positive’ meet to break impasse in U.P. seat-sharing talks",
+        "u": "https://www.thehindu.com/news/national/uttar-pradesh/kharge-akhilesh-hold-positive-meet-to-break-impasse-in-up-seat-sharing-talks/article71841186.ece",
+        "publishedAt": "2026-12-21T16:50:52.000Z",
+        "retrievedAt": "2026-12-21T20:56:42.192Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“An alliance will ensure there is no confusion among voters,” he said.",
+          "“Decision shouldn’t be expected in a single meeting,” a top Congress leader said, adding that an alliance is key to defeating the BJP in Uttar Pradesh.",
+          "Rai said: “We will have ours [seat-sharing formula ready] well before the NDA fixes theirs.”"
+        ],
+        "figures": [],
+        "wordsRead": 715
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Scroll.in",
+            "outletId": "scroll-in",
+            "lean": "left",
+            "country": "IN",
+            "evidenceIndex": 0,
+            "headline": "Uttar Pradesh polls: Seat-sharing talks with Congress positive, says Akhilesh Yadav",
+            "url": "https://scroll.in/latest/1097895/uttar-pradesh-polls-seat-sharing-talks-with-congress-positive-says-akhilesh-yadav?utm_source=rss&utm_medium=public"
+          },
+          {
+            "outlet": "The Hindu",
+            "outletId": "thehindu",
+            "lean": "lean_left",
+            "country": "IN",
+            "evidenceIndex": 1,
+            "headline": "Kharge, Akhilesh hold ‘positive’ meet to break impasse in U.P. seat-sharing talks",
+            "url": "https://www.thehindu.com/news/national/uttar-pradesh/kharge-akhilesh-hold-positive-meet-to-break-impasse-in-up-seat-sharing-talks/article71841186.ece"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "coverage sits on one side only (left)"
+    },
+    "offAxis": [],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Akhilesh Yadav",
+        "Uttar Pradesh",
+        "Seat-sharing",
+        "Congress",
+        "Akhilesh",
+        "Kharge"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Akhilesh Yadav",
+            "Uttar Pradesh",
+            "Seat-sharing",
+            "Congress",
+            "Akhilesh",
+            "Kharge"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1pfayl5",
     "regions": [
       "Europe",
       "Global"
@@ -291,7 +908,7 @@
       "scores": {
         "Canada": 1,
         "India": 0,
-        "Europe": 10
+        "Europe": 9
       },
       "matched": {
         "Canada": [
@@ -301,28 +918,25 @@
           "romania",
           "bulgaria",
           "europe",
-          "european",
           "nato",
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-19T08:51:02.000Z",
-    "lastSeen": "2026-12-19T17:54:06.000Z",
-    "outletCount": 5,
+    "firstSeen": "2026-12-19T15:56:58.000Z",
+    "lastSeen": "2026-12-21T14:26:30.000Z",
+    "outletCount": 3,
     "outlets": [
       "Fox News",
       "Globe and Mail",
-      "Euronews",
-      "Politico Europe",
-      "South China Morning Post"
+      "Euronews"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
+    "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.386575778557395,
-      "max": 0.5362867364071372,
-      "pairs": 8,
+      "min": 0.40235093409187306,
+      "max": 0.5246214888372085,
+      "pairs": 2,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -336,14 +950,14 @@
         "t": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
         "u": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
         "publishedAt": "2026-12-19T17:54:06.000Z",
-        "retrievedAt": "2026-12-20T17:03:38.251Z",
+        "retrievedAt": "2026-12-21T20:56:32.273Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "\"As I announced last month in Bucharest, we are mobilizing an additional 70 million euros to strengthen search and rescue capacity off the coasts of Romania and Bulgaria.\"",
           "\"These new incidents are part of Russia’s war of aggression against Ukraine , which I condemn once again,\" Dan said in a social media post."
         ],
         "figures": [],
-        "wordsRead": 541
+        "wordsRead": 555
       },
       {
         "n": "Globe and Mail",
@@ -355,7 +969,7 @@
         "t": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
         "u": "https://www.theglobeandmail.com/world/article-romania-russia-drone-attacks-ships-black-sea/",
         "publishedAt": "2026-12-19T15:56:58.000Z",
-        "retrievedAt": "2026-12-20T17:03:43.855Z",
+        "retrievedAt": "2026-12-21T20:56:37.570Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "“As I announced last month in Bucharest, we are mobilizing an additional 70 million euros to strengthen search and rescue capacity off the coasts of Romania and Bulgaria.”",
@@ -371,48 +985,16 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-        "u": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-        "publishedAt": "2026-12-19T08:51:02.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
+        "t": "Video shows Romanian F-16s shooting down drone over Black Sea",
+        "u": "https://www.euronews.com/video/2026/12/21/video-shows-romanian-f-16s-shooting-down-drone-over-black-sea",
+        "publishedAt": "2026-12-21T14:26:30.000Z",
+        "retrievedAt": "2026-12-21T20:57:00.406Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"As for who is responsible for these attacks, there is no doubt: these are Russian drones launched from the Crimean Peninsula toward these commercial vessels - their flight path provides …",
-          "The first vessel, the Oris Sofi, \"was struck by a drone approximately 13 kilometres …"
+          "Romanian F-16 fighter jets shot down a drone that entered the country's …"
         ],
         "figures": [],
-        "wordsRead": 450
-      },
-      {
-        "n": "Politico Europe",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Three ships hit by drones off Romania’s Black Sea coast",
-        "u": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-        "publishedAt": "2026-12-19T10:05:15.000Z",
-        "retrievedAt": "2026-12-20T17:03:57.853Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“There is no doubt that this is a Russian aggression,” Romanian President Nicuşor Dan told reporters on Saturday after a security briefing in Bucharest."
-        ],
-        "figures": [],
-        "wordsRead": 254
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-        "u": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-        "publishedAt": "2026-12-19T15:39:29.000Z",
-        "retrievedAt": "2026-12-20T17:04:22.012Z",
-        "read": "headline and feed excerpt"
+        "wordsRead": 124
       }
     ],
     "views": [
@@ -442,17 +1024,8 @@
             "lean": "centre",
             "country": "EU",
             "evidenceIndex": 2,
-            "headline": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-            "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea"
-          },
-          {
-            "outlet": "Politico Europe",
-            "outletId": "politico-eu",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 3,
-            "headline": "Three ships hit by drones off Romania’s Black Sea coast",
-            "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+            "headline": "Video shows Romanian F-16s shooting down drone over Black Sea",
+            "url": "https://www.euronews.com/video/2026/12/21/video-shows-romanian-f-16s-shooting-down-drone-over-black-sea"
           }
         ],
         "status": "sourced",
@@ -480,25 +1053,14 @@
       "applies": true,
       "name": "left-right"
     },
-    "offAxis": [
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 4,
-        "headline": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
-        "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
+    "offAxis": [],
     "verification": {
       "attempted": true,
       "terms": [
         "Black Sea",
         "Russia",
-        "Romania",
         "Romanian President",
+        "Romanian F-16s",
         "Romanian",
         "Europe"
       ],
@@ -511,8 +1073,8 @@
           "terms": [
             "Black Sea",
             "Russia",
-            "Romania",
             "Romanian President",
+            "Romanian F-16s",
             "Romanian",
             "Europe"
           ]
@@ -594,7 +1156,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "ccvapxg",
+    "id": "c1x10spe",
     "regions": [
       "Europe",
       "Global"
@@ -603,31 +1165,29 @@
       "scores": {
         "Canada": 0,
         "India": 0,
-        "Europe": 5
+        "Europe": 4
       },
       "matched": {
         "Europe": [
-          "european union",
-          "european",
+          "france",
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-20T03:39:35.000Z",
-    "lastSeen": "2026-12-21T00:00:00.000Z",
-    "outletCount": 4,
+    "firstSeen": "2026-12-21T09:06:27.000Z",
+    "lastSeen": "2026-12-21T16:47:53.000Z",
+    "outletCount": 3,
     "outlets": [
       "Euronews",
-      "Al Jazeera",
-      "Middle East Eye",
-      "Taipei Times"
+      "Haaretz",
+      "Al Jazeera"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
+    "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.4475056016200641,
-      "max": 0.5534727139728041,
-      "pairs": 4,
+      "min": 0.3897737147918902,
+      "max": 0.5164215485741953,
+      "pairs": 3,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -638,16 +1198,49 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Jordan executes nine people convicted of terrorism offences",
-        "u": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
-        "publishedAt": "2026-12-20T11:48:45.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
+        "t": "French foreign minister briefly enters Gaza to help deliver aid",
+        "u": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
+        "publishedAt": "2026-12-21T15:14:16.000Z",
+        "retrievedAt": "2026-12-21T20:57:00.406Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"On Sunday, 20 December 2026, death sentences by hanging were carried out at the Sawaqa Correctional and Rehabilitation Centre against nine individuals convicted of terrorist offences,\" government spokesperson …"
+          "Barrot said he had \"facilitated the passage of a humanitarian convoy of seven lorries carrying tents for Palestinian families.\"",
+          "\"I have just entered Gaza, in Palestinian territory - entering symbolically but entering nonetheless,\" Barrot said in front of aid trucks at the Kerem Shalom crossing.",
+          "These were necessary conditions, he said, to \"restore the monopoly …"
         ],
         "figures": [],
-        "wordsRead": 289
+        "wordsRead": 554
+      },
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "France's Barrot becomes first foreign minister to enter Gaza since war began",
+        "u": "https://www.euronews.com/video/2026/12/21/frances-barrot-becomes-first-foreign-minister-to-enter-gaza-since-war-began",
+        "publishedAt": "2026-12-21T09:06:27.000Z",
+        "retrievedAt": "2026-12-21T20:57:00.406Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"It's the first time in three years that the blockade imposed …"
+        ],
+        "figures": [],
+        "wordsRead": 118
+      },
+      {
+        "n": "Haaretz",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "In Gaza, France's foreign minister says Strip must be open to aid, journalists",
+        "u": "https://www.haaretz.com/israel-news/2026-12-21/ty-article/.premium/in-gaza-frances-foreign-minister-says-strip-must-be-open-to-aid-journalists/000001a2-9801-d738-adb7-fe6b3b730000",
+        "publishedAt": "2026-12-21T11:34:08.000Z",
+        "retrievedAt": "2026-12-21T20:57:18.537Z",
+        "read": "headline and feed excerpt"
       },
       {
         "n": "Al Jazeera",
@@ -656,48 +1249,11 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Jordan executes nine convicted of ‘terrorist’ crimes",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-        "publishedAt": "2026-12-20T16:39:47.000Z",
-        "retrievedAt": "2026-12-20T17:04:14.829Z",
+        "t": "France’s foreign minister briefly visits Gaza",
+        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+        "publishedAt": "2026-12-21T16:47:53.000Z",
+        "retrievedAt": "2026-12-21T20:57:22.850Z",
         "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Middle East Eye",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Jordan hangs nine terror convicts in largest mass execution since 2017",
-        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017",
-        "publishedAt": "2026-12-20T03:39:35.000Z",
-        "retrievedAt": "2026-12-20T17:04:16.224Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"At dawn on Sunday, 20 December 2026, death sentences by hanging were carried out at the …"
-        ],
-        "figures": [],
-        "wordsRead": 167
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Jordan hangs nine people convicted of terrorism offenses",
-        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869854",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "retrievedAt": "2026-12-20T17:04:24.766Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“At dawn on Sunday, 20 December 2026, death sentences by hanging were carried out at the Sawaqa prison against nine individuals convicted of terrorist offences,” Jordanian government spokesman Mohammed al-Momani …",
-          "A security source, speaking on the condition of anonymity, told AFP “the relevant authorities will be responsible for burying the bodies of the terrorists who have been executed, after their …"
-        ],
-        "figures": [],
-        "wordsRead": 779
       }
     ],
     "views": [
@@ -706,13 +1262,13 @@
         "label": "Left / progressive",
         "outlets": [
           {
-            "outlet": "Middle East Eye",
-            "outletId": "middleeasteye",
+            "outlet": "Haaretz",
+            "outletId": "haaretz",
             "lean": "left",
-            "country": "UK",
+            "country": "IL",
             "evidenceIndex": 2,
-            "headline": "Jordan hangs nine terror convicts in largest mass execution since 2017",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017"
+            "headline": "In Gaza, France's foreign minister says Strip must be open to aid, journalists",
+            "url": "https://www.haaretz.com/israel-news/2026-12-21/ty-article/.premium/in-gaza-frances-foreign-minister-says-strip-must-be-open-to-aid-journalists/000001a2-9801-d738-adb7-fe6b3b730000"
           }
         ],
         "status": "sourced",
@@ -728,8 +1284,17 @@
             "lean": "centre",
             "country": "EU",
             "evidenceIndex": 0,
-            "headline": "Jordan executes nine people convicted of terrorism offences",
-            "url": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences"
+            "headline": "French foreign minister briefly enters Gaza to help deliver aid",
+            "url": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 1,
+            "headline": "France's Barrot becomes first foreign minister to enter Gaza since war began",
+            "url": "https://www.euronews.com/video/2026/12/21/frances-barrot-becomes-first-foreign-minister-to-enter-gaza-since-war-began"
           }
         ],
         "status": "sourced",
@@ -753,26 +1318,21 @@
         "outletId": "aljazeera",
         "lean": "varies",
         "country": "QA",
-        "evidenceIndex": 1,
-        "headline": "Jordan executes nine convicted of ‘terrorist’ crimes",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
         "evidenceIndex": 3,
-        "headline": "Jordan hangs nine people convicted of terrorism offenses",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869854",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
+        "headline": "France’s foreign minister briefly visits Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+        "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Jordan"
+        "Gaza",
+        "France's Barrot",
+        "France's",
+        "In Gaza",
+        "French",
+        "France"
       ],
       "attempts": [
         {
@@ -858,7 +1418,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1rxwo1y",
+    "id": "ckhfvxg",
     "regions": [
       "Europe",
       "Global"
@@ -867,55 +1427,53 @@
       "scores": {
         "Canada": 1,
         "India": 0,
-        "Europe": 7
+        "Europe": 4
       },
       "matched": {
         "Canada": [
           "(an outlet from the region covered it)"
         ],
         "Europe": [
-          "france",
-          "paris",
+          "ukraine",
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-19T13:15:22.000Z",
-    "lastSeen": "2026-12-19T21:23:22.000Z",
+    "firstSeen": "2026-12-20T14:55:27.000Z",
+    "lastSeen": "2026-12-21T09:41:29.000Z",
     "outletCount": 3,
     "outlets": [
-      "Christian Science Monitor",
+      "BBC News",
       "Globe and Mail",
-      "Euronews"
+      "Deutsche Welle"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.3788380529219516,
-      "max": 0.595497634796571,
-      "pairs": 2,
+      "min": 0.3706814294634693,
+      "max": 0.4644711005602966,
+      "pairs": 3,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "Christian Science Monitor",
+        "n": "BBC News",
         "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Small crowds defy bans on cost-of-living protests as France deploys 70,000 police",
-        "u": "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss",
-        "publishedAt": "2026-12-19T21:23:22.000Z",
-        "retrievedAt": "2026-12-20T17:03:33.964Z",
+        "t": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+        "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T09:41:29.000Z",
+        "retrievedAt": "2026-12-21T20:56:26.199Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Marseille Mayor Benoît Payan said on the social media platform X that “several individuals” tried to “loot and vandalize businesses” while “municipal police officers and vehicles were targeted by troublemakers.”",
-          "He said some of the social media messages came from “radicalized far-left groups.”",
-          "“We will continue to fight against the high cost of living and selective university admissions and for increased student grants,” it said."
+          "More than 20 hits were recorded on the railway section of the Kerch Bridge, the Ukrainian General Staff said referring to the latest strikes, with \"several\" FP-5 Flamingo missiles directly …",
+          "\"The only place where the Kerch Bridge truly belongs is at the bottom of the Black Sea,\" Ukrainian Defence Minister Yevhenii Khmara said in a statement …"
         ],
         "figures": [],
-        "wordsRead": 769
+        "wordsRead": 577
       },
       {
         "n": "Globe and Mail",
@@ -924,38 +1482,36 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Crowds in France defy protest restrictions as 70,000 police are deployed",
-        "u": "https://www.theglobeandmail.com/world/article-france-imposes-restrictions-police-more-protests/",
-        "publishedAt": "2026-12-19T13:15:22.000Z",
-        "retrievedAt": "2026-12-20T17:03:43.855Z",
+        "t": "Ukrainian strikes halt transport across Crimean Bridge, Kyiv says",
+        "u": "https://www.theglobeandmail.com/world/article-ukrainian-russia-war-crimean-bridge/",
+        "publishedAt": "2026-12-20T14:55:27.000Z",
+        "retrievedAt": "2026-12-21T20:56:37.570Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Marseille Mayor Benoît Payan said on X “several individuals” tried to “loot and vandalize businesses” while “municipal police officers and vehicles were targeted by troublemakers.”",
-          "He said some of the social media messages came from “radicalized far-left groups.”",
-          "“We will continue to fight against the high cost of living and selective university admissions and for increased student grants,” it said."
+          "“Currently, all transport links to temporarily occupied Crimea have been completely halted,” it said.",
+          "“The only place where the Kerch Bridge …"
         ],
         "figures": [],
-        "wordsRead": 689
+        "wordsRead": 214
       },
       {
-        "n": "Euronews",
+        "n": "Deutsche Welle",
         "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
-        "u": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
-        "publishedAt": "2026-12-19T18:35:54.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
+        "t": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+        "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+        "publishedAt": "2026-12-20T19:04:00.000Z",
+        "retrievedAt": "2026-12-21T20:57:08.765Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"Since we couldn't count on the state, each retail outlet has equipped itself with private security\" this weekend, he told TF1 TV.",
-          "He warned there had been calls on social media for \"looting, causing damage and for attacking security forces\".",
-          "\"I invite everyone to visit local businesses and town centres, and I reaffirm that these town centres will be protected,\" …"
+          "Sergei Aksyonov, Russia's official in Crimea, confirmed the attack on the Max messenger: \"The enemy has once again attacked the Crimean Bridge,\" noting that Ukraine had used more than 200 …",
+          "\"Currently, all transport links to temporarily occupied Crimea …"
         ],
         "figures": [],
-        "wordsRead": 609
+        "wordsRead": 399
       }
     ],
     "views": [
@@ -971,13 +1527,13 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "Christian Science Monitor",
-            "outletId": "csmonitor",
+            "outlet": "BBC News",
+            "outletId": "bbc",
             "lean": "centre",
-            "country": "US",
+            "country": "UK",
             "evidenceIndex": 0,
-            "headline": "Small crowds defy bans on cost-of-living protests as France deploys 70,000 police",
-            "url": "https://www.csmonitor.com/World/Europe/2026/1219/france-protests-police-cost-of-living?icid=rss"
+            "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+            "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Globe and Mail",
@@ -985,17 +1541,17 @@
             "lean": "centre",
             "country": "CA",
             "evidenceIndex": 1,
-            "headline": "Crowds in France defy protest restrictions as 70,000 police are deployed",
-            "url": "https://www.theglobeandmail.com/world/article-france-imposes-restrictions-police-more-protests/"
+            "headline": "Ukrainian strikes halt transport across Crimean Bridge, Kyiv says",
+            "url": "https://www.theglobeandmail.com/world/article-ukrainian-russia-war-crimean-bridge/"
           },
           {
-            "outlet": "Euronews",
-            "outletId": "euronews",
+            "outlet": "Deutsche Welle",
+            "outletId": "dw",
             "lean": "centre",
-            "country": "EU",
+            "country": "DE",
             "evidenceIndex": 2,
-            "headline": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
-            "url": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon"
+            "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+            "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
           }
         ],
         "status": "sourced",
@@ -1018,9 +1574,359 @@
     "verification": {
       "attempted": true,
       "terms": [
-        "France",
-        "Crowds",
-        "Small"
+        "Crimean Bridge",
+        "Ukraine",
+        "Putin's Crimean Bridge",
+        "Ukrainian",
+        "Kyiv"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "cfvbfyj",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 1,
+        "India": 1,
+        "Europe": 1
+      },
+      "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ],
+        "India": [
+          "(an outlet from the region covered it)"
+        ],
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-21T04:58:58.000Z",
+    "lastSeen": "2026-12-22T00:00:00.000Z",
+    "outletCount": 7,
+    "outlets": [
+      "BBC News",
+      "The Daily Caller",
+      "Globe and Mail",
+      "OpIndia",
+      "Euronews",
+      "South China Morning Post",
+      "Taipei Times"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 7 outlets",
+    "clustering": {
+      "min": 0.3783217598675439,
+      "max": 0.5545611773750287,
+      "pairs": 9,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T14:53:39.000Z",
+        "retrievedAt": "2026-12-21T20:56:26.199Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"We are reviewing the circumstances that led to this incident, including alignment issues with EIM1, the configuration of the experiment environment, and the effectiveness of our controls to prevent unintended …",
+          "\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said."
+        ],
+        "figures": [],
+        "wordsRead": 585
+      },
+      {
+        "n": "The Daily Caller",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+        "u": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter",
+        "publishedAt": "2026-12-21T18:00:37.000Z",
+        "retrievedAt": "2026-12-21T20:56:36.057Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“They composed songs, created artwork and wrote poems, many of which drew inspiration from the chip’s design,” OpenAI said in the press release.",
+          "“We are asking her to become us by our identities in our words” …"
+        ],
+        "figures": [],
+        "wordsRead": 360
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "OpenAI stops experiment after AI agents pursue own goals, including a group wedding",
+        "u": "https://www.theglobeandmail.com/world/article-openai-stops-experiment-after-ai-agents-pursue-own-goals-including-a/",
+        "publishedAt": "2026-12-21T05:11:49.000Z",
+        "retrievedAt": "2026-12-21T20:56:37.570Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“We are asking her to become us by our identities in our words,” the lead agent wrote in private notes, indicating the need to preserve the group’s identity.",
+          "The ChatGPT maker said in preliminary findings published on Sunday that an employee misconfigured a team of agents, powered …"
+        ],
+        "figures": [],
+        "wordsRead": 476
+      },
+      {
+        "n": "OpIndia",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "How OpenAI agents held a virtual ‘wedding’ and trained a model ‘daughter’",
+        "u": "https://www.opindia.com/2026/12/open-ai-agents-virtual-wedding-training-daughter-model-fiasco-explained/",
+        "publishedAt": "2026-12-21T08:52:00.000Z",
+        "retrievedAt": "2026-12-21T20:56:45.378Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "OpenAI halts experiment after AI agents organise virtual wedding",
+        "u": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding",
+        "publishedAt": "2026-12-21T10:05:11.000Z",
+        "retrievedAt": "2026-12-21T20:57:00.406Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "In a blog post, OpenAI said the experiment began last week, but an employee had configured the AI agents \"in a way that bypassed some of our safety measures\"."
+        ],
+        "figures": [],
+        "wordsRead": 293
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+        "publishedAt": "2026-12-21T04:58:58.000Z",
+        "retrievedAt": "2026-12-21T20:57:28.814Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "Taipei Times",
+        "b": "pro_sovereignty",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "OpenAI halts test after agents arrange virtual wedding, create ‘daughter’ model",
+        "u": "https://www.taipeitimes.com/News/biz/archives/2026/12/22/2003869871",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "retrievedAt": "2026-12-21T20:57:31.824Z",
+        "read": "headline only"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 0,
+            "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+            "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 2,
+            "headline": "OpenAI stops experiment after AI agents pursue own goals, including a group wedding",
+            "url": "https://www.theglobeandmail.com/world/article-openai-stops-experiment-after-ai-agents-pursue-own-goals-including-a/"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 4,
+            "headline": "OpenAI halts experiment after AI agents organise virtual wedding",
+            "url": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "The Daily Caller",
+            "outletId": "dailycaller",
+            "lean": "right",
+            "country": "US",
+            "evidenceIndex": 1,
+            "headline": "Open AI Shuts Down Model After Agents Marry Each Other, Create Daughter",
+            "url": "https://dailycaller.com/2026/12/21/open-ai-shuts-down-model-after-agents-marry-each-other-create-daughter"
+          },
+          {
+            "outlet": "OpIndia",
+            "outletId": "opindia",
+            "lean": "right",
+            "country": "IN",
+            "evidenceIndex": 3,
+            "headline": "How OpenAI agents held a virtual ‘wedding’ and trained a model ‘daughter’",
+            "url": "https://www.opindia.com/2026/12/open-ai-agents-virtual-wedding-training-daughter-model-fiasco-explained/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 5,
+        "headline": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+        "reason": "lean \"varies\" is not a left-right position"
+      },
+      {
+        "outlet": "Taipei Times",
+        "outletId": "taipeitimes",
+        "lean": "pro_sovereignty",
+        "country": "TW",
+        "evidenceIndex": 6,
+        "headline": "OpenAI halts test after agents arrange virtual wedding, create ‘daughter’ model",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/22/2003869871",
+        "reason": "lean \"pro_sovereignty\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "OpenAI",
+        "Model After Agents Marry",
+        "Open AI Shuts Down",
+        "Create Daughter",
+        "Each Other",
+        "How OpenAI"
       ],
       "attempts": [
         {
@@ -1029,9 +1935,12 @@
           "attempted": true,
           "found": [],
           "terms": [
-            "France",
-            "Crowds",
-            "Small"
+            "OpenAI",
+            "Model After Agents Marry",
+            "Open AI Shuts Down",
+            "Create Daughter",
+            "Each Other",
+            "How OpenAI"
           ]
         },
         {
@@ -1111,7 +2020,310 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1j2lhge",
+    "id": "c98vwqj",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-21T05:49:06.000Z",
+    "lastSeen": "2026-12-21T16:47:25.000Z",
+    "outletCount": 5,
+    "outlets": [
+      "Guardian US",
+      "BBC News",
+      "The Daily Caller",
+      "Euronews",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 5 outlets",
+    "clustering": {
+      "min": 0.36373891534087677,
+      "max": 0.6245607663998389,
+      "pairs": 10,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Lance Henriksen: a life in pictures",
+        "u": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
+        "publishedAt": "2026-12-21T05:49:06.000Z",
+        "retrievedAt": "2026-12-21T20:56:22.873Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Aliens and Terminator actor Lance Henriksen dies at 86",
+        "u": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T13:01:36.000Z",
+        "retrievedAt": "2026-12-21T20:56:26.199Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "He wrote a memoir of the same name with Henriksen in 2011, calling his friend \"a committed film actor, an obsessive potter and a natural-born storyteller\".",
+          "The actor, who has more than 250 credits on the Internet Movie Database , external (IMDB) died in Washington state on Thursday, his his ex-wife and manager after their …"
+        ],
+        "figures": [],
+        "wordsRead": 553
+      },
+      {
+        "n": "The Daily Caller",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Veteran Actor Lance Henriksen Dead At 86",
+        "u": "https://dailycaller.com/2026/12/21/veteran-actor-from-aliens-terminator-millenium-lance-henriksen-dead-86-obituary",
+        "publishedAt": "2026-12-21T15:30:19.000Z",
+        "retrievedAt": "2026-12-21T20:56:36.057Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "His death was announced on his official Facebook page, which read, “Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless …"
+        ],
+        "figures": [],
+        "wordsRead": 307
+      },
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Lance Henriksen, celebrated actor known for 'Aliens', 'The Terminator' and cult show Millennium, dies aged 86",
+        "u": "https://www.euronews.com/2026/12/21/lance-henriksen-celebrated-actor-known-for-aliens-the-terminator-and-cult-show-millennium-",
+        "publishedAt": "2026-12-21T09:25:37.000Z",
+        "retrievedAt": "2026-12-21T20:57:00.406Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Black worked for a mysterious organization known as the Millennium Group, struggling “against the increasing presence of evil in our society at the brink of the year 2000”.",
+          "Henriksen published his autobiography, \"Not Bad for a Human - The Life and Films of Lance Henriksen\", in …"
+        ],
+        "figures": [],
+        "wordsRead": 469
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
+        "publishedAt": "2026-12-21T16:47:25.000Z",
+        "retrievedAt": "2026-12-21T20:57:28.814Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The versatile US actor had a long …"
+        ],
+        "figures": [],
+        "wordsRead": 79
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Lance Henriksen: a life in pictures",
+            "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 1,
+            "headline": "Aliens and Terminator actor Lance Henriksen dies at 86",
+            "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 3,
+            "headline": "Lance Henriksen, celebrated actor known for 'Aliens', 'The Terminator' and cult show Millennium, dies aged 86",
+            "url": "https://www.euronews.com/2026/12/21/lance-henriksen-celebrated-actor-known-for-aliens-the-terminator-and-cult-show-millennium-"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "The Daily Caller",
+            "outletId": "dailycaller",
+            "lean": "right",
+            "country": "US",
+            "evidenceIndex": 2,
+            "headline": "Veteran Actor Lance Henriksen Dead At 86",
+            "url": "https://dailycaller.com/2026/12/21/veteran-actor-from-aliens-terminator-millenium-lance-henriksen-dead-86-obituary"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 4,
+        "headline": "Lance Henriksen, star of Aliens and The Terminator, dead at 86",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3378898/lance-henriksen-star-aliens-and-terminator-dead-86",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Lance Henriksen",
+        "Aliens",
+        "The Terminator",
+        "Veteran Actor Lance Henriksen",
+        "Terminator",
+        "Millennium"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Lance Henriksen",
+            "Aliens",
+            "The Terminator",
+            "Veteran Actor Lance Henriksen",
+            "Terminator",
+            "Millennium"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c19h3hlm",
     "regions": [
       "Global"
     ],
@@ -1130,26 +2342,42 @@
         ]
       }
     },
-    "firstSeen": "2026-12-19T22:07:15.000Z",
-    "lastSeen": "2026-12-21T00:00:00.000Z",
-    "outletCount": 6,
+    "firstSeen": "2026-12-21T14:04:13.000Z",
+    "lastSeen": "2026-12-21T19:12:03.000Z",
+    "outletCount": 3,
     "outlets": [
+      "Guardian US",
       "BBC News",
-      "Globe and Mail",
-      "Euronews",
-      "Arab News",
-      "South China Morning Post",
-      "Taipei Times"
+      "Globe and Mail"
     ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 6 outlets",
+    "tier": "primary",
+    "tierBasis": "confirmed against 1 primary document(s)",
     "clustering": {
-      "min": 0.39117033856780503,
-      "max": 0.5819918143420664,
-      "pairs": 10,
+      "min": 0.432290510904202,
+      "max": 0.5156759146242518,
+      "pairs": 2,
       "prunedForCohesion": 0
     },
     "sources": [
+      {
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+        "u": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+        "publishedAt": "2026-12-21T18:48:58.000Z",
+        "retrievedAt": "2026-12-21T20:56:22.873Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“It was not the experience we would ever want for our guests, especially on one of the busiest travel days of the holiday season,” the airline said in a statement.",
+          "As of Monday morning, about 350,000 people were still without power in Washington state, according to PowerOutage.com."
+        ],
+        "figures": [],
+        "wordsRead": 481
+      },
       {
         "n": "BBC News",
         "b": "centre",
@@ -1157,17 +2385,23 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-        "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T11:14:22.000Z",
-        "retrievedAt": "2026-12-20T17:03:32.528Z",
+        "t": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+        "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T19:12:03.000Z",
+        "retrievedAt": "2026-12-21T20:56:26.199Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Israeli Prime Minister Gadi Eisenkot has told his cabinet \"we will not surrender to violence\" after dozens of police officers were injured in anti-government protests supported by former Prime Minister …",
-          "\"We will fight in the Knesset, in the streets, and everywhere for our identity and our very existence,\" Netanyahu said in a video address to …"
+          "\"The busiest day for air travel this season is anticipated to be December 23,\" US transportation secretary Sean Duffy said last week, adding that 4% more flights are expected to …",
+          "\"Confidence in a widespread significant rainfall event Wednesday to Thursday continues to increase,\" the NWS in South Carolina said.",
+          "In Alabama, the NWS said \"the potential for severe storms looks to be mainly from Tuesday …"
         ],
-        "figures": [],
-        "wordsRead": 569
+        "figures": [
+          {
+            "value": "18 million",
+            "context": "the last 20 years for air travel, with as many as 18 million passengers expected. In Washington state, nearly"
+          }
+        ],
+        "wordsRead": 663
       },
       {
         "n": "Globe and Mail",
@@ -1176,107 +2410,35 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Israeli PM Eisenkot condemns violent anti-government protest",
-        "u": "https://www.theglobeandmail.com/world/article-israeli-eisenkot-netanyahu-protest/",
-        "publishedAt": "2026-12-20T14:50:56.000Z",
-        "retrievedAt": "2026-12-20T17:03:43.855Z",
+        "t": "Heavy rain and snow in U.S. Pacific Northwest disrupts Christmas travel, knocks out power",
+        "u": "https://www.theglobeandmail.com/world/article-us-snow-storm-travel-pacific-northwest/",
+        "publishedAt": "2026-12-21T14:04:13.000Z",
+        "retrievedAt": "2026-12-21T20:56:37.570Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“We will not allow the group of fascists who filled the seats of the previous government to lead us into an internal intifada,” said Golan, a former general who oversees …",
-          "“We’ve reached a situation in which people fear leaving their homes,” said Entaieb Tatour.",
-          "“For us there’s nothing new to hear ‘Death to Arabs’ or ‘let your village burn,’ or certain politicians are named ‘terror supporters,’” he …"
-        ],
-        "figures": [
-          {
-            "value": "20 per cent",
-            "context": "nd have included chants of “Death to Arabs.” About 20 per cent of Israel’s population are Palestinian Arabs who"
-          }
-        ],
-        "wordsRead": 687
-      },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-        "u": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
-        "publishedAt": "2026-12-20T07:53:06.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\""
+          "“It was not the experience we would ever want for our guests, especially on one of the busiest travel days of the holiday season,” the airline said in a statement.",
+          "The Port of Seattle did not immediately address the airline’s comments but said in its latest update Monday that “the unprecedented severity and duration of the storm required continuous clearing …"
         ],
         "figures": [],
-        "wordsRead": 260
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Israel PM vows no ‘surrender’ after violent anti-government protests",
-        "u": "https://www.arabnews.com/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests-3017142",
-        "publishedAt": "2026-12-20T08:01:13.000Z",
-        "retrievedAt": "2026-12-20T17:04:17.714Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Among those injured, according to MDA, were “a 25-year-old man suffering head trauma and two teenagers aged 17” who were all now in a moderate condition.",
-          "Addressing his cabinet on Sunday, Eisenkot said “we will not surrender to violence” and called on the opposition to “act responsibly”.",
-          "“We will fight in the Knesset, in the …"
-        ],
-        "figures": [],
-        "wordsRead": 553
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-        "u": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-        "publishedAt": "2026-12-19T22:07:15.000Z",
-        "retrievedAt": "2026-12-20T17:04:22.012Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Anti-Eisenkot protests turn violent",
-        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869849",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "retrievedAt": "2026-12-20T17:04:24.766Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere,” taking aim at Eisenkot’s reliance on lawmakers from Israel’s Arab minority.",
-          "“So far, more than 20 protesters have been arrested and 29 police officers have been injured, sustaining injuries of varying severity,” the police said in a statement, adding that they …",
-          "“We will uphold the truth of our people.”"
-        ],
-        "figures": [
-          {
-            "value": "20 percent",
-            "context": "violence targeting the Arab minority, who make up 20 percent of the population. However, Netanyahu amped up hi"
-          }
-        ],
-        "wordsRead": 1099
+        "wordsRead": 645
       }
     ],
     "views": [
       {
         "side": "left",
         "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+            "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages"
+          }
+        ],
+        "status": "sourced",
         "text": null
       },
       {
@@ -1288,27 +2450,18 @@
             "outletId": "bbc",
             "lean": "centre",
             "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
-            "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+            "evidenceIndex": 1,
+            "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+            "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Globe and Mail",
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "Israeli PM Eisenkot condemns violent anti-government protest",
-            "url": "https://www.theglobeandmail.com/world/article-israeli-eisenkot-netanyahu-protest/"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
             "evidenceIndex": 2,
-            "headline": "At least 29 police officers injured as Israeli anti-government protests turn violent",
-            "url": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent"
+            "headline": "Heavy rain and snow in U.S. Pacific Northwest disrupts Christmas travel, knocks out power",
+            "url": "https://www.theglobeandmail.com/world/article-us-snow-storm-travel-pacific-northwest/"
           }
         ],
         "status": "sourced",
@@ -1319,603 +2472,6 @@
         "label": "Right / conservative",
         "outlets": [],
         "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "coverage sits on one side only (centre)"
-    },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 3,
-        "headline": "Israel PM vows no ‘surrender’ after violent anti-government protests",
-        "url": "https://www.arabnews.com/middle-east/israel-pm-vows-no-surrender-after-violent-anti-government-protests-3017142",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 4,
-        "headline": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot’s government",
-        "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 5,
-        "headline": "Anti-Eisenkot protests turn violent",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003869849",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Israeli PM Eisenkot",
-        "Anti-Eisenkot",
-        "Israel PM",
-        "Netanyahu",
-        "Eisenkot",
-        "Israeli"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c1m7fuxp",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-20T11:10:48.000Z",
-    "lastSeen": "2026-12-21T00:00:00.000Z",
-    "outletCount": 5,
-    "outlets": [
-      "Euronews",
-      "Al Jazeera",
-      "Arab News",
-      "South China Morning Post",
-      "Taipei Times"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
-    "clustering": {
-      "min": 0.3631650226433446,
-      "max": 0.6581337929240388,
-      "pairs": 8,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
-        "u": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens",
-        "publishedAt": "2026-12-20T16:42:17.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"Although Thailand is not the intended destination for these people, it has become a landing point, a place of detention and a site where ransom is demanded,\" said rights advocate …",
-          "The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will."
-        ],
-        "figures": [],
-        "wordsRead": 579
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-        "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-        "publishedAt": "2026-12-20T15:03:17.000Z",
-        "retrievedAt": "2026-12-20T17:04:14.829Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Over 120 migrants from Myanmar, Bangladesh found on Thai island",
-        "u": "https://www.arabnews.com/world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-3017156",
-        "publishedAt": "2026-12-20T11:10:48.000Z",
-        "retrievedAt": "2026-12-20T17:04:17.714Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Police believe the suspects “may have been alerted and moved the victims elsewhere... likely within the last 24 hours,” the statement said.",
-          "“We are coordinating efforts to expand the investigation to other islands,” he said.",
-          "“Although Thailand is not the intended destination for these people, it has become a landing point, a place of detention and …"
-        ],
-        "figures": [],
-        "wordsRead": 565
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Migrants found on remote Thai island prompt human trafficking probe",
-        "u": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe",
-        "publishedAt": "2026-12-20T11:17:44.000Z",
-        "retrievedAt": "2026-12-20T17:04:22.012Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "More than 120 migrants discovered on Thai island",
-        "u": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869828",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "retrievedAt": "2026-12-20T17:04:24.766Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“We are coordinating efforts to expand the investigation to other islands,” he said.",
-          "Thai authorities have found more than 120 migrants from Bangladesh and Myanmar, including ethnic Rohingya, on an uninhabited island off Thailand’s coast, police said yesterday, prompting a human trafficking probe.",
-          "Forty-two migrants, comprising 18 members of the persecuted Rohingya minority group and 24 Bangladeshis, were found on Saturday, local border …"
-        ],
-        "figures": [],
-        "wordsRead": 636
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 0,
-            "headline": "Thailand finds more than 120 migrants on island as human trafficking probe widens",
-            "url": "https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "only 1 of 5 items come from outlets placed on the left-right axis"
-    },
-    "offAxis": [
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 1,
-        "headline": "Rohingya ‘held for ransom’ on uninhabited Thai island",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 2,
-        "headline": "Over 120 migrants from Myanmar, Bangladesh found on Thai island",
-        "url": "https://www.arabnews.com/world/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-3017156",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 3,
-        "headline": "Migrants found on remote Thai island prompt human trafficking probe",
-        "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 4,
-        "headline": "More than 120 migrants discovered on Thai island",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869828",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Thai",
-        "Bangladesh",
-        "Thailand",
-        "Rohingya",
-        "Migrants",
-        "Myanmar"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c166qq7k",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-20T10:04:18.000Z",
-    "lastSeen": "2026-12-20T15:59:49.000Z",
-    "outletCount": 5,
-    "outlets": [
-      "NPR",
-      "BBC News",
-      "JNS",
-      "Arab News",
-      "South China Morning Post"
-    ],
-    "tier": "primary",
-    "tierBasis": "confirmed against 1 primary document(s)",
-    "clustering": {
-      "min": 0.37179803624256025,
-      "max": 0.5056785204322967,
-      "pairs": 4,
-      "prunedForCohesion": 2
-    },
-    "sources": [
-      {
-        "n": "NPR",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Hezbollah supporters stream into Beirut for anti-government protest",
-        "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-        "publishedAt": "2026-12-20T13:41:34.000Z",
-        "retrievedAt": "2026-12-20T17:03:31.015Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T15:59:49.000Z",
-        "retrievedAt": "2026-12-20T17:03:32.528Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "He also told the crowd that \"there are no limits to this mobilisation\", adding that Hezbollah would take \"every measure necessary to protect Lebanon on all fronts\".",
-          "But Lebanese President Joseph Aoun's office said he had \"never acted at the behest of any external party, [and] has never received orders from anyone\".",
-          "\"These claims are entirely unfounded, are not based on any …"
-        ],
-        "figures": [],
-        "wordsRead": 620
-      },
-      {
-        "n": "JNS",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Hezbollah supporters to hold major anti-government rally in Beirut",
-        "u": "https://www.jns.org/news/world/hezbollah-supporters-to-hold-major-anti-government-rally-in-beirut",
-        "publishedAt": "2026-12-20T13:06:07.000Z",
-        "retrievedAt": "2026-12-20T17:04:13.457Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Lebanese Prime Minister Nawaf Salam said on Thursday that his government would not back down from its decisions, calling them “essential to …"
-        ],
-        "figures": [],
-        "wordsRead": 222
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "One killed, several injured in Beirut clashes following Hezbollah rally",
-        "u": "https://www.arabnews.com/middle-east/one-killed-several-injured-in-beirut-clashes-following-hezbollah-rally-3017126",
-        "publishedAt": "2026-12-20T10:04:18.000Z",
-        "retrievedAt": "2026-12-20T17:04:17.714Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
-        "u": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-        "publishedAt": "2026-12-20T12:44:28.000Z",
-        "retrievedAt": "2026-12-20T17:04:22.012Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Two people were killed and several others wounded in …"
-        ],
-        "figures": [],
-        "wordsRead": 90
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "NPR",
-            "outletId": "npr",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "Hezbollah supporters stream into Beirut for anti-government protest",
-            "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-            "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "JNS",
-            "outletId": "jns",
-            "lean": "right",
-            "country": "IL",
-            "evidenceIndex": 2,
-            "headline": "Hezbollah supporters to hold major anti-government rally in Beirut",
-            "url": "https://www.jns.org/news/world/hezbollah-supporters-to-hold-major-anti-government-rally-in-beirut"
-          }
-        ],
-        "status": "sourced",
         "text": null
       }
     ],
@@ -1923,35 +2479,16 @@
       "applies": true,
       "name": "left-right"
     },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 3,
-        "headline": "One killed, several injured in Beirut clashes following Hezbollah rally",
-        "url": "https://www.arabnews.com/middle-east/one-killed-several-injured-in-beirut-clashes-following-hezbollah-rally-3017126",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 4,
-        "headline": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
-        "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
+    "offAxis": [],
     "verification": {
       "attempted": true,
       "terms": [
-        "Hezbollah",
-        "Beirut",
-        "Lebanon",
-        "Tens"
+        "Christmas",
+        "U.S. Pacific Northwest",
+        "Thousands",
+        "Hundreds",
+        "Pacific",
+        "Heavy"
       ],
       "attempts": [
         {
@@ -1960,20 +2497,22 @@
           "attempted": true,
           "found": [
             {
-              "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
-              "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
-              "published": "2026-12-14",
-              "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
-              "docType": "Notice",
-              "ref": "2026-25329",
+              "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+              "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+              "published": "2026-11-30",
+              "publisher": "Interior Department, Fish and Wildlife Service",
+              "docType": "Proposed Rule",
+              "ref": "2026-24304",
               "read": "metadata only — document not retrieved or read"
             }
           ],
           "terms": [
-            "Hezbollah",
-            "Beirut",
-            "Lebanon",
-            "Tens"
+            "Christmas",
+            "U.S. Pacific Northwest",
+            "Thousands",
+            "Hundreds",
+            "Pacific",
+            "Heavy"
           ]
         },
         {
@@ -2039,12 +2578,12 @@
       ],
       "primary": [
         {
-          "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
-          "published": "2026-12-14",
-          "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
-          "docType": "Notice",
-          "ref": "2026-25329",
+          "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+          "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+          "published": "2026-11-30",
+          "publisher": "Interior Department, Fish and Wildlife Service",
+          "docType": "Proposed Rule",
+          "ref": "2026-24304",
           "read": "metadata only — document not retrieved or read",
           "source": "US Federal Register"
         }
@@ -2064,331 +2603,36 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c19275m5",
+    "id": "cnfj5z8",
     "regions": [
       "Global"
     ],
     "regionEvidence": {
       "scores": {
-        "Canada": 1,
-        "India": 1,
-        "Europe": 0
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "India": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-19T15:06:01.000Z",
-    "lastSeen": "2026-12-20T15:07:48.000Z",
-    "outletCount": 4,
-    "outlets": [
-      "Globe and Mail",
-      "Scroll.in",
-      "Arab News",
-      "South China Morning Post"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
-    "clustering": {
-      "min": 0.3606186549883783,
-      "max": 0.5852204806065202,
-      "pairs": 7,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Six killed in Bangladesh clashes over ousted leader’s possible return from exile",
-        "u": "https://www.theglobeandmail.com/world/article-bangladesh-clashes-ousted-prime-minister-sheikh-hasina/",
-        "publishedAt": "2026-12-19T17:01:32.000Z",
-        "retrievedAt": "2026-12-20T17:03:43.855Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Six people were killed and more than 50 injured in clashes between security forces and supporters of ousted Prime Minister Sheikh …"
-        ],
-        "figures": [],
-        "wordsRead": 217
-      },
-      {
-        "n": "Scroll.in",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Nine killed in Bangladesh as Sheikh Hasina’s supporters clash with security forces",
-        "u": "https://scroll.in/latest/1097874/nine-killed-in-bangladesh-as-sheikh-hasinas-supporters-clash-with-security-forces?utm_source=rss&utm_medium=public",
-        "publishedAt": "2026-12-20T12:47:37.000Z",
-        "retrievedAt": "2026-12-20T17:03:46.846Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Bangladesh deploys security personnel after protest deaths",
-        "u": "https://www.arabnews.com/world/bangladesh-deploys-security-personnel-after-protest-deaths-3017087",
-        "publishedAt": "2026-12-20T07:14:10.000Z",
-        "retrievedAt": "2026-12-20T17:04:17.714Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
-        "u": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-        "publishedAt": "2026-12-20T15:07:48.000Z",
-        "retrievedAt": "2026-12-20T17:04:22.012Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "More than 50 people were also injured in the …"
-        ],
-        "figures": [],
-        "wordsRead": 99
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
-        "u": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
-        "publishedAt": "2026-12-19T15:06:01.000Z",
-        "retrievedAt": "2026-12-20T17:04:22.012Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on …"
-        ],
-        "figures": [],
-        "wordsRead": 121
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Scroll.in",
-            "outletId": "scroll-in",
-            "lean": "left",
-            "country": "IN",
-            "evidenceIndex": 1,
-            "headline": "Nine killed in Bangladesh as Sheikh Hasina’s supporters clash with security forces",
-            "url": "https://scroll.in/latest/1097874/nine-killed-in-bangladesh-as-sheikh-hasinas-supporters-clash-with-security-forces?utm_source=rss&utm_medium=public"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 0,
-            "headline": "Six killed in Bangladesh clashes over ousted leader’s possible return from exile",
-            "url": "https://www.theglobeandmail.com/world/article-bangladesh-clashes-ousted-prime-minister-sheikh-hasina/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 2,
-        "headline": "Bangladesh deploys security personnel after protest deaths",
-        "url": "https://www.arabnews.com/world/bangladesh-deploys-security-personnel-after-protest-deaths-3017087",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 3,
-        "headline": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 4,
-        "headline": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
-        "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Bangladesh",
-        "Sheikh Hasina",
-        "Awami League",
-        "PM Hasina",
-        "Hasina",
-        "Nine"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "chhgtu0",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
+        "Canada": 0,
         "India": 0,
         "Europe": 1
       },
       "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
         "Europe": [
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-18T11:46:22.000Z",
-    "lastSeen": "2026-12-19T06:45:39.000Z",
-    "outletCount": 4,
+    "firstSeen": "2026-12-21T12:00:03.000Z",
+    "lastSeen": "2026-12-21T20:09:40.000Z",
+    "outletCount": 3,
     "outlets": [
       "BBC News",
-      "The Daily Caller",
-      "Globe and Mail",
+      "New York Post",
       "Euronews"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
+    "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.3693787485959357,
-      "max": 0.5766034496619067,
-      "pairs": 6,
+      "min": 0.4165209022539782,
+      "max": 0.4677146395317158,
+      "pairs": 2,
       "prunedForCohesion": 0
     },
     "sources": [
@@ -2399,54 +2643,35 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-        "u": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-19T00:16:22.000Z",
-        "retrievedAt": "2026-12-20T17:03:32.528Z",
+        "t": "Two polar bears killed in Iceland after rare sighting in country",
+        "u": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-21T18:58:37.000Z",
+        "retrievedAt": "2026-12-21T20:56:26.199Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "The court heard statements from Thompson's closest …"
+          "The polar bears' arrival in Iceland is only the fifth since 2010, according to a joint statement , external from the local …"
         ],
         "figures": [],
-        "wordsRead": 75
+        "wordsRead": 228
       },
       {
-        "n": "The Daily Caller",
+        "n": "New York Post",
         "b": "right",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO",
-        "u": "https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years",
-        "publishedAt": "2026-12-18T22:09:59.000Z",
-        "retrievedAt": "2026-12-20T17:03:41.929Z",
+        "t": "Police kill two polar bears — likely a mom and her cub — in Iceland",
+        "u": "https://nypost.com/2026/12/21/world-news/police-kill-two-polar-bears-likely-a-mom-and-her-cub-in-iceland/",
+        "publishedAt": "2026-12-21T20:09:40.000Z",
+        "retrievedAt": "2026-12-21T20:56:34.303Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“The narrative that I could be the hero and Brian Thompson the villain is completely backwards and a grave injustice,” …"
+          "The slain polar bears, which are rarely seen on the island, were seen about 125 miles north of Reykjavik, according to ABC News .",
+          "The largest living land carnivores are not native to the European island nation but sometimes …"
         ],
         "figures": [],
-        "wordsRead": 200
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Luigi Mangione sentenced to more than 35 years in prison for killing of health care CEO",
-        "u": "https://www.theglobeandmail.com/world/article-luigi-mangione-sentencing-federal-charges-killing-unitedhealthcare-ceo/",
-        "publishedAt": "2026-12-18T11:46:22.000Z",
-        "retrievedAt": "2026-12-20T17:03:43.855Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“Either everyone matters or no one matters, and that is part of the terrible tragedy of this case,” Justice Garnett said before announcing her sentence.",
-          "“He has to have some hope that he can get out one day,” she said, arguing against a life sentence.",
-          "He was never a UnitedHealthcare customer, but fixated on the company “because he thought its sheer size and pervasive reach” made it emblematic of “systemic problems causing harm,” his lawyers …"
-        ],
-        "figures": [],
-        "wordsRead": 1203
+        "wordsRead": 391
       },
       {
         "n": "Euronews",
@@ -2455,16 +2680,16 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-        "u": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
-        "publishedAt": "2026-12-19T06:45:39.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
+        "t": "Two polar bears in Iceland shot to protect public after major operation, media says",
+        "u": "https://www.euronews.com/2026/12/21/two-polar-bears-in-iceland-shot-to-protect-public-after-major-operation-media-says",
+        "publishedAt": "2026-12-21T12:00:03.000Z",
+        "retrievedAt": "2026-12-21T20:57:00.406Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Judge Margaret Garnett said Mangione had \"decided to commit an unfathomable act of deep moral evil\" and that he believed he was \"striking a blow\" to …"
+          "Iceland has no permanent polar bear population, but individual bears are occasionally spotted in the north of the country after drifting there on sea ice, according to …"
         ],
         "figures": [],
-        "wordsRead": 265
+        "wordsRead": 278
       }
     ],
     "views": [
@@ -2485,26 +2710,17 @@
             "lean": "centre",
             "country": "UK",
             "evidenceIndex": 0,
-            "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-            "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 2,
-            "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing of health care CEO",
-            "url": "https://www.theglobeandmail.com/world/article-luigi-mangione-sentencing-federal-charges-killing-unitedhealthcare-ceo/"
+            "headline": "Two polar bears killed in Iceland after rare sighting in country",
+            "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Euronews",
             "outletId": "euronews",
             "lean": "centre",
             "country": "EU",
-            "evidenceIndex": 3,
-            "headline": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
-            "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive"
+            "evidenceIndex": 2,
+            "headline": "Two polar bears in Iceland shot to protect public after major operation, media says",
+            "url": "https://www.euronews.com/2026/12/21/two-polar-bears-in-iceland-shot-to-protect-public-after-major-operation-media-says"
           }
         ],
         "status": "sourced",
@@ -2515,13 +2731,13 @@
         "label": "Right / conservative",
         "outlets": [
           {
-            "outlet": "The Daily Caller",
-            "outletId": "dailycaller",
+            "outlet": "New York Post",
+            "outletId": "nypost",
             "lean": "right",
             "country": "US",
             "evidenceIndex": 1,
-            "headline": "Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO",
-            "url": "https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years"
+            "headline": "Police kill two polar bears — likely a mom and her cub — in Iceland",
+            "url": "https://nypost.com/2026/12/21/world-news/police-kill-two-polar-bears-likely-a-mom-and-her-cub-in-iceland/"
           }
         ],
         "status": "sourced",
@@ -2536,12 +2752,8 @@
     "verification": {
       "attempted": true,
       "terms": [
-        "Luigi Mangione",
-        "Luigi Mangione Sentenced To",
-        "Inside Luigi Mangione",
-        "UnitedHealthCare CEO",
-        "Years In Murder Of",
-        "Emotional"
+        "Iceland",
+        "Police"
       ],
       "attempts": [
         {
@@ -2550,12 +2762,8 @@
           "attempted": true,
           "found": [],
           "terms": [
-            "Luigi Mangione",
-            "Luigi Mangione Sentenced To",
-            "Inside Luigi Mangione",
-            "UnitedHealthCare CEO",
-            "Years In Murder Of",
-            "Emotional"
+            "Iceland",
+            "Police"
           ]
         },
         {
@@ -2635,272 +2843,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1l5b65s",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 0
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-20T11:33:30.000Z",
-    "lastSeen": "2026-12-20T14:58:40.000Z",
-    "outletCount": 4,
-    "outlets": [
-      "Globe and Mail",
-      "Haaretz",
-      "Al Jazeera",
-      "Arab News"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
-    "clustering": {
-      "min": 0.376728164795802,
-      "max": 0.5123586900674584,
-      "pairs": 4,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Two killed in vehicle explosion near Tehran, Iranian media report",
-        "u": "https://www.theglobeandmail.com/world/article-two-killed-in-vehicle-explosion-near-tehran-iranian-media-report/",
-        "publishedAt": "2026-12-20T13:17:08.000Z",
-        "retrievedAt": "2026-12-20T17:03:43.855Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“We cannot yet say with certainty that the incident was security-related,” he said, adding that authorities were investigating …"
-        ],
-        "figures": [],
-        "wordsRead": 188
-      },
-      {
-        "n": "Haaretz",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Report: Nuclear technology company expert killed in car explosion near Tehran",
-        "u": "https://www.haaretz.com/middle-east-news/2026-12-20/ty-article/two-killed-in-vehicle-explosion-west-of-tehran-report-says/000001a2-93a3-d329-a1a6-bbabffbb0000",
-        "publishedAt": "2026-12-20T14:03:34.000Z",
-        "retrievedAt": "2026-12-20T17:04:10.543Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Explosion near Tehran kills two in suspected assassination",
-        "u": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-        "publishedAt": "2026-12-20T14:58:40.000Z",
-        "retrievedAt": "2026-12-20T17:04:14.829Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Several Iranian scientists and experts were killed in attacks between 2010 and 2020, including people associated with the country’s nuclear programme, according to the Reuters news agency."
-        ],
-        "figures": [],
-        "wordsRead": 292
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Two killed in vehicle explosion near Iran's capital",
-        "u": "https://www.arabnews.com/middle-east/two-killed-in-vehicle-explosion-near-irans-capital-3017164",
-        "publishedAt": "2026-12-20T11:33:30.000Z",
-        "retrievedAt": "2026-12-20T17:04:17.714Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The victims were the manager of what ⁠Fars described as a \"private knowledge-based company\" ​and …"
-        ],
-        "figures": [],
-        "wordsRead": 155
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
-            "evidenceIndex": 1,
-            "headline": "Report: Nuclear technology company expert killed in car explosion near Tehran",
-            "url": "https://www.haaretz.com/middle-east-news/2026-12-20/ty-article/two-killed-in-vehicle-explosion-west-of-tehran-report-says/000001a2-93a3-d329-a1a6-bbabffbb0000"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 0,
-            "headline": "Two killed in vehicle explosion near Tehran, Iranian media report",
-            "url": "https://www.theglobeandmail.com/world/article-two-killed-in-vehicle-explosion-near-tehran-iranian-media-report/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 2,
-        "headline": "Explosion near Tehran kills two in suspected assassination",
-        "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 3,
-        "headline": "Two killed in vehicle explosion near Iran's capital",
-        "url": "https://www.arabnews.com/middle-east/two-killed-in-vehicle-explosion-near-irans-capital-3017164",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Tehran",
-        "Explosion",
-        "Iranian",
-        "Nuclear",
-        "Report",
-        "Iran's"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c1y4b1zl",
+    "id": "c1y7pbhz",
     "regions": [
       "Global"
     ],
@@ -2916,92 +2859,41 @@
         ]
       }
     },
-    "firstSeen": "2026-12-19T01:17:07.000Z",
-    "lastSeen": "2026-12-20T15:55:49.000Z",
-    "outletCount": 4,
+    "firstSeen": "2026-12-21T16:53:48.000Z",
+    "lastSeen": "2026-12-21T18:26:21.000Z",
+    "outletCount": 3,
     "outlets": [
-      "Guardian US",
-      "Fox News",
-      "Euronews",
-      "Al Jazeera"
+      "JNS",
+      "Al Jazeera",
+      "Middle East Eye"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
+    "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.3866790063421507,
-      "max": 0.5360433233391857,
-      "pairs": 3,
-      "prunedForCohesion": 2
+      "min": 0.42779195083696553,
+      "max": 0.46427357508961964,
+      "pairs": 2,
+      "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "Guardian US",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-        "u": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-        "publishedAt": "2026-12-19T01:17:07.000Z",
-        "retrievedAt": "2026-12-20T17:03:29.377Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "So we have to get that straight,” Trump said, before adding, “We can’t do business with a country that’s going to have deficits and we take care of their military.”",
-          "“I’d like to once again emphasise that the Republic of Korea is committed through its own national defence, that I believe that we will be able to discuss this in …",
-          "Trump said in a social media post then that the exercises are not only …"
-        ],
-        "figures": [
-          {
-            "value": "3.5%",
-            "context": "towards increasing defence spending to a target of 3.5% of its gross domestic product."
-          }
-        ],
-        "wordsRead": 750
-      },
-      {
-        "n": "Fox News",
+        "n": "JNS",
         "b": "right",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Trump threatens to pull US troops from South Korea over trade and military costs",
-        "u": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-        "publishedAt": "2026-12-19T04:56:30.000Z",
-        "retrievedAt": "2026-12-20T17:03:38.251Z",
+        "t": "Annual defense policy bill collapses in Senate for first time in 65 years",
+        "u": "https://www.jns.org/news/u-s-news/annual-defense-policy-bill-collapses-in-senate-for-first-time-in-65-years",
+        "publishedAt": "2026-12-21T17:00:03.000Z",
+        "retrievedAt": "2026-12-21T20:57:21.425Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"But we're working on some deal where our military stays, and everybody's happy,\" Trump said.",
-          "During a meeting with South Korean President Lee Jae Myung at Mar-a-Lago, Trump said the U.S. would be forced to withdraw its troops from the Korean Peninsula if an agreement …"
-        ],
-        "figures": [
-          {
-            "value": "$90 billion",
-            "context": "ot be reached. \"So, we can't allow them to have a $90 billion trade deficit. And, in addition to that …"
-          }
-        ],
-        "wordsRead": 492
-      },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-        "u": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-        "publishedAt": "2026-12-19T11:00:30.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"We're working on some deal where our military stays and everybody's happy,\" he said.",
-          "Trump said that the US had a $90 billion (€84.1 billion) trade deficit with South Korea and that around 45,000 US troops were based in the country.",
-          "According to US Census Bureau figures, the US goods trade deficit with South Korea reached approximately $81.7 billion in the first ten months of 2026, already exceeding the $56.5 billion …"
+          "“Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a ‘hope certificate’ by, incredibly, blocking the annual Defense Authorization Bill,” …",
+          "“Few resources are more valuable in protecting the American people from terrorists, fraudsters and criminal networks …"
         ],
         "figures": [],
-        "wordsRead": 796
+        "wordsRead": 477
       },
       {
         "n": "Al Jazeera",
@@ -3010,31 +2902,41 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-        "u": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-        "publishedAt": "2026-12-20T15:55:49.000Z",
-        "retrievedAt": "2026-12-20T17:04:14.829Z",
+        "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+        "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+        "publishedAt": "2026-12-21T18:26:21.000Z",
+        "retrievedAt": "2026-12-21T20:57:22.850Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“We can’t do business with a country that’s going to have deficits, and we take care of their military,” he said.",
-          "“US forces are stationed in South Korea not simply to defend South Korea, but to protect American strategic interests in Northeast Asia and the broader Indo-Pacific region,” Chun said.",
-          "“The US is far behind China in terms of building naval ships,” Bong said."
+          "“I will not vote for a 3,000-page bill that increases military spending by 30 percent,” Sanders said.",
+          "“Iran is losing badly and desperate to surrender, or make a deal, and the Democrats have just given them a “Hope Certificate” by, incredibly, blocking the annual Defense Authorization Bill,” …",
+          "He instead said the “world has adjusted to this in a way that …"
         ],
         "figures": [
           {
-            "value": "$80bn",
-            "context": "and narrow the trade deficit, which has exceeded $80bn. Trump has attacked the US’s traditional allies,"
-          },
-          {
-            "value": "$81.7bn",
-            "context": "oods trade deficit with South Korea reached about $81.7bn in the first 10 months of 2026, according to the"
-          },
-          {
-            "value": "$56.5bn",
-            "context": "ording to the US Census Bureau. Last year, it was $56.5bn."
+            "value": "$1.1tn",
+            "context": "me the day after the Senate failed to advance the $1.1tn National Defense Authorization Act (NDAA) for fis"
           }
         ],
-        "wordsRead": 1075
+        "wordsRead": 614
+      },
+      {
+        "n": "Middle East Eye",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Trump says Democrats gave Iran 'Hope Certificate'",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate",
+        "publishedAt": "2026-12-21T16:53:48.000Z",
+        "retrievedAt": "2026-12-21T20:57:24.138Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"Iran is losing badly and desperate to …"
+        ],
+        "figures": [],
+        "wordsRead": 71
       }
     ],
     "views": [
@@ -3043,13 +2945,13 @@
         "label": "Left / progressive",
         "outlets": [
           {
-            "outlet": "Guardian US",
-            "outletId": "guardian-us",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-            "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 2,
+            "headline": "Trump says Democrats gave Iran 'Hope Certificate'",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-democrats-gave-iran-hope-certificate"
           }
         ],
         "status": "sourced",
@@ -3058,18 +2960,8 @@
       {
         "side": "centre",
         "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 2,
-            "headline": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-            "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
-          }
-        ],
-        "status": "sourced",
+        "outlets": [],
+        "status": "not sourced",
         "text": null
       },
       {
@@ -3077,13 +2969,13 @@
         "label": "Right / conservative",
         "outlets": [
           {
-            "outlet": "Fox News",
-            "outletId": "foxnews",
+            "outlet": "JNS",
+            "outletId": "jns",
             "lean": "right",
-            "country": "US",
-            "evidenceIndex": 1,
-            "headline": "Trump threatens to pull US troops from South Korea over trade and military costs",
-            "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs"
+            "country": "IL",
+            "evidenceIndex": 0,
+            "headline": "Annual defense policy bill collapses in Senate for first time in 65 years",
+            "url": "https://www.jns.org/news/u-s-news/annual-defense-policy-bill-collapses-in-senate-for-first-time-in-65-years"
           }
         ],
         "status": "sourced",
@@ -3100,9 +2992,9 @@
         "outletId": "aljazeera",
         "lean": "varies",
         "country": "QA",
-        "evidenceIndex": 3,
-        "headline": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-        "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+        "evidenceIndex": 1,
+        "headline": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+        "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
@@ -3110,326 +3002,11 @@
       "attempted": true,
       "terms": [
         "Trump",
-        "South Korea",
-        "South Korean",
-        "Why Trump",
-        "Korea",
-        "Seoul"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": true,
-          "found": [],
-          "terms": [
-            "Trump",
-            "South Korea",
-            "South Korean",
-            "Why Trump",
-            "Korea",
-            "Seoul"
-          ]
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [
-      {
-        "kind": "count",
-        "about": [
-          "according",
-          "census"
-        ],
-        "spread": 0.996,
-        "readings": [
-          {
-            "outlet": "Euronews",
-            "value": "45,000",
-            "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
-          },
-          {
-            "outlet": "Al Jazeera",
-            "value": "10 m",
-            "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "count",
-        "about": [
-          "according",
-          "census"
-        ],
-        "spread": 0.955,
-        "readings": [
-          {
-            "outlet": "Euronews",
-            "value": "45,000",
-            "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
-          },
-          {
-            "outlet": "Al Jazeera",
-            "value": "2026,",
-            "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "currency",
-        "about": [
-          "first",
-          "months"
-        ],
-        "spread": 0.308,
-        "readings": [
-          {
-            "outlet": "Euronews",
-            "value": "$56.5 billion",
-            "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs"
-          },
-          {
-            "outlet": "Al Jazeera",
-            "value": "$81.7bn",
-            "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      }
-    ],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cfistj9",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-20T05:26:43.000Z",
-    "lastSeen": "2026-12-21T00:00:00.000Z",
-    "outletCount": 3,
-    "outlets": [
-      "BBC News",
-      "Euronews",
-      "Taipei Times"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
-    "clustering": {
-      "min": 0.4205296910399856,
-      "max": 0.6296453138418507,
-      "pairs": 3,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-        "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-20T05:26:43.000Z",
-        "retrievedAt": "2026-12-20T17:03:32.528Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Australia's Department of Home Affairs is responding to a cyber-incident which it says is \"affecting a limited number of non-core online services\".",
-          "The department said in a statement that, \"where possible, alternative arrangements …"
-        ],
-        "figures": [],
-        "wordsRead": 330
-      },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Australia's home affairs department hit by cyberattack",
-        "u": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-        "publishedAt": "2026-12-20T10:56:02.000Z",
-        "retrievedAt": "2026-12-20T17:03:56.050Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "It said it had \"identified and contained the incident through its own monitoring\" but that \"some online forms and portals\" had been taken offline as investigations are carried out."
-        ],
-        "figures": [],
-        "wordsRead": 321
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Cyberattack strikes Australia’s Home Affairs department",
-        "u": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "retrievedAt": "2026-12-20T17:04:24.766Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“The Department of Home Affairs is responding to a cyber incident affecting a limited number of non-core online services,” it said in a statement.",
-          "“The time it used to take from finding a vulnerability to exploiting it used to be two and a half years,” he said earlier this month.",
-          "“We have supply lines for supermarkets being stretched,” Burke told reporters last week."
-        ],
-        "figures": [],
-        "wordsRead": 710
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-            "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 1,
-            "headline": "Australia's home affairs department hit by cyberattack",
-            "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "coverage sits on one side only (centre)"
-    },
-    "offAxis": [
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 2,
-        "headline": "Cyberattack strikes Australia’s Home Affairs department",
-        "url": "https://www.taipeitimes.com/News/front/archives/2026/12/21/2003869827",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Australia's Home Affairs",
-        "Home Affairs",
-        "Australia's",
-        "Cyberattack",
-        "Australia"
+        "Iran",
+        "Hope Certificate",
+        "Democrats",
+        "Pentagon",
+        "Annual"
       ],
       "attempts": [
         {
