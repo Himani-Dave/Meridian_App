@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-21T20:56:18.398Z",
-  "finishedAt": "2026-12-21T21:00:06.065Z",
+  "startedAt": "2026-12-22T18:58:41.523Z",
+  "finishedAt": "2026-12-22T19:03:09.743Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,44 +17,45 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 953,
-    "totalItems": 951,
-    "clusters": 862,
+    "rssItems": 1001,
+    "totalItems": 1002,
+    "clusters": 916,
     "candidates": 12,
-    "articlesRead": 32
+    "articlesRead": 39
   },
   "balance": {
     "left": 7,
     "centre": 9,
-    "right": 5,
+    "right": 3,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 1
+      "filled": 0,
+      "availableInRegion": 0
     },
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 3
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 7
+      "availableInRegion": 9
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 56
+      "availableInRegion": 44
     }
   },
   "starvedSides": [],
   "notes": [
-    "44 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
+    "GDELT \"Canada federal\": 100 articles, 4 from roster outlets, 96 from outlets not in the roster (discovery only, not ingested).",
+    "32 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -85,12 +86,6 @@
       "layer": "discovery",
       "source": "National Post",
       "id": "natpost",
-      "reason": "feed url not verified yet; skipped"
-    },
-    {
-      "layer": "discovery",
-      "source": "Western Standard",
-      "id": "westernstd",
       "reason": "feed url not verified yet; skipped"
     },
     {
@@ -161,13 +156,8 @@
     },
     {
       "layer": "discovery",
-      "source": "GDELT: Canada federal",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "discovery",
@@ -177,44 +167,56 @@
     {
       "layer": "article",
       "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097880/fir-filed-against-air-india-staff-for-theft-of-critical-aircraft-parts-worth-rs-2-5-crore-reuters?utm_source=rss&utm_medium=public",
+      "url": "https://scroll.in/latest/1097883/bengal-coal-mine-blast-families-of-missing-workers-clash-with-police-as-operation-enters-ninth-day?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+      "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/serbia-factory-blast-death-toll-rises-to-20-minister-3017417",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/2026-12-21/ty-article/.premium/in-gaza-frances-foreign-minister-says-strip-must-be-open-to-aid-journalists/000001a2-9801-d738-adb7-fe6b3b730000",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-21/ty-article-magazine/.highlight/from-tehran-to-gaza-the-high-stakes-of-eisenkots-first-meeting-with-trump/000001a2-983b-d738-adb7-fe7b61290000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/iran/2026-12-22/ty-article/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered/000001a2-9eaa-dba8-a5f6-bffa40a40000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "OpIndia",
-      "url": "https://www.opindia.com/2026/12/open-ai-agents-virtual-wedding-training-daughter-model-fiasco-explained/",
-      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-ancient-mosaic-uncovered-at-site-where-aristotle-taught-alexander-the/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
+      "reason": "HTTP 403"
     }
   ]
 }
