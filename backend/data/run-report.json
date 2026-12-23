@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-22T18:58:41.523Z",
-  "finishedAt": "2026-12-22T19:03:09.743Z",
+  "startedAt": "2026-12-23T18:51:00.520Z",
+  "finishedAt": "2026-12-23T18:56:36.919Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,28 +17,28 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1001,
-    "totalItems": 1002,
-    "clusters": 916,
+    "rssItems": 1041,
+    "totalItems": 1037,
+    "clusters": 941,
     "candidates": 12,
-    "articlesRead": 39
+    "articlesRead": 38
   },
   "balance": {
-    "left": 7,
+    "left": 8,
     "centre": 9,
-    "right": 3,
+    "right": 5,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 0,
-      "availableInRegion": 0
+      "filled": 2,
+      "availableInRegion": 2
     },
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 3
+      "availableInRegion": 4
     },
     "Europe": {
       "quota": 3,
@@ -48,14 +48,13 @@
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 44
+      "availableInRegion": 40
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"Canada federal\": 100 articles, 4 from roster outlets, 96 from outlets not in the roster (discovery only, not ingested).",
-    "32 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere."
+    "28 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -156,67 +155,79 @@
     },
     {
       "layer": "discovery",
-      "source": "GDELT: India policy",
+      "source": "Politico Europe",
+      "id": "politico-eu",
+      "url": "https://www.politico.eu/feed/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "discovery",
+      "source": "GDELT: Canada federal",
       "reason": "fetch failed"
     },
     {
       "layer": "discovery",
+      "source": "GDELT: India policy",
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "article",
+      "source": "Western Standard",
+      "url": "https://www.westernstandard.news/news/canada-summons-russian-ambassador-after-strike-hit-canadian-presence-in-ukraine/79795",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097883/bengal-coal-mine-blast-families-of-missing-workers-clash-with-police-as-operation-enters-ninth-day?utm_source=rss&utm_medium=public",
+      "url": "https://scroll.in/latest/1097939/attempt-to-defame-sonia-gandhi-demolished-congress-cites-1982-report-to-counter-voter-roll-fir?utm_source=rss&utm_medium=public",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Scroll.in",
+      "url": "https://scroll.in/latest/1097940/clint-eastwood-hollywood-actor-and-oscar-winning-director-dies-at-96?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Arab News",
-      "url": "https://www.arabnews.com/world/serbia-factory-blast-death-toll-rises-to-20-minister-3017417",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-21/ty-article-magazine/.highlight/from-tehran-to-gaza-the-high-stakes-of-eisenkots-first-meeting-with-trump/000001a2-983b-d738-adb7-fe7b61290000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/iran/2026-12-22/ty-article/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered/000001a2-9eaa-dba8-a5f6-bffa40a40000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-ancient-mosaic-uncovered-at-site-where-aristotle-taught-alexander-the/",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/hezbollah-blocks-roads-across-lebanon-in-expanding-anti-government-protests/000001a2-a22c-d126-abef-f7ee139b0000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
-      "reason": "HTTP 403"
+      "source": "Guardian US",
+      "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/syria/2026-12-23/ty-article/nepal-receives-bodies-of-four-un-peacekeepers-killed-in-israeli-strike-in-syria/000001a2-a1fc-d17c-a1b2-b7fcc9ca0000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
 }
