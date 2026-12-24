@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-23T18:51:00.520Z",
-  "finishedAt": "2026-12-23T18:56:36.919Z",
+  "startedAt": "2026-12-24T18:30:49.348Z",
+  "finishedAt": "2026-12-24T18:37:49.131Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,44 +17,44 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1041,
-    "totalItems": 1037,
-    "clusters": 941,
+    "rssItems": 1015,
+    "totalItems": 1012,
+    "clusters": 922,
     "candidates": 12,
-    "articlesRead": 38
+    "articlesRead": 41
   },
   "balance": {
-    "left": 8,
-    "centre": 9,
-    "right": 5,
+    "left": 10,
+    "centre": 10,
+    "right": 3,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 1,
+      "availableInRegion": 1
     },
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 6
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 9
+      "availableInRegion": 4
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 40
+      "availableInRegion": 39
     }
   },
   "starvedSides": [],
   "notes": [
-    "28 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "27 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -168,35 +168,59 @@
     {
       "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "article",
-      "source": "Western Standard",
-      "url": "https://www.westernstandard.news/news/canada-summons-russian-ambassador-after-strike-hit-canadian-presence-in-ukraine/79795",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "reason": "fetch failed"
     },
     {
       "layer": "article",
       "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097939/attempt-to-defame-sonia-gandhi-demolished-congress-cites-1982-report-to-counter-voter-roll-fir?utm_source=rss&utm_medium=public",
+      "url": "https://scroll.in/latest/1097905/sheikh-hasina-says-she-will-return-to-bangladesh-between-december-25-and-december-27?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/24/434442/international/we-have-the-right-to-return-home-awami-league-leader-hits-back-at-bnp-govt-crackdown-ahead-of-sheikh-hasinas-return/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
       "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097940/clint-eastwood-hollywood-actor-and-oscar-winning-director-dies-at-96?utm_source=rss&utm_medium=public",
+      "url": "https://scroll.in/latest/1097975/pakistan-27-killed-in-suicide-bombing-in-khyber-pakhtunkhwa?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
       "reason": "HTTP 403"
     },
     {
@@ -207,27 +231,27 @@
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/2026-12-23/ty-article/.premium/hezbollah-blocks-roads-across-lebanon-in-expanding-anti-government-protests/000001a2-a22c-d126-abef-f7ee139b0000",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-clint-eastwood-in-his-own-words/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/syria/2026-12-23/ty-article/nepal-receives-bodies-of-four-un-peacekeepers-killed-in-israeli-strike-in-syria/000001a2-a1fc-d17c-a1b2-b7fcc9ca0000",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/culture/film-and-tv/video-clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Scroll.in",
+      "url": "https://scroll.in/latest/1097940/clint-eastwood-hollywood-actor-and-oscar-winning-director-dies-at-96?utm_source=rss&utm_medium=public",
+      "reason": "HTTP 403"
     }
   ]
 }
