@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-24T18:30:49.348Z",
-  "finishedAt": "2026-12-24T18:37:49.131Z",
+  "startedAt": "2026-12-25T18:32:41.082Z",
+  "finishedAt": "2026-12-25T18:38:11.419Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1015,
-    "totalItems": 1012,
-    "clusters": 922,
+    "rssItems": 972,
+    "totalItems": 980,
+    "clusters": 880,
     "candidates": 12,
-    "articlesRead": 41
+    "articlesRead": 37
   },
   "balance": {
-    "left": 10,
-    "centre": 10,
-    "right": 3,
+    "left": 7,
+    "centre": 8,
+    "right": 6,
     "none": 0
   },
   "regionFill": {
@@ -38,22 +38,24 @@
     "India": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 6
+      "availableInRegion": 3
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 11
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 39
+      "availableInRegion": 48
     }
   },
   "starvedSides": [],
   "notes": [
-    "27 multi-outlet clusters were left out by --max-stories 12.",
+    "GDELT \"Canada federal\": 78 articles, 4 from roster outlets, 74 from outlets not in the roster (discovery only, not ingested).",
+    "GDELT \"India policy\": 100 articles, 9 from roster outlets, 91 from outlets not in the roster (discovery only, not ingested).",
+    "36 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
@@ -162,77 +164,61 @@
     },
     {
       "layer": "discovery",
-      "source": "GDELT: Canada federal",
-      "reason": "fetch failed"
-    },
-    {
-      "layer": "discovery",
-      "source": "GDELT: India policy",
-      "reason": "fetch failed"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
     },
     {
       "layer": "article",
       "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097905/sheikh-hasina-says-she-will-return-to-bangladesh-between-december-25-and-december-27?utm_source=rss&utm_medium=public",
+      "url": "https://scroll.in/latest/1097995/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-party?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "Organiser",
-      "url": "https://organiser.org/2026/12/24/434442/international/we-have-the-right-to-return-home-awami-league-leader-hits-back-at-bnp-govt-crackdown-ahead-of-sheikh-hasinas-return/",
+      "url": "https://organiser.org/2026/12/25/434623/international/bangladesh-sheikh-hasina-to-return-via-benapole-on-december-28-awami-league-urges-mass-mobilisation-tear-propaganda/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "OpIndia",
+      "url": "https://www.opindia.com/2026/12/sonia-gandhis-entry-into-indias-electoral-rolls/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/25/434610/bharat/voter-before-citizen-sonia-gandhi-faces-fir-over-1980-electoral-roll-entry-delhi-police-launches-probe/",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
       "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile-3017756",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+      "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1097975/pakistan-27-killed-in-suicide-bombing-in-khyber-pakhtunkhwa?utm_source=rss&utm_medium=public",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new/",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-25/ty-article/.premium/idf-probe-finds-hostage-likely-killed-in-gaza-airstrike-two-days-after-october-7/000001a2-ac03-d5f3-a9f3-bfb35f4b0000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
@@ -252,6 +238,12 @@
       "source": "Scroll.in",
       "url": "https://scroll.in/latest/1097940/clint-eastwood-hollywood-actor-and-oscar-winning-director-dies-at-96?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
 }
