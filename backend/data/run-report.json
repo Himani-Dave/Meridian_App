@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-26T17:31:14.047Z",
-  "finishedAt": "2026-12-26T17:38:45.456Z",
+  "startedAt": "2026-12-27T17:54:46.471Z",
+  "finishedAt": "2026-12-27T18:02:10.840Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 902,
-    "totalItems": 901,
-    "clusters": 816,
+    "rssItems": 871,
+    "totalItems": 873,
+    "clusters": 779,
     "candidates": 12,
-    "articlesRead": 43
+    "articlesRead": 38
   },
   "balance": {
     "left": 7,
-    "centre": 10,
-    "right": 6,
+    "centre": 11,
+    "right": 7,
     "none": 0
   },
   "regionFill": {
@@ -37,25 +37,26 @@
     },
     "India": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 1
+      "filled": 2,
+      "availableInRegion": 2
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 6
+      "availableInRegion": 8
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 31
+      "availableInRegion": 36
     }
   },
   "starvedSides": [],
   "notes": [
-    "19 multi-outlet clusters were left out by --max-stories 12.",
+    "GDELT \"European Union\": 100 articles, 4 from roster outlets, 96 from outlets not in the roster (discovery only, not ingested).",
+    "24 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
+    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -172,45 +173,46 @@
       "reason": "HTTP 429"
     },
     {
-      "layer": "discovery",
-      "source": "GDELT: European Union",
-      "reason": "HTTP 429"
-    },
-    {
       "layer": "article",
       "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1098006/sheikh-hasina-says-she-is-returning-to-bangladesh-to-join-democratic-struggle?utm_source=rss&utm_medium=public",
+      "url": "https://scroll.in/latest/1098012/india-bangladesh-step-up-border-security-ahead-of-sheikh-hasinas-planned-return?utm_source=rss&utm_medium=public",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/27/434900/international/march-to-benapole-sheikh-hasina-mobilises-awami-league-supporters-ahead-of-bangladesh-return-border-on-high-alert/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "OpIndia",
+      "url": "https://www.opindia.com/2026/12/jihadi-karnataka-hc-quashes-fir/",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
       "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
@@ -220,50 +222,26 @@
     },
     {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-24/ty-article/hezbollah-suspends-lebanon-protests-for-christmas-amid-sectarian-tensions/000001a2-a740-dba8-a5f6-afda0f740000",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/100-arrested-31-officers-wounded-as-pro-netanyahu-rally-erupts-into-riots/000001a2-b52a-da91-afeb-fdbfb5f50000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/iraq/2026-12-26/ty-article/iran-backed-iraqi-militia-warns-residents-to-move-away-from-u-s-embassy/000001a2-b262-df37-aff6-bbf218060000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Arab News",
-      "url": "https://www.arabnews.com/world/congo-says-ebola-outbreak-death-toll-tops-7000-3017829",
-      "reason": "HTTP 403"
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Arab News",
-      "url": "https://www.arabnews.com/world/indonesia-denies-planning-to-buy-s-400-air-defense-from-turkiye-3017814",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
       "reason": "HTTP 403"
     }
   ]
