@@ -1,11 +1,11 @@
 # Feed validation report
 
-Run: 2026-12-21T21:26:43.551Z
-Verified: 38/56
+Run: 2026-12-28T23:11:25.065Z
+Verified: 37/56
 
 ## Balance by lean
 
-- centre: 8/16 verified
+- centre: 7/16 verified
 - lean_left: 4/6 verified
 - lean_right: 6/7 verified
 - left: 5/6 verified
@@ -45,6 +45,8 @@ Verified: 38/56
   - tried: `https://swarajyamag.com/feed`
 - **The Times of India** (unrated) — no feed url in roster
   - tried: ``
+- **Politico Europe** (centre) — HTTP 403
+  - tried: `https://www.politico.eu/feed/`
 - **Times of Israel** (centre) — refused by robots.txt — the ingest pipeline will refuse it too
   - tried: `https://www.timesofisrael.com/feed/`
 - **Xinhua** (state) — no feed url in roster
