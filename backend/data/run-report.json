@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-28T22:11:04.488Z",
-  "finishedAt": "2026-12-28T22:16:52.948Z",
+  "startedAt": "2026-12-29T19:46:41.486Z",
+  "finishedAt": "2026-12-29T19:52:48.970Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 952,
-    "totalItems": 950,
-    "clusters": 872,
+    "rssItems": 984,
+    "totalItems": 985,
+    "clusters": 894,
     "candidates": 12,
     "articlesRead": 35
   },
   "balance": {
-    "left": 8,
-    "centre": 11,
-    "right": 4,
+    "left": 6,
+    "centre": 12,
+    "right": 3,
     "none": 0
   },
   "regionFill": {
@@ -37,25 +37,26 @@
     },
     "India": {
       "quota": 3,
-      "filled": 1,
-      "availableInRegion": 1
+      "filled": 2,
+      "availableInRegion": 2
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 4
+      "availableInRegion": 7
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 40
+      "availableInRegion": 49
     }
   },
   "starvedSides": [],
   "notes": [
-    "28 multi-outlet clusters were left out by --max-stories 12.",
+    "GDELT \"European Union\": 100 articles, 4 from roster outlets, 96 from outlets not in the roster (discovery only, not ingested).",
+    "37 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
+    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -126,6 +127,12 @@
     },
     {
       "layer": "discovery",
+      "source": "Politico Europe",
+      "id": "politico-eu",
+      "reason": "feed url not verified yet; skipped"
+    },
+    {
+      "layer": "discovery",
       "source": "Times of Israel",
       "id": "timesofisrael",
       "reason": "feed url not verified yet; skipped"
@@ -156,31 +163,13 @@
     },
     {
       "layer": "discovery",
-      "source": "Politico Europe",
-      "id": "politico-eu",
-      "url": "https://www.politico.eu/feed/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: Canada federal",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "discovery",
-      "source": "GDELT: European Union",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "article",
-      "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1098012/india-bangladesh-step-up-border-security-ahead-of-sheikh-hasinas-planned-return?utm_source=rss&utm_medium=public",
-      "reason": "HTTP 403"
+      "reason": "fetch failed"
     },
     {
       "layer": "article",
@@ -190,15 +179,45 @@
     },
     {
       "layer": "article",
+      "source": "Scroll.in",
+      "url": "https://scroll.in/latest/1098062/sheikh-hasina-trying-to-enter-bangladesh-indias-facilitation-matter-of-grave-concern-says-dhaka?utm_source=rss&utm_medium=public",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
       "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+      "reason": "timeout after 20000ms"
+    },
+    {
+      "layer": "article",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-max-a-fluffy-white-chow-chow-puppy-joins-the-papal-household/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
@@ -208,63 +227,27 @@
     },
     {
       "layer": "article",
-      "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1098032/six-injured-in-shooting-at-gurdwara-in-california?utm_source=rss&utm_medium=public",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379597/shooting-california-sikh-temple-leaves-6-hospitalised",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-trump-calls-us-military-strikes-on-cuba-a-complete-success/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
       "source": "Haaretz",
-      "url": "https://www.haaretz.com/us-news/2026-12-28/ty-article/trump-u-s-strikes-in-cuba-a-complete-success-warns-of-further-attacks/000001a2-bd13-dcd0-adbf-bd17a0cf0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/us-news/video/2026/dec/28/cuban-americans-in-miami-celebrate-us-strikes-on-caribbean-island-video",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-cuban-americans-in-miami-celebrate-us-strikes/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Guardian US",
-      "url": "https://www.theguardian.com/world/video/2026/dec/28/trump-claims-cuba-posed-direct-threat-to-us-to-justify-attacks-video",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-27/ty-article/.premium/idf-strikes-deep-inside-lebanon-day-after-targeting-hezbollah-military-chief/000001a2-b6c3-da91-afeb-fedff04f0000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
       "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/us-news/2026-12-28/ty-article/trump-says-u-s-struck-cuban-military-facility-in-havana/000001a2-bb83-dcd0-adbf-bf97f9de0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Scroll.in",
+      "url": "https://scroll.in/latest/1098032/six-injured-in-shooting-at-gurdwara-in-california?utm_source=rss&utm_medium=public",
+      "reason": "HTTP 403"
     }
   ]
 }
