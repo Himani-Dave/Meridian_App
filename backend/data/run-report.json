@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-29T19:46:41.486Z",
-  "finishedAt": "2026-12-29T19:52:48.970Z",
+  "startedAt": "2026-12-30T23:03:39.973Z",
+  "finishedAt": "2026-12-30T23:06:59.239Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 984,
-    "totalItems": 985,
-    "clusters": 894,
+    "rssItems": 1015,
+    "totalItems": 1056,
+    "clusters": 976,
     "candidates": 12,
-    "articlesRead": 35
+    "articlesRead": 29
   },
   "balance": {
-    "left": 6,
-    "centre": 12,
-    "right": 3,
+    "left": 5,
+    "centre": 8,
+    "right": 4,
     "none": 0
   },
   "regionFill": {
@@ -43,18 +43,18 @@
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 7
+      "availableInRegion": 12
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 49
+      "availableInRegion": 46
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"European Union\": 100 articles, 4 from roster outlets, 96 from outlets not in the roster (discovery only, not ingested).",
-    "37 multi-outlet clusters were left out by --max-stories 12.",
+    "GDELT \"Canada federal\": 100 articles, 42 from roster outlets, 58 from outlets not in the roster (discovery only, not ingested).",
+    "34 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
     "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
@@ -163,19 +163,13 @@
     },
     {
       "layer": "discovery",
-      "source": "GDELT: Canada federal",
-      "reason": "fetch failed"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: India policy",
       "reason": "fetch failed"
     },
     {
-      "layer": "article",
-      "source": "OpIndia",
-      "url": "https://www.opindia.com/2026/12/explained-why-sheikh-hasina-wants-to-return-to-bangladesh-despite-death-sentence/",
-      "reason": "HTTP 403"
+      "layer": "discovery",
+      "source": "GDELT: European Union",
+      "reason": "HTTP 429"
     },
     {
       "layer": "article",
@@ -185,69 +179,39 @@
     },
     {
       "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+      "source": "OpIndia",
+      "url": "https://www.opindia.com/2026/12/tamil-nadu-govt-moves-sc-against-madras-hc-order-quashing-reservation-christian-communities-tvk-appeasement-politics/",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Organiser",
+      "url": "https://organiser.org/2026/12/30/435482/bharat/tamil-nadu-joseph-government-challenges-hc-verdict-on-reservation-benefits-for-christian-converts/",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
+      "url": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-      "reason": "timeout after 20000ms"
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-      "reason": "timeout after 20000ms"
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-30/ty-article/.premium/idf-says-it-struck-bus-carrying-hezbollah-weapons-in-north-lebanons-tripoli/000001a2-c76d-daf2-affe-d7ed7ba30000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Globe and Mail",
       "url": "https://www.theglobeandmail.com/world/video-max-a-fluffy-white-chow-chow-puppy-joins-the-papal-household/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/hezbollah-vows-retaliation-after-idf-kills-its-military-chief-in-lebanon-strike/000001a2-b885-dcd0-adbf-bc95b9aa0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-27/ty-article/.premium/idf-strikes-deep-inside-lebanon-day-after-targeting-hezbollah-military-chief/000001a2-b6c3-da91-afeb-fedff04f0000",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-      "reason": "timeout after 20000ms"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1098032/six-injured-in-shooting-at-gurdwara-in-california?utm_source=rss&utm_medium=public",
-      "reason": "HTTP 403"
     }
   ]
 }

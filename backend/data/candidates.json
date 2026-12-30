@@ -1,244 +1,5 @@
 [
   {
-    "id": "cwnim0v",
-    "regions": [
-      "India",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 4,
-        "Europe": 0
-      },
-      "matched": {
-        "India": [
-          "india",
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-28T12:07:37.000Z",
-    "lastSeen": "2026-12-29T18:51:11.000Z",
-    "outletCount": 3,
-    "outlets": [
-      "OpIndia",
-      "Al Jazeera",
-      "Nikkei Asia"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
-    "clustering": {
-      "min": 0.42223239809030577,
-      "max": 0.48145285216111144,
-      "pairs": 2,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "OpIndia",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Explained: Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-        "u": "https://www.opindia.com/2026/12/explained-why-sheikh-hasina-wants-to-return-to-bangladesh-despite-death-sentence/",
-        "publishedAt": "2026-12-28T12:07:37.000Z",
-        "retrievedAt": "2026-12-29T19:47:10.350Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-        "u": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
-        "publishedAt": "2026-12-29T18:51:11.000Z",
-        "retrievedAt": "2026-12-29T19:47:31.779Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Hasina, the 79-year-old Awami League president, said in a statement on X Tuesday that the violence and deaths “demonstrates the absence of the rule of law, respect for human rights …",
-          "Speaking at a news conference in New Delhi on Tuesday, the spokesman for India’s Ministry of External Affairs, Randhir Jaiswal, said extradition was “a process requiring careful processing at multiple …"
-        ],
-        "figures": [],
-        "wordsRead": 640
-      },
-      {
-        "n": "Nikkei Asia",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country",
-        "u": "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country",
-        "publishedAt": null,
-        "retrievedAt": "2026-12-29T19:47:42.346Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Then-Bangladeshi Prime Minister Sheikh Hasina speaks during a …"
-        ],
-        "figures": [],
-        "wordsRead": 83
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Nikkei Asia",
-            "outletId": "nikkeiasia",
-            "lean": "centre",
-            "country": "JP",
-            "evidenceIndex": 2,
-            "headline": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country",
-            "url": "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "OpIndia",
-            "outletId": "opindia",
-            "lean": "right",
-            "country": "IN",
-            "evidenceIndex": 0,
-            "headline": "Explained: Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-            "url": "https://www.opindia.com/2026/12/explained-why-sheikh-hasina-wants-to-return-to-bangladesh-despite-death-sentence/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 1,
-        "headline": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-        "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Bangladesh",
-        "Bangladesh PM Hasina",
-        "Why Sheikh Hasina",
-        "Explained",
-        "PM Hasina",
-        "Ousted"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
     "id": "cw66kyt",
     "regions": [
       "India",
@@ -270,8 +31,8 @@
     "tier": "multi",
     "tierBasis": "reported independently by 2 outlets",
     "clustering": {
-      "min": 0.3985262296782272,
-      "max": 0.3985262296782272,
+      "min": 0.4447480824543619,
+      "max": 0.4447480824543619,
       "pairs": 1,
       "prunedForCohesion": 0
     },
@@ -286,7 +47,7 @@
         "t": "Sheikh Hasina trying to enter Bangladesh, India’s ‘facilitation’ matter of grave concern, says Dhaka",
         "u": "https://scroll.in/latest/1098062/sheikh-hasina-trying-to-enter-bangladesh-indias-facilitation-matter-of-grave-concern-says-dhaka?utm_source=rss&utm_medium=public",
         "publishedAt": "2026-12-29T10:22:02.000Z",
-        "retrievedAt": "2026-12-29T19:47:05.494Z",
+        "retrievedAt": "2026-12-30T23:04:03.123Z",
         "read": "headline and feed excerpt"
       },
       {
@@ -299,7 +60,7 @@
         "t": "What did Hasina achieve by trying to enter Bangladesh?",
         "u": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf",
         "publishedAt": "2026-12-29T15:51:00.000Z",
-        "retrievedAt": "2026-12-29T19:47:18.797Z",
+        "retrievedAt": "2026-12-30T23:04:14.894Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "\"Sheikh Hasina has managed to convince her devoted followers and supporters that she is still alive,\" Asif Nazrul, a Dhaka University law professor who served as law adviser to the …",
@@ -452,7 +213,208 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1vcvj1t",
+    "id": "cm63nns",
+    "regions": [
+      "India",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 4,
+        "Europe": 0
+      },
+      "matched": {
+        "India": [
+          "tamil nadu",
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-30T13:38:53.000Z",
+    "lastSeen": "2026-12-30T16:30:35.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "OpIndia",
+      "Organiser"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.4831614535459874,
+      "max": 0.4831614535459874,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "OpIndia",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Tamil Nadu govt moves SC against Madras HC order quashing reservation for several Christian communities: TVK continues appeasement politics",
+        "u": "https://www.opindia.com/2026/12/tamil-nadu-govt-moves-sc-against-madras-hc-order-quashing-reservation-christian-communities-tvk-appeasement-politics/",
+        "publishedAt": "2026-12-30T13:38:53.000Z",
+        "retrievedAt": "2026-12-30T23:04:07.752Z",
+        "read": "headline and feed excerpt"
+      },
+      {
+        "n": "Organiser",
+        "b": "right",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Tamil Nadu: Joseph government challenges HC verdict on reservation benefits for Christian converts",
+        "u": "https://organiser.org/2026/12/30/435482/bharat/tamil-nadu-joseph-government-challenges-hc-verdict-on-reservation-benefits-for-christian-converts/",
+        "publishedAt": "2026-12-30T16:30:35.000Z",
+        "retrievedAt": "2026-12-30T23:04:09.770Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "OpIndia",
+            "outletId": "opindia",
+            "lean": "right",
+            "country": "IN",
+            "evidenceIndex": 0,
+            "headline": "Tamil Nadu govt moves SC against Madras HC order quashing reservation for several Christian communities: TVK continues appeasement politics",
+            "url": "https://www.opindia.com/2026/12/tamil-nadu-govt-moves-sc-against-madras-hc-order-quashing-reservation-christian-communities-tvk-appeasement-politics/"
+          },
+          {
+            "outlet": "Organiser",
+            "outletId": "organiser",
+            "lean": "right",
+            "country": "IN",
+            "evidenceIndex": 1,
+            "headline": "Tamil Nadu: Joseph government challenges HC verdict on reservation benefits for Christian converts",
+            "url": "https://organiser.org/2026/12/30/435482/bharat/tamil-nadu-joseph-government-challenges-hc-verdict-on-reservation-benefits-for-christian-converts/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "coverage sits on one side only (right)"
+    },
+    "offAxis": [],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Tamil Nadu",
+        "Christian",
+        "Madras HC",
+        "Joseph"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1axr344",
     "regions": [
       "Europe",
       "Global"
@@ -473,25 +435,46 @@
         ]
       }
     },
-    "firstSeen": "2026-12-29T06:35:16.000Z",
-    "lastSeen": "2026-12-29T17:49:23.000Z",
-    "outletCount": 5,
+    "firstSeen": "2026-12-29T12:50:34.000Z",
+    "lastSeen": "2026-12-30T21:47:42.000Z",
+    "outletCount": 6,
     "outlets": [
+      "BBC News",
       "Fox News",
       "Globe and Mail",
       "Euronews",
-      "Al Jazeera",
+      "Arab News",
       "South China Morning Post"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
+    "tierBasis": "reported independently by 6 outlets",
     "clustering": {
-      "min": 0.39610637027432527,
-      "max": 0.6175679322459348,
-      "pairs": 5,
+      "min": 0.3654389629820498,
+      "max": 0.8350637849569473,
+      "pairs": 11,
       "prunedForCohesion": 0
     },
     "sources": [
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T21:03:27.000Z",
+        "retrievedAt": "2026-12-30T23:03:47.662Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"We were in peace for Christmas\", Myroslava Terychna, 18, said, but as soon as the ceasefire finished, \"they started the bombing again\".",
+          "Fedir Dovhopol, 19, told the BBC that during the last truce over Christmas, he and his girlfriend \"only had one hour of electricity\" and were not able to cook a …",
+          "\"President Trump says a lot of things,\" Yaroslava Danylenko, 18, told the BBC."
+        ],
+        "figures": [],
+        "wordsRead": 822
+      },
       {
         "n": "Fox News",
         "b": "right",
@@ -502,15 +485,35 @@
         "t": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
         "u": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
         "publishedAt": "2026-12-29T12:50:34.000Z",
-        "retrievedAt": "2026-12-29T19:46:55.190Z",
+        "retrievedAt": "2026-12-30T23:03:53.258Z",
         "read": "full article read; short extracts retained",
         "quotes": [
+          "Trump announced Tuesday on Truth Social that the final 1,400 prisoners covered under a U.S.-negotiated agreement in Abu Dhabi — 700 from each side — will be exchanged and released …",
           "Special Envoy Jared Kushner confirmed that figure, saying the Trump administration continues to \"work to complete the final phase of the exchange and bring another 1,400 prisoners of war home …",
-          "According to Arakhamia, Ukraine will receive 700 POWs in the scheduled exchange.",
-          "Earlier this month, Russian …"
+          "\"This will complete the LARGEST Prisoner Exchange …"
         ],
         "figures": [],
-        "wordsRead": 475
+        "wordsRead": 690
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Russia and Ukraine begin 48-hour holiday ceasefire",
+        "u": "https://www.theglobeandmail.com/world/article-russia-attacks-ukraine-ahead-of-truce/",
+        "publishedAt": "2026-12-30T10:44:15.000Z",
+        "retrievedAt": "2026-12-30T23:03:58.566Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“This is a feeling of constant tension that never eases,” said 35-year-old Vitalii Danchenko of his 1½ years in Russian captivity.",
+          "“Those were a difficult 2½ years,” he said.",
+          "“This is an attack similar to the one before the first phase of the ceasefire, intended to strike at Ukraine, at life, and at the very intention of everyone in …"
+        ],
+        "figures": [],
+        "wordsRead": 1012
       },
       {
         "n": "Globe and Mail",
@@ -522,15 +525,15 @@
         "t": "Russia and Ukraine to exchange more prisoners of war this week",
         "u": "https://www.theglobeandmail.com/world/article-russia-ukraine-prisoner-swap/",
         "publishedAt": "2026-12-29T17:49:23.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
+        "retrievedAt": "2026-12-30T23:03:58.566Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "The countries will exchange 700 prisoners from each side on Wednesday, said Davyd Arakhamia, the parliamentary head of Ukraine’s governing party.",
           "Russia and Ukraine are poised to swap hundreds more prisoners of war this week, officials said Tuesday, while Kyiv warned that Moscow is preparing a major missile attack before an …",
-          "Vladimir Medinsky, Russia’s chief negotiator in talks, confirmed the swap and said it would stretch over two …"
+          "Vladimir Medinsky, Russia’s chief negotiator in talks, confirmed the swap and said it would stretch over two days."
         ],
         "figures": [],
-        "wordsRead": 698
+        "wordsRead": 714
       },
       {
         "n": "Euronews",
@@ -539,37 +542,48 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Russian strikes kill three in Ukraine's northeast as both sides reportedly prepare prisoner swap",
-        "u": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap",
-        "publishedAt": "2026-12-29T06:35:16.000Z",
-        "retrievedAt": "2026-12-29T19:47:14.953Z",
+        "t": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+        "u": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+        "publishedAt": "2026-12-30T21:47:42.000Z",
+        "retrievedAt": "2026-12-30T23:04:11.116Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "A Russian drone attack killed three people in Ukraine's northeast Sumy region, Ukrainian authorities said late on Monday.",
-          "Rescuers said they found three bodies under rubble following the attack on \"civilian infrastructure\" in the Shostka district …"
+          "The temporary truce, which begins at 21:01 GMT on Wednesday and is set to last until the same time on 1 January …"
         ],
         "figures": [],
-        "wordsRead": 367
+        "wordsRead": 226
       },
       {
-        "n": "Al Jazeera",
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+        "u": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+        "publishedAt": "2026-12-30T14:36:44.000Z",
+        "retrievedAt": "2026-12-30T23:04:11.116Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"Three hundred and fifty Russian service members have been returned\" from territory controlled by Ukraine, and \"in exchange, 350 Ukrainian Armed Forces prisoners of war were handed over\", the Russian …",
+          "Russia and Ukraine have swapped 350 prisoners of …"
+        ],
+        "figures": [],
+        "wordsRead": 398
+      },
+      {
+        "n": "Arab News",
         "b": "varies",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-        "u": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-        "publishedAt": "2026-12-29T13:11:16.000Z",
-        "retrievedAt": "2026-12-29T19:47:31.779Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“Another 700 heroes will be able to celebrate the New Year at home,” Ukrainian negotiator David Arakhamia wrote on Telegram.",
-          "“The picture is similar in the Kursk region, which was attacked about 130 times in the past 24 hours, including with artillery,” Dridi said.",
-          "“The second phase of the ceasefire is supposed to take place, yet Russia is once again planning a massive attack ahead of …"
-        ],
-        "figures": [],
-        "wordsRead": 661
+        "t": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+        "u": "https://www.arabnews.com/world/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins-3018307",
+        "publishedAt": "2026-12-30T15:09:58.000Z",
+        "retrievedAt": "2026-12-30T23:04:31.762Z",
+        "read": "headline and feed excerpt"
       },
       {
         "n": "South China Morning Post",
@@ -578,10 +592,10 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
-        "u": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-        "publishedAt": "2026-12-29T16:51:25.000Z",
-        "retrievedAt": "2026-12-29T19:47:38.243Z",
+        "t": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+        "u": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+        "publishedAt": "2026-12-30T15:53:31.000Z",
+        "retrievedAt": "2026-12-30T23:04:35.256Z",
         "read": "headline and feed excerpt"
       }
     ],
@@ -598,11 +612,29 @@
         "label": "Centre",
         "outlets": [
           {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 0,
+            "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "outlet": "Globe and Mail",
             "outletId": "globemail",
             "lean": "centre",
             "country": "CA",
-            "evidenceIndex": 1,
+            "evidenceIndex": 2,
+            "headline": "Russia and Ukraine begin 48-hour holiday ceasefire",
+            "url": "https://www.theglobeandmail.com/world/article-russia-attacks-ukraine-ahead-of-truce/"
+          },
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 3,
             "headline": "Russia and Ukraine to exchange more prisoners of war this week",
             "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-prisoner-swap/"
           },
@@ -611,9 +643,18 @@
             "outletId": "euronews",
             "lean": "centre",
             "country": "EU",
-            "evidenceIndex": 2,
-            "headline": "Russian strikes kill three in Ukraine's northeast as both sides reportedly prepare prisoner swap",
-            "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+            "evidenceIndex": 4,
+            "headline": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+            "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+          },
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 5,
+            "headline": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+            "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
           }
         ],
         "status": "sourced",
@@ -628,7 +669,7 @@
             "outletId": "foxnews",
             "lean": "right",
             "country": "US",
-            "evidenceIndex": 0,
+            "evidenceIndex": 1,
             "headline": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
             "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
           }
@@ -643,13 +684,13 @@
     },
     "offAxis": [
       {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
+        "outlet": "Arab News",
+        "outletId": "arabnews",
         "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 3,
-        "headline": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-        "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
+        "country": "SA",
+        "evidenceIndex": 6,
+        "headline": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+        "url": "https://www.arabnews.com/world/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins-3018307",
         "reason": "lean \"varies\" is not a left-right position"
       },
       {
@@ -657,9 +698,9 @@
         "outletId": "scmp",
         "lean": "varies",
         "country": "HK",
-        "evidenceIndex": 4,
-        "headline": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
-        "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+        "evidenceIndex": 7,
+        "headline": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+        "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
@@ -668,9 +709,9 @@
       "terms": [
         "Ukraine",
         "Russia",
-        "Russian",
-        "Zaporizhzhia",
-        "Ukraine's",
+        "US-brokered New Year",
+        "New Year",
+        "Second",
         "POWs"
       ],
       "attempts": [
@@ -682,9 +723,9 @@
           "terms": [
             "Ukraine",
             "Russia",
-            "Russian",
-            "Zaporizhzhia",
-            "Ukraine's",
+            "US-brokered New Year",
+            "New Year",
+            "Second",
             "POWs"
           ]
         },
@@ -752,7 +793,29 @@
       "primary": [],
       "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
     },
-    "disputedCandidates": [],
+    "disputedCandidates": [
+      {
+        "kind": "count",
+        "about": [
+          "prisoners",
+          "trump"
+        ],
+        "spread": 0.301,
+        "readings": [
+          {
+            "outlet": "Fox News",
+            "value": "1,400",
+            "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+          },
+          {
+            "outlet": "Euronews",
+            "value": "2,004",
+            "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+          }
+        ],
+        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
+      }
+    ],
     "headline": null,
     "sub": null,
     "cat": null,
@@ -765,66 +828,65 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c1k16vid",
+    "id": "caaf0vh",
     "regions": [
       "Europe",
       "Global"
     ],
     "regionEvidence": {
       "scores": {
-        "Canada": 1,
+        "Canada": 0,
         "India": 0,
-        "Europe": 5
+        "Europe": 4
       },
       "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
         "Europe": [
-          "finland",
-          "nato",
+          "italy",
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-28T16:55:58.000Z",
-    "lastSeen": "2026-12-30T00:00:00.000Z",
-    "outletCount": 5,
+    "firstSeen": "2026-12-30T11:28:03.000Z",
+    "lastSeen": "2026-12-30T21:09:19.000Z",
+    "outletCount": 3,
     "outlets": [
-      "Globe and Mail",
+      "BBC News",
       "Euronews",
-      "Al Jazeera",
-      "Arab News",
-      "Taipei Times"
+      "South China Morning Post"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
+    "tierBasis": "reported independently by 3 outlets",
     "clustering": {
-      "min": 0.403717870691272,
-      "max": 0.5527572026796583,
-      "pairs": 5,
+      "min": 0.3722240478695081,
+      "max": 0.4677048645734576,
+      "pairs": 3,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "Globe and Mail",
+        "n": "BBC News",
         "b": "centre",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Putin acknowledged missile incursion, blamed technical fault, Finland says",
-        "u": "https://www.theglobeandmail.com/world/article-putin-acknowledged-missile-incursion-blamed-technical-fault-finland/",
-        "publishedAt": "2026-12-28T16:55:58.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
+        "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "u": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T16:27:31.000Z",
+        "retrievedAt": "2026-12-30T23:03:47.662Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "“He apologized to Finland for what had happened,” the Finnish president told a press conference in Helsinki.",
-          "“President Stubb demanded a full explanation from Russia about the course of events and the necessary co-operation from Russian authorities,” the Finnish president’s office said after the call with Mr.",
-          "Finland shot down what it said was a Kh-101 cruise missile in its airspace on Dec. 23 …"
+          "In a statement on Wednesday, de Meo said he was \"truly sorry\" for some of his words, adding: \"we were having a tough conversation, at a tough time for Gucci …",
+          "He said the firm had \"often taken our most loyal clients for granted and given too little back\".",
+          "Fashion buyer and blogger Priya Raj …"
         ],
-        "figures": [],
-        "wordsRead": 643
+        "figures": [
+          {
+            "value": "4%",
+            "context": "and given too little back\". Kering shares fell by 4% earlier in the day, before recovering slightly. D"
+          }
+        ],
+        "wordsRead": 554
       },
       {
         "n": "Euronews",
@@ -833,110 +895,56 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
-        "u": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
-        "publishedAt": "2026-12-29T09:19:22.000Z",
-        "retrievedAt": "2026-12-29T19:47:14.953Z",
+        "t": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
+        "u": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows",
+        "publishedAt": "2026-12-30T11:28:03.000Z",
+        "retrievedAt": "2026-12-30T23:04:11.116Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"This radar procurement is part of a comprehensive package of measures to enhance Finland’s ability to counter all modern aerial threats,\" Hakkanen said, noting that it was \"very positive\" that …",
-          "\"The risk of a drone drifting into Finnish airspace or onto Finnish …"
+          "\"But we like them a lot and we milk them like cows,\" he said.",
+          "\"The sentences, taken on their own, do not convey the meaning of that discussion,\" she said.",
+          "According to her account, the bag was initially launched at a price of around €1,700, using leather that cost €80 per square foot."
         ],
         "figures": [
           {
-            "value": "€80 million",
-            "context": "for countering unmanned aerial vehicles valued at €80 million from the Dutch company Robin Radar Systems. \"This"
+            "value": "3.7%",
+            "context": "Kering shares fell 3.7% to €144.70 in early trading in Paris, leading los"
+          },
+          {
+            "value": "€144.70",
+            "context": "Kering shares fell 3.7% to €144.70 in early trading in Paris, leading losses on Franc"
+          },
+          {
+            "value": "€20,000,",
+            "context": "ICs). \"The VICs are crazies who are able to spend €20,000, €30,000, €50,000 or €100,000 per year. I mean you"
+          },
+          {
+            "value": "€30,000,",
+            "context": "e VICs are crazies who are able to spend €20,000, €30,000, €50,000 or €100,000 per year. I mean you must …"
+          },
+          {
+            "value": "€50,000",
+            "context": "e crazies who are able to spend €20,000, €30,000, €50,000 or €100,000 per year. I mean you must have some …"
+          },
+          {
+            "value": "€100,000",
+            "context": "ho are able to spend €20,000, €30,000, €50,000 or €100,000 per year. I mean you must have some kind of …"
           }
         ],
-        "wordsRead": 433
+        "wordsRead": 854
       },
       {
-        "n": "Al Jazeera",
+        "n": "South China Morning Post",
         "b": "varies",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Finland boosts air defences after shooting down Russian missile",
-        "u": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-        "publishedAt": "2026-12-29T15:53:32.000Z",
-        "retrievedAt": "2026-12-29T19:47:31.779Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“This radar procurement is part of a comprehensive set of measures designed to enhance Finland’s ability to counter all modern aerial threats,” Hakkanen said, adding that it will also allow …",
-          "Jens Stoltenberg, the NATO chief at the time, said Helsinki joining the …"
-        ],
-        "figures": [
-          {
-            "value": "80 million",
-            "context": "and is buying an anti-drone radar system for about 80 million euros ($85.3m) from Dutch supplier Robin Radar. l"
-          },
-          {
-            "value": "$85.3",
-            "context": "ti-drone radar system for about 80 million euros ($85.3m) from Dutch supplier Robin Radar. list 2 of 3 Pu"
-          }
-        ],
-        "wordsRead": 437
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Finland to buy anti-drone radar",
-        "u": "https://www.arabnews.com/world/finland-to-buy-anti-drone-radar-3018206",
-        "publishedAt": "2026-12-29T18:41:44.000Z",
-        "retrievedAt": "2026-12-29T19:47:34.654Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“This radar procurement is part of a comprehensive package of measures to enhance Finland’s ability to counter all modern aerial …"
-        ],
-        "figures": [
-          {
-            "value": "80 million",
-            "context": "for countering unmanned aerial vehicles valued at 80 million euros ($85 million) from the Dutch company Robin"
-          },
-          {
-            "value": "$85 million",
-            "context": "anned aerial vehicles valued at 80 million euros ($85 million) from the Dutch company Robin Radar Systems. 🇫🇮"
-          },
-          {
-            "value": "€80 million",
-            "context": "in Radar Systems. 🇫🇮 Finland has approved about €80 million before VAT for counter-drone radar from Dutch sup"
-          }
-        ],
-        "wordsRead": 203
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Finland to buy radar after Russian missile incursion",
-        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870341",
-        "publishedAt": "2026-12-30T00:00:00.000Z",
-        "retrievedAt": "2026-12-29T19:47:40.955Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“This radar procurement is part of a comprehensive package of measures to enhance Finland’s ability to counter all modern aerial threats,” Hakkanen said, adding that it was “very positive” that …",
-          "Jerome Sarabanan, a 20-year-old student, said he stepped out of his own building and saw “the man on the ground, covered in blood,” and firefighters tending to the babies.",
-          "“Number one: Last week’s events were dangerous."
-        ],
-        "figures": [
-          {
-            "value": "80 million",
-            "context": "fense Antti Hakkanen authorized the purchase of an 80 million euro (US$85.34 million) radar system for counteri"
-          },
-          {
-            "value": "US$85.34 million",
-            "context": "en authorized the purchase of an 80 million euro (US$85.34 million) radar system for countering uncrewed aerial vehi"
-          }
-        ],
-        "wordsRead": 985
+        "t": "Kering CEO apologises for saying Gucci’s biggest spenders were milked ‘like cows’",
+        "u": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
+        "publishedAt": "2026-12-30T21:09:19.000Z",
+        "retrievedAt": "2026-12-30T23:04:35.256Z",
+        "read": "headline and feed excerpt"
       }
     ],
     "views": [
@@ -952,13 +960,13 @@
         "label": "Centre",
         "outlets": [
           {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
+            "outlet": "BBC News",
+            "outletId": "bbc",
             "lean": "centre",
-            "country": "CA",
+            "country": "UK",
             "evidenceIndex": 0,
-            "headline": "Putin acknowledged missile incursion, blamed technical fault, Finland says",
-            "url": "https://www.theglobeandmail.com/world/article-putin-acknowledged-missile-incursion-blamed-technical-fault-finland/"
+            "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+            "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Euronews",
@@ -966,8 +974,525 @@
             "lean": "centre",
             "country": "EU",
             "evidenceIndex": 1,
-            "headline": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
-            "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
+            "headline": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
+            "url": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "coverage sits on one side only (centre)"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 2,
+        "headline": "Kering CEO apologises for saying Gucci’s biggest spenders were milked ‘like cows’",
+        "url": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Gucci",
+        "Kering CEO",
+        "Kering",
+        "Boss"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c13uetf2",
+    "regions": [
+      "Europe",
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 4
+      },
+      "matched": {
+        "Europe": [
+          "france",
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-30T12:04:36.000Z",
+    "lastSeen": "2026-12-30T17:47:30.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "Euronews",
+      "Arab News"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.6436102891639656,
+      "max": 0.6436102891639656,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Euronews",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+        "u": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says",
+        "publishedAt": "2026-12-30T12:04:36.000Z",
+        "retrievedAt": "2026-12-30T23:04:11.116Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The scheme \"will be funded through the payment-by-results UK-France agreement, ensuring investment is directed towards activity delivering the greatest impact,\" the Home Office said.",
+          "The interior ministry said the new dedicated maritime unit would \"intercept so-called 'taxi boats'\", at sea.",
+          "The scheme \"will be …"
+        ],
+        "figures": [],
+        "wordsRead": 443
+      },
+      {
+        "n": "Arab News",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "French police launch new unit to target migrant boats",
+        "u": "https://www.arabnews.com/world/french-police-launch-new-unit-to-target-migrant-boats-3018323",
+        "publishedAt": "2026-12-30T17:47:30.000Z",
+        "retrievedAt": "2026-12-30T23:04:31.762Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The interior ministry said the new dedicated maritime unit would “intercept so-called ‘taxi boats’,” at sea.",
+          "The scheme “will be funded through the payment-by-results UK-France agreement, ensuring investment is directed toward activity delivering the greatest impact,” the Home Office said."
+        ],
+        "figures": [
+          {
+            "value": "£660 million",
+            "context": "ain in April signed a three-year deal worth about £660 million ($762 million) with France to fund extra law enfo"
+          },
+          {
+            "value": "$762 million",
+            "context": "igned a three-year deal worth about £660 million ($762 million) with France to fund extra law enforcement person"
+          }
+        ],
+        "wordsRead": 421
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "Euronews",
+            "outletId": "euronews",
+            "lean": "centre",
+            "country": "EU",
+            "evidenceIndex": 0,
+            "headline": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
+            "url": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "only 1 of 2 items come from outlets placed on the left-right axis"
+    },
+    "offAxis": [
+      {
+        "outlet": "Arab News",
+        "outletId": "arabnews",
+        "lean": "varies",
+        "country": "SA",
+        "evidenceIndex": 1,
+        "headline": "French police launch new unit to target migrant boats",
+        "url": "https://www.arabnews.com/world/french-police-launch-new-unit-to-target-migrant-boats-3018323",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "French",
+        "Channel"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c54xzms",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 1,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ],
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-30T14:51:07.000Z",
+    "lastSeen": "2026-12-30T19:48:21.000Z",
+    "outletCount": 4,
+    "outlets": [
+      "BBC News",
+      "Globe and Mail",
+      "Al Jazeera",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 4 outlets",
+    "clustering": {
+      "min": 0.5021446078838133,
+      "max": 0.5483116686453229,
+      "pairs": 3,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T18:02:06.000Z",
+        "retrievedAt": "2026-12-30T23:03:47.662Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "\"Today is a major step forward but let me be clear: Our work isn't done,\" said Rob Bonta, the attorney general of California which is due to receive $49m as …",
+          "\"Today's agreement introduces stronger protections for teens and more control for parents,\" said Zachary Briers, General Counsel of Snap Inc."
+        ],
+        "figures": [
+          {
+            "value": "$500",
+            "context": "rent company of Snapchat, has agreed to pay up to $500m , external to settle allegations its platform wa"
+          },
+          {
+            "value": "$350",
+            "context": "and online exploitation. The firm expects to pay $350m initially, with the figure potentially rising to"
+          },
+          {
+            "value": "$500",
+            "context": "initially, with the figure potentially rising to $500m if additional states join. Payments will be spre"
+          }
+        ],
+        "wordsRead": 526
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Snap to pay up to US$500-million, overhaul platform in teen safety settlement",
+        "u": "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/",
+        "publishedAt": "2026-12-30T14:51:07.000Z",
+        "retrievedAt": "2026-12-30T23:03:58.566Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "SNAP-N said on Wednesday it has reached an up to US$500-million settlement with some U.S. states that sued the Snapchat parent over allegations its social media platform was designed to …",
+          "The company said it would pay about US$350-million to settle claims brought by 38 attorneys-general …"
+        ],
+        "figures": [
+          {
+            "value": "US$500",
+            "context": "SNAP-N said on Wednesday it has reached an up to US$500-million settlement with some U.S. states that sue"
+          },
+          {
+            "value": "US$350",
+            "context": "t its safety. The company said it would pay about US$350-million to settle claims brought by 38 attorneys-"
+          },
+          {
+            "value": "US$500",
+            "context": "teenagers’ use of Snapchat. The sum could rise to US$500-million if more jurisdictions join the agreement."
+          }
+        ],
+        "wordsRead": 461
+      },
+      {
+        "n": "Al Jazeera",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Snap agrees to pay up to $500m over teen safety and usage limits",
+        "u": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+        "publishedAt": "2026-12-30T19:21:53.000Z",
+        "retrievedAt": "2026-12-30T23:04:28.475Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“Companies like Snap have profited off addicting young people to social media and turning a blind eye to the harm they’ve caused,” New York State Attorney General Letitia James, who …",
+          "The settlement, announced on Wednesday, comes with a hefty price tag for the Santa Monica, California-based tech giant …"
+        ],
+        "figures": [
+          {
+            "value": "$350",
+            "context": "a Monica, California-based tech giant: an initial $350m that could balloon to $500m if more states join"
+          },
+          {
+            "value": "$500",
+            "context": "ech giant: an initial $350m that could balloon to $500m if more states join the agreement. list 1 of 3 …"
+          }
+        ],
+        "wordsRead": 495
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Snap to pay up to US$500 million, overhaul platform to settle US teenage addiction claims",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
+        "publishedAt": "2026-12-30T19:48:21.000Z",
+        "retrievedAt": "2026-12-30T23:04:35.256Z",
+        "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "BBC News",
+            "outletId": "bbc",
+            "lean": "centre",
+            "country": "UK",
+            "evidenceIndex": 0,
+            "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+            "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 1,
+            "headline": "Snap to pay up to US$500-million, overhaul platform in teen safety settlement",
+            "url": "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/"
           }
         ],
         "status": "sourced",
@@ -993,283 +1518,8 @@
         "lean": "varies",
         "country": "QA",
         "evidenceIndex": 2,
-        "headline": "Finland boosts air defences after shooting down Russian missile",
-        "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 3,
-        "headline": "Finland to buy anti-drone radar",
-        "url": "https://www.arabnews.com/world/finland-to-buy-anti-drone-radar-3018206",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 4,
-        "headline": "Finland to buy radar after Russian missile incursion",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870341",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Finland",
-        "Russian",
-        "Putin"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [
-      {
-        "kind": "count",
-        "about": [
-          "this",
-          "radar",
-          "procurement",
-          "part"
-        ],
-        "spread": 1,
-        "readings": [
-          {
-            "outlet": "Euronews",
-            "value": "2023",
-            "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
-          },
-          {
-            "outlet": "Arab News",
-            "value": "80 million",
-            "url": "https://www.arabnews.com/world/finland-to-buy-anti-drone-radar-3018206"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      }
-    ],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cyrqrxy",
-    "regions": [
-      "Europe",
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 11
-      },
-      "matched": {
-        "Europe": [
-          "italy",
-          "spain",
-          "greece",
-          "europe",
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-29T13:18:30.000Z",
-    "lastSeen": "2026-12-29T17:37:43.000Z",
-    "outletCount": 3,
-    "outlets": [
-      "Euronews",
-      "Arab News",
-      "South China Morning Post"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
-    "clustering": {
-      "min": 0.6276135484463389,
-      "max": 0.7534094566580061,
-      "pairs": 3,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
-        "u": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says",
-        "publishedAt": "2026-12-29T13:18:30.000Z",
-        "retrievedAt": "2026-12-29T19:47:14.953Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "\"Its vessels sometimes carry more than 200 people on board, so every shipwreck or disappearance means a massive loss of life,\" Caminando Fronteras said.",
-          "More than 5,700 migrants died trying to reach Spain this year, almost double the figure for 2025, as …"
-        ],
-        "figures": [],
-        "wordsRead": 422
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Over 5,700 migrants died trying to reach Spain in 2026: aid group",
-        "u": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194",
-        "publishedAt": "2026-12-29T17:37:43.000Z",
-        "retrievedAt": "2026-12-29T19:47:34.654Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“Its vessels sometimes carry more than 200 people on board, so every shipwreck or disappearance means a massive loss of life,” said Caminando Fronteras.",
-          "MADRID: More than 5,700 migrants died trying to reach Spain this year, almost double the …"
-        ],
-        "figures": [],
-        "wordsRead": 398
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
-        "u": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
-        "publishedAt": "2026-12-29T14:26:03.000Z",
-        "retrievedAt": "2026-12-29T19:47:38.243Z",
-        "read": "headline and feed excerpt"
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 0,
-            "headline": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
-            "url": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": false,
-      "name": null,
-      "reason": "only 1 of 3 items come from outlets placed on the left-right axis"
-    },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 1,
-        "headline": "Over 5,700 migrants died trying to reach Spain in 2026: aid group",
-        "url": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194",
+        "headline": "Snap agrees to pay up to $500m over teen safety and usage limits",
+        "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
         "reason": "lean \"varies\" is not a left-right position"
       },
       {
@@ -1277,424 +1527,17 @@
         "outletId": "scmp",
         "lean": "varies",
         "country": "HK",
-        "evidenceIndex": 2,
-        "headline": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
-        "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Spain",
-        "Over",
-        "Caminando Fronteras"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [
-      {
-        "kind": "count",
-        "about": [
-          "died",
-          "reach"
-        ],
-        "spread": 1,
-        "readings": [
-          {
-            "outlet": "Euronews",
-            "value": "5,700 m",
-            "url": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
-          },
-          {
-            "outlet": "Arab News",
-            "value": "2026",
-            "url": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "count",
-        "about": [
-          "reach",
-          "spain"
-        ],
-        "spread": 1,
-        "readings": [
-          {
-            "outlet": "Euronews",
-            "value": "2025,",
-            "url": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
-          },
-          {
-            "outlet": "Arab News",
-            "value": "5,700 m",
-            "url": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "count",
-        "about": [
-          "reach",
-          "spain"
-        ],
-        "spread": 1,
-        "readings": [
-          {
-            "outlet": "Euronews",
-            "value": "2025,",
-            "url": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
-          },
-          {
-            "outlet": "South China Morning Post",
-            "value": "5,700 m",
-            "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "count",
-        "about": [
-          "died",
-          "group"
-        ],
-        "spread": 1,
-        "readings": [
-          {
-            "outlet": "Arab News",
-            "value": "5,700 m",
-            "url": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194"
-          },
-          {
-            "outlet": "South China Morning Post",
-            "value": "2026,",
-            "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      },
-      {
-        "kind": "count",
-        "about": [
-          "group",
-          "died",
-          "reach"
-        ],
-        "spread": 1,
-        "readings": [
-          {
-            "outlet": "Arab News",
-            "value": "2026",
-            "url": "https://www.arabnews.com/world/over-5700-migrants-died-trying-to-reach-spain-in-2026-aid-group-3018194"
-          },
-          {
-            "outlet": "South China Morning Post",
-            "value": "5,700 m",
-            "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says"
-          }
-        ],
-        "note": "Automated numeric-disagreement check. Confirm against the sources before this becomes a `disputed` entry."
-      }
-    ],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cncgz62",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 0,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-29T09:38:05.000Z",
-    "lastSeen": "2026-12-30T00:00:00.000Z",
-    "outletCount": 5,
-    "outlets": [
-      "NPR",
-      "BBC News",
-      "Euronews",
-      "Arab News",
-      "Taipei Times"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 5 outlets",
-    "clustering": {
-      "min": 0.36403711546116896,
-      "max": 0.8212664069579896,
-      "pairs": 7,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "NPR",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-        "u": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-        "publishedAt": "2026-12-29T17:36:55.000Z",
-        "retrievedAt": "2026-12-29T19:46:47.967Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-        "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T17:54:00.000Z",
-        "retrievedAt": "2026-12-29T19:46:49.465Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "He told attendees during Tuesday's ceremony: \"I will strive to live up to your trust and devote myself to my studies\".",
-          "Javzandorj Dulamragchaa, head of the Centre of Mongolian Buddhists and the monastery's chief abbot, told the ceremony: \"We have waited for this day for …"
-        ],
-        "figures": [],
-        "wordsRead": 451
-      },
-      {
-        "n": "Euronews",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "An 11-year-old boy is Mongolia's new spiritual leader",
-        "u": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
-        "publishedAt": "2026-12-29T09:38:05.000Z",
-        "retrievedAt": "2026-12-29T19:47:14.953Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Chinese foreign ministry spokesperson Mao Ning said Beijing had noted the enthronement, adding that “We urge the Mongolians to value China’s position on this and to resolutely oppose interference from …",
-          "I want to see him in the flesh before I die,” said an 80-year-old woman who gave her name as …"
-        ],
-        "figures": [],
-        "wordsRead": 518
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
-        "u": "https://www.arabnews.com/world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader-drawing-chinas-criticism-3018178",
-        "publishedAt": "2026-12-29T15:34:22.000Z",
-        "retrievedAt": "2026-12-29T19:47:34.654Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Chinese Ministry of Foreign Affairs spokesperson Mao Ning said Beijing had noted the enthronement, adding: “We urge the Mongolians to value China’s position on this and to resolutely oppose interference …",
-          "“I shall strive to live up to your trust, diligently pursue my studies of the Dharma, and devote myself to the benefit of Buddhism and all sentient beings,” he said …",
-          "“Now my wish has been fulfilled.”"
-        ],
-        "figures": [],
-        "wordsRead": 783
-      },
-      {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Mongolia recognizes boy as new spiritual leader",
-        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870342",
-        "publishedAt": "2026-12-30T00:00:00.000Z",
-        "retrievedAt": "2026-12-29T19:47:40.955Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Jerome Sarabanan, a 20-year-old student, said he stepped out of his own building and saw “the man on the ground, covered in blood,” and firefighters tending to the babies.",
-          "“The incident resulted in the deaths of two women, one Egyptian and the other Syrian, and wounded 24 people, including eight Saudi nationals,” the Saudi Civil Defense said in its …",
-          "“Now my wish has been fulfilled.”"
-        ],
-        "figures": [],
-        "wordsRead": 930
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "NPR",
-            "outletId": "npr",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-            "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 1,
-            "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-            "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 2,
-            "headline": "An 11-year-old boy is Mongolia's new spiritual leader",
-            "url": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
         "evidenceIndex": 3,
-        "headline": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China’s criticism",
-        "url": "https://www.arabnews.com/world/mongolia-enthrones-an-11-year-old-boy-as-its-new-spiritual-leader-drawing-chinas-criticism-3018178",
+        "headline": "Snap to pay up to US$500 million, overhaul platform to settle US teenage addiction claims",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
         "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 4,
-        "headline": "Mongolia recognizes boy as new spiritual leader",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870342",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Mongolia",
-        "Mongolia's",
-        "Eleven-year-old",
-        "Buddhist",
-        "China's",
-        "China"
+        "Snap",
+        "Snapchat"
       ],
       "attempts": [
         {
@@ -1703,12 +1546,8 @@
           "attempted": true,
           "found": [],
           "terms": [
-            "Mongolia",
-            "Mongolia's",
-            "Eleven-year-old",
-            "Buddhist",
-            "China's",
-            "China"
+            "Snap",
+            "Snapchat"
           ]
         },
         {
@@ -1788,114 +1627,125 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "c11y1qaa",
+    "id": "c164adzp",
     "regions": [
       "Global"
     ],
     "regionEvidence": {
       "scores": {
-        "Canada": 1,
+        "Canada": 0,
         "India": 0,
         "Europe": 1
       },
       "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
         "Europe": [
           "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-28T22:53:59.000Z",
-    "lastSeen": "2026-12-30T00:00:00.000Z",
+    "firstSeen": "2026-12-30T14:58:00.000Z",
+    "lastSeen": "2026-12-30T20:40:36.000Z",
     "outletCount": 4,
     "outlets": [
-      "NPR",
-      "Globe and Mail",
-      "Euronews",
-      "Taipei Times"
+      "Haaretz",
+      "JNS",
+      "Al Jazeera",
+      "Middle East Eye"
     ],
     "tier": "multi",
     "tierBasis": "reported independently by 4 outlets",
     "clustering": {
-      "min": 0.5002556281778003,
-      "max": 0.7293864342268337,
-      "pairs": 6,
+      "min": 0.40058407162480447,
+      "max": 0.542580158976877,
+      "pairs": 4,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "NPR",
-        "b": "lean_left",
+        "n": "Haaretz",
+        "b": "left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-        "u": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-        "publishedAt": "2026-12-29T06:57:28.000Z",
-        "retrievedAt": "2026-12-29T19:46:47.967Z",
+        "t": "IDF says it struck bus carrying Hezbollah weapons in north Lebanon's Tripoli",
+        "u": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-30/ty-article/.premium/idf-says-it-struck-bus-carrying-hezbollah-weapons-in-north-lebanons-tripoli/000001a2-c76d-daf2-affe-d7ed7ba30000",
+        "publishedAt": "2026-12-30T14:58:00.000Z",
+        "retrievedAt": "2026-12-30T23:04:24.131Z",
         "read": "headline and feed excerpt"
       },
       {
-        "n": "Globe and Mail",
-        "b": "centre",
+        "n": "JNS",
+        "b": "right",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Palestinian death toll from Israel-Hamas war reaches 75,000, Gaza’s Health Ministry says",
-        "u": "https://www.theglobeandmail.com/world/article-palestinian-death-toll-israel-hamas-war-75000-gazas-health-ministry/",
-        "publishedAt": "2026-12-28T22:53:59.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
+        "t": "IDF strikes Hezbollah-bound arms shipment deep in Lebanon",
+        "u": "https://www.jns.org/news/israel-news/idf-strikes-hezbollah-bound-arms-shipment-deep-in-lebanon",
+        "publishedAt": "2026-12-30T18:24:26.000Z",
+        "retrievedAt": "2026-12-30T23:04:27.041Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Eisenkot has said that Hamas must be disarmed and Gaza demilitarized in the next 18 months, and Israeli forces will be in Gaza until then “with very significant force.”",
-          "Israel’s new foreign minister, Yair Lapid, has said that Gaza’s humanitarian crisis “contributes nothing to Israel’s security” and that …"
+          "The shipment was being transferred in a civilian vehicle, according to the IDF, which called it “further evidence of the Hezbollah terrorist organization’s use of civilian assets to advance terrorist …"
         ],
         "figures": [],
-        "wordsRead": 485
+        "wordsRead": 349
       },
       {
-        "n": "Euronews",
-        "b": "centre",
+        "n": "Al Jazeera",
+        "b": "varies",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-        "u": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-        "publishedAt": "2026-12-29T12:14:48.000Z",
-        "retrievedAt": "2026-12-29T19:47:14.953Z",
+        "t": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "u": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+        "publishedAt": "2026-12-30T20:40:36.000Z",
+        "retrievedAt": "2026-12-30T23:04:28.475Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "The 75,000-person toll does not include deaths due to \"cold, malnutrition, disease, severe weather or the collapse of buildings,\" health authorities said.",
-          "The 75,000 deaths were \"all directly linked to military operations carried out by Israel during the war\", spokesperson Zaher al-Wahidi told the AFP news agency.",
-          "He said the toll …"
+          "“An initial on-site inspection showed no weapons or munitions inside,” it said in a statement.",
+          "“They are being questioned at the direction of the competent judicial authority,” the Lebanese army wrote in its statement, adding …"
         ],
         "figures": [],
-        "wordsRead": 514
+        "wordsRead": 350
       },
       {
-        "n": "Taipei Times",
-        "b": "pro_sovereignty",
+        "n": "Middle East Eye",
+        "b": "left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Gaza death toll reaches 75,000: ministry",
-        "u": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870338",
-        "publishedAt": "2026-12-30T00:00:00.000Z",
-        "retrievedAt": "2026-12-29T19:47:40.955Z",
+        "t": "Hezbollah denies weapons on bus hit by Israel",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel",
+        "publishedAt": "2026-12-30T19:02:04.000Z",
+        "retrievedAt": "2026-12-30T23:04:30.266Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "Jerome Sarabanan, a 20-year-old student, said he stepped out of his own building and saw “the man on the ground, covered in blood,” and firefighters tending to the babies.",
-          "“The incident resulted in the deaths of two women, one Egyptian and the other Syrian, and wounded 24 people, including eight Saudi nationals,” the Saudi Civil Defense said in its …",
-          "The Israeli military said it was “not aware of such an incident.”"
+          "Lebanon's army said on X that the bus was …"
         ],
         "figures": [],
-        "wordsRead": 914
+        "wordsRead": 90
+      },
+      {
+        "n": "Middle East Eye",
+        "b": "left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended",
+        "publishedAt": "2026-12-30T17:00:08.000Z",
+        "retrievedAt": "2026-12-30T23:04:30.266Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "The Israeli military said on Wednesday it had struck …"
+        ],
+        "figures": [],
+        "wordsRead": 90
       }
     ],
     "views": [
@@ -1904,13 +1754,276 @@
         "label": "Left / progressive",
         "outlets": [
           {
-            "outlet": "NPR",
-            "outletId": "npr",
+            "outlet": "Haaretz",
+            "outletId": "haaretz",
+            "lean": "left",
+            "country": "IL",
+            "evidenceIndex": 0,
+            "headline": "IDF says it struck bus carrying Hezbollah weapons in north Lebanon's Tripoli",
+            "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-30/ty-article/.premium/idf-says-it-struck-bus-carrying-hezbollah-weapons-in-north-lebanons-tripoli/000001a2-c76d-daf2-affe-d7ed7ba30000"
+          },
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 3,
+            "headline": "Hezbollah denies weapons on bus hit by Israel",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-denies-arms-bus-hit-israel"
+          },
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 4,
+            "headline": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "JNS",
+            "outletId": "jns",
+            "lean": "right",
+            "country": "IL",
+            "evidenceIndex": 1,
+            "headline": "IDF strikes Hezbollah-bound arms shipment deep in Lebanon",
+            "url": "https://www.jns.org/news/israel-news/idf-strikes-hezbollah-bound-arms-shipment-deep-in-lebanon"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [
+      {
+        "outlet": "Al Jazeera",
+        "outletId": "aljazeera",
+        "lean": "varies",
+        "country": "QA",
+        "evidenceIndex": 2,
+        "headline": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Hezbollah",
+        "Lebanon",
+        "Israeli",
+        "Lebanon's Tripoli",
+        "Hezbollah-bound",
+        "Tripoli"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "cl0tiwe",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 1,
+        "India": 0,
+        "Europe": 0
+      },
+      "matched": {
+        "Canada": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-30T15:11:28.000Z",
+    "lastSeen": "2026-12-30T18:02:03.000Z",
+    "outletCount": 3,
+    "outlets": [
+      "Guardian US",
+      "Globe and Mail",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 3 outlets",
+    "clustering": {
+      "min": 0.38401024580558046,
+      "max": 0.6998917218829106,
+      "pairs": 3,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+        "u": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+        "publishedAt": "2026-12-30T17:15:06.000Z",
+        "retrievedAt": "2026-12-30T23:03:44.481Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“At this point, I haven’t seen anything that would justify further psychiatric examination,” Sullivan said.",
+          "Prosecutors had argued that live streams of the ‌first trial inflamed public ‌opinion about the case, caused jurors and witnesses to be harassed, and turned the “criminal justice system into …",
+          "“We had the opportunity to look at some pretty vile emails that were sent to him and his wife, his address was doxed, his phone number – …"
+        ],
+        "figures": [],
+        "wordsRead": 737
+      },
+      {
+        "n": "Globe and Mail",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s March retrial",
+        "u": "https://www.theglobeandmail.com/world/article-lindsay-clancy-march-retrial/",
+        "publishedAt": "2026-12-30T15:11:28.000Z",
+        "retrievedAt": "2026-12-30T23:03:58.566Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“We didn’t anticipate the attention and the fervour and the passionate back and forth of the public about this case; it was frankly unavoidable,” Assistant District Attorney Jennifer Sprague said.",
+          "“How can you shut down completely contact with the outside world?” he said.",
+          "Prosecutors said some Clancy supporters repeatedly wore pink during the first trial in an effort to “influence or intimidate the jury.”"
+        ],
+        "figures": [],
+        "wordsRead": 663
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+        "publishedAt": "2026-12-30T18:02:03.000Z",
+        "retrievedAt": "2026-12-30T23:04:35.256Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“We didn’t anticipate the attention and the fervour and the passionate back …"
+        ],
+        "figures": [],
+        "wordsRead": 123
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
             "lean": "lean_left",
             "country": "US",
             "evidenceIndex": 0,
-            "headline": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-            "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+            "headline": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+            "url": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court"
           }
         ],
         "status": "sourced",
@@ -1926,17 +2039,8 @@
             "lean": "centre",
             "country": "CA",
             "evidenceIndex": 1,
-            "headline": "Palestinian death toll from Israel-Hamas war reaches 75,000, Gaza’s Health Ministry says",
-            "url": "https://www.theglobeandmail.com/world/article-palestinian-death-toll-israel-hamas-war-75000-gazas-health-ministry/"
-          },
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 2,
-            "headline": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-            "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+            "headline": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s March retrial",
+            "url": "https://www.theglobeandmail.com/world/article-lindsay-clancy-march-retrial/"
           }
         ],
         "status": "sourced",
@@ -1956,25 +2060,22 @@
     },
     "offAxis": [
       {
-        "outlet": "Taipei Times",
-        "outletId": "taipeitimes",
-        "lean": "pro_sovereignty",
-        "country": "TW",
-        "evidenceIndex": 3,
-        "headline": "Gaza death toll reaches 75,000: ministry",
-        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870338",
-        "reason": "lean \"pro_sovereignty\" is not a left-right position"
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 2,
+        "headline": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+        "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "Gaza",
-        "Israel-Hamas",
-        "Palestinian",
-        "Health Ministry",
-        "Hamas-run",
-        "Death"
+        "Lindsay Clancy",
+        "Judge",
+        "March"
       ],
       "attempts": [
         {
@@ -1983,12 +2084,9 @@
           "attempted": true,
           "found": [],
           "terms": [
-            "Gaza",
-            "Israel-Hamas",
-            "Palestinian",
-            "Health Ministry",
-            "Hamas-run",
-            "Death"
+            "Lindsay Clancy",
+            "Judge",
+            "March"
           ]
         },
         {
@@ -2068,7 +2166,222 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "cp45tqe",
+    "id": "c15yevw8",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 0
+      },
+      "matched": {}
+    },
+    "firstSeen": "2026-12-30T17:36:05.000Z",
+    "lastSeen": "2026-12-30T18:24:29.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "Guardian US",
+      "South China Morning Post"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.7649119709755726,
+      "max": 0.7649119709755726,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "Guardian US",
+        "b": "lean_left",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Trump designates site of Tulsa race massacre as a national monument",
+        "u": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+        "publishedAt": "2026-12-30T18:24:29.000Z",
+        "retrievedAt": "2026-12-30T23:03:44.481Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "“At 112 years old, it brings me joy knowing that the history of Greenwood and Black Wall Street will be preserved for generations to come,” she said.",
+          "“I’m grateful to Senator Lankford for his steadfast partnership, to our colleagues in the House, and above all to the Greenwood community, whose persistence made this moment possible,” Booker said …",
+          "Lankford said Greenwood “deserves its place among our nation’s most historic sites”."
+        ],
+        "figures": [],
+        "wordsRead": 850
+      },
+      {
+        "n": "South China Morning Post",
+        "b": "varies",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Trump signs bill making 1921 Tulsa Race Massacre site in Oklahoma a national monument",
+        "u": "https://www.scmp.com/news/world/united-states-canada/article/3379862/trump-signs-bill-making-1921-tulsa-race-massacre-site-oklahoma-national-monument",
+        "publishedAt": "2026-12-30T17:36:05.000Z",
+        "retrievedAt": "2026-12-30T23:04:35.256Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "US President Donald Trump has designated the site of the 1921 …"
+        ],
+        "figures": [],
+        "wordsRead": 119
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [
+          {
+            "outlet": "Guardian US",
+            "outletId": "guardian-us",
+            "lean": "lean_left",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Trump designates site of Tulsa race massacre as a national monument",
+            "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": false,
+      "name": null,
+      "reason": "only 1 of 2 items come from outlets placed on the left-right axis"
+    },
+    "offAxis": [
+      {
+        "outlet": "South China Morning Post",
+        "outletId": "scmp",
+        "lean": "varies",
+        "country": "HK",
+        "evidenceIndex": 1,
+        "headline": "Trump signs bill making 1921 Tulsa Race Massacre site in Oklahoma a national monument",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379862/trump-signs-bill-making-1921-tulsa-race-massacre-site-oklahoma-national-monument",
+        "reason": "lean \"varies\" is not a left-right position"
+      }
+    ],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Trump",
+        "Tulsa Race Massacre",
+        "Oklahoma",
+        "Tulsa"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Trump",
+            "Tulsa Race Massacre",
+            "Oklahoma",
+            "Tulsa"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c1jrp1l8",
     "regions": [
       "Global"
     ],
@@ -2076,53 +2389,48 @@
       "scores": {
         "Canada": 1,
         "India": 0,
-        "Europe": 1
+        "Europe": 0
       },
       "matched": {
         "Canada": [
           "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "(an outlet from the region covered it)"
         ]
       }
     },
-    "firstSeen": "2026-12-29T11:19:52.000Z",
-    "lastSeen": "2026-12-29T12:33:07.000Z",
-    "outletCount": 4,
+    "firstSeen": "2026-12-29T11:53:54.000Z",
+    "lastSeen": "2026-12-30T04:26:43.000Z",
+    "outletCount": 2,
     "outlets": [
-      "BBC News",
-      "Globe and Mail",
-      "Euronews",
-      "South China Morning Post"
+      "Fox News",
+      "Globe and Mail"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
+    "tierBasis": "reported independently by 2 outlets",
     "clustering": {
-      "min": 0.41683779812029975,
-      "max": 0.6280559613621295,
-      "pairs": 9,
+      "min": 0.5336272681032509,
+      "max": 0.7376106412810881,
+      "pairs": 2,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "BBC News",
-        "b": "centre",
+        "n": "Fox News",
+        "b": "right",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Pope welcomes Chow Chow puppy Max to Vatican",
-        "u": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T11:19:52.000Z",
-        "retrievedAt": "2026-12-29T19:46:49.465Z",
+        "t": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+        "u": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+        "publishedAt": "2026-12-30T04:26:43.000Z",
+        "retrievedAt": "2026-12-30T23:03:53.258Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "The Holy See's news portal said it wanted to dispel \"several inaccurate reports\" and inauthentic photographs of Max - clarifying that the puppy was not the Pope's personal pet and …",
-          "The arrangement is intended to foster a \"sense of family\", allowing members of the household to share both …"
+          "\"The Holy Father agreed that the members of his household could keep the puppy, fostering a sense of family by allowing them to share in both the joy and the …",
+          "And Paul VI, who led the church from 1963 to …"
         ],
         "figures": [],
-        "wordsRead": 495
+        "wordsRead": 415
       },
       {
         "n": "Globe and Mail",
@@ -2134,7 +2442,7 @@
         "t": "Pope Leo’s household has a new member: A chow chow puppy named Max",
         "u": "https://www.theglobeandmail.com/world/article-pope-leo-welcomes-new-puppy-into-household/",
         "publishedAt": "2026-12-29T11:53:54.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
+        "retrievedAt": "2026-12-30T23:03:58.566Z",
         "read": "full article read; short extracts retained",
         "quotes": [
           "“Max is not the Pope’s personal pet, nor does the Holy Father consider him as such,” Vatican Media said in a post on Instagram, alongside photos of the fluffy white …",
@@ -2153,8 +2461,216 @@
         "t": "Max, a fluffy white chow chow puppy, joins the Papal household",
         "u": "https://www.theglobeandmail.com/world/video-max-a-fluffy-white-chow-chow-puppy-joins-the-papal-household/",
         "publishedAt": "2026-12-29T12:01:22.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
+        "retrievedAt": "2026-12-30T23:03:58.566Z",
         "read": "headline and feed excerpt"
+      }
+    ],
+    "views": [
+      {
+        "side": "left",
+        "label": "Left / progressive",
+        "outlets": [],
+        "status": "not sourced",
+        "text": null
+      },
+      {
+        "side": "centre",
+        "label": "Centre",
+        "outlets": [
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 1,
+            "headline": "Pope Leo’s household has a new member: A chow chow puppy named Max",
+            "url": "https://www.theglobeandmail.com/world/article-pope-leo-welcomes-new-puppy-into-household/"
+          },
+          {
+            "outlet": "Globe and Mail",
+            "outletId": "globemail",
+            "lean": "centre",
+            "country": "CA",
+            "evidenceIndex": 2,
+            "headline": "Max, a fluffy white chow chow puppy, joins the Papal household",
+            "url": "https://www.theglobeandmail.com/world/video-max-a-fluffy-white-chow-chow-puppy-joins-the-papal-household/"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      },
+      {
+        "side": "right",
+        "label": "Right / conservative",
+        "outlets": [
+          {
+            "outlet": "Fox News",
+            "outletId": "foxnews",
+            "lean": "right",
+            "country": "US",
+            "evidenceIndex": 0,
+            "headline": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+            "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max"
+          }
+        ],
+        "status": "sourced",
+        "text": null
+      }
+    ],
+    "axis": {
+      "applies": true,
+      "name": "left-right"
+    },
+    "offAxis": [],
+    "verification": {
+      "attempted": true,
+      "terms": [
+        "Pope Leo XIV's Vatican",
+        "Chow Chow",
+        "Pope Leo",
+        "Papal"
+      ],
+      "attempts": [
+        {
+          "source": "federal-register",
+          "name": "US Federal Register",
+          "attempted": true,
+          "found": [],
+          "terms": [
+            "Pope Leo XIV's Vatican",
+            "Chow Chow",
+            "Pope Leo",
+            "Papal"
+          ]
+        },
+        {
+          "source": "csis-canada",
+          "name": "CSIS public reports",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "statcan",
+          "name": "Statistics Canada WDS",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "boc-valet",
+          "name": "Bank of Canada Valet",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "egazette",
+          "name": "India eGazette",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "pib",
+          "name": "Press Information Bureau",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "mea-india",
+          "name": "India Ministry of External Affairs",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eur-lex",
+          "name": "EUR-Lex CELLAR",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "eurostat",
+          "name": "Eurostat",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "congress-gov",
+          "name": "Congress.gov",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        },
+        {
+          "source": "reliefweb",
+          "name": "ReliefWeb",
+          "attempted": false,
+          "reason": "does not apply to this story's countries or terms"
+        }
+      ],
+      "primary": [],
+      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
+    },
+    "disputedCandidates": [],
+    "headline": null,
+    "sub": null,
+    "cat": null,
+    "dateline": null,
+    "context": null,
+    "facts": null,
+    "disputed": null,
+    "coverage": null,
+    "watch": null,
+    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
+  },
+  {
+    "id": "c11u3x55",
+    "regions": [
+      "Global"
+    ],
+    "regionEvidence": {
+      "scores": {
+        "Canada": 0,
+        "India": 0,
+        "Europe": 1
+      },
+      "matched": {
+        "Europe": [
+          "(an outlet from the region covered it)"
+        ]
+      }
+    },
+    "firstSeen": "2026-12-30T16:12:12.000Z",
+    "lastSeen": "2026-12-30T16:44:48.000Z",
+    "outletCount": 2,
+    "outlets": [
+      "BBC News",
+      "Euronews"
+    ],
+    "tier": "multi",
+    "tierBasis": "reported independently by 2 outlets",
+    "clustering": {
+      "min": 0.7222106165204663,
+      "max": 0.7222106165204663,
+      "pairs": 1,
+      "prunedForCohesion": 0
+    },
+    "sources": [
+      {
+        "n": "BBC News",
+        "b": "centre",
+        "labelSource": {
+          "provider": "roster",
+          "note": "hand-assigned when the roster was built; not a rating service"
+        },
+        "t": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+        "u": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+        "publishedAt": "2026-12-30T16:12:12.000Z",
+        "retrievedAt": "2026-12-30T23:03:47.662Z",
+        "read": "full article read; short extracts retained",
+        "quotes": [
+          "Cuban President Miguel Díaz-Canel has said his country \"will not kneel before the empire\" two days after the US military carried out an attack on a shipyard in the Cuban …",
+          "Díaz-Canel said the strikes had created more unity and stoked \"anti-imperialist feelings\" among Cuba's people.",
+          "The US attack has drawn fierce international criticism not just from Cuba's …"
+        ],
+        "figures": [],
+        "wordsRead": 580
       },
       {
         "n": "Euronews",
@@ -2163,35 +2679,17 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican",
-        "u": "https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican",
-        "publishedAt": "2026-12-29T12:05:28.000Z",
-        "retrievedAt": "2026-12-29T19:47:14.953Z",
+        "t": "Cuba will not 'kneel before the empire', Díaz-Canel says after US strike",
+        "u": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
+        "publishedAt": "2026-12-30T16:44:48.000Z",
+        "retrievedAt": "2026-12-30T23:04:11.116Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "According to Italian media reports, the animal will travel with the pope on his weekly retreats at his summer house of Castel Gandolfo.",
-          "In an adorable break with tradition, the leader of …"
+          "Three days after the US bombed the naval shipyard in Havana, President Díaz-Canel says Cuba will not \"kneel before the empire\" while Trump says both sides have had \"extremely good\" …",
+          "\"We are not prepared to be branded cowards, much less to surrender and kneel before the empire,\" he told state-run Radio Rebelde."
         ],
-        "figures": [
-          {
-            "value": "1.4 billion",
-            "context": "le break with tradition, the leader of the world's 1.4 billion Catholics is said to have welcomed the canine as"
-          }
-        ],
-        "wordsRead": 328
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Pope Leo welcomes new puppy with lion-like mane Max into his household",
-        "u": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
-        "publishedAt": "2026-12-29T12:33:07.000Z",
-        "retrievedAt": "2026-12-29T19:47:38.243Z",
-        "read": "headline and feed excerpt"
+        "figures": [],
+        "wordsRead": 544
       }
     ],
     "views": [
@@ -2212,35 +2710,17 @@
             "lean": "centre",
             "country": "UK",
             "evidenceIndex": 0,
-            "headline": "Pope welcomes Chow Chow puppy Max to Vatican",
-            "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "Pope Leo’s household has a new member: A chow chow puppy named Max",
-            "url": "https://www.theglobeandmail.com/world/article-pope-leo-welcomes-new-puppy-into-household/"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 2,
-            "headline": "Max, a fluffy white chow chow puppy, joins the Papal household",
-            "url": "https://www.theglobeandmail.com/world/video-max-a-fluffy-white-chow-chow-puppy-joins-the-papal-household/"
+            "headline": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+            "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
           },
           {
             "outlet": "Euronews",
             "outletId": "euronews",
             "lean": "centre",
             "country": "EU",
-            "evidenceIndex": 3,
-            "headline": "Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican",
-            "url": "https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican"
+            "evidenceIndex": 1,
+            "headline": "Cuba will not 'kneel before the empire', Díaz-Canel says after US strike",
+            "url": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention"
           }
         ],
         "status": "sourced",
@@ -2259,646 +2739,13 @@
       "name": null,
       "reason": "coverage sits on one side only (centre)"
     },
-    "offAxis": [
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 4,
-        "headline": "Pope Leo welcomes new puppy with lion-like mane Max into his household",
-        "url": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "Chow Chow",
-        "Pope Leo",
-        "Vatican",
-        "Pawntiff Maximus",
-        "Pope Leo XIV",
-        "Papal"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cb0ttfl",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 1
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-27T02:42:33.000Z",
-    "lastSeen": "2026-12-27T17:51:10.000Z",
-    "outletCount": 4,
-    "outlets": [
-      "BBC News",
-      "Fox News",
-      "Globe and Mail",
-      "Haaretz"
-    ],
-    "tier": "primary",
-    "tierBasis": "confirmed against 1 primary document(s)",
-    "clustering": {
-      "min": 0.3654761080664164,
-      "max": 0.5278951721792428,
-      "pairs": 5,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Funeral held for Hezbollah commander killed in Israeli strike",
-        "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-27T17:51:10.000Z",
-        "retrievedAt": "2026-12-29T19:46:49.465Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The Israel Defense Forces (IDF) said in a social media post on Saturday that it hit Bilal Abu Issa, chief-of-staff for the Iran-backed Shia Islamist group, \"at a hideout in …",
-          "Hezbollah confirmed the death of its \"senior Jihadi commander\" Abu Issa \"following a treacherous Israeli attack\".",
-          "Hamas acknowledged Awiwi's death, according to news agency AFP, saying he was \"a member of the movement's West Bank leadership office\"."
-        ],
-        "figures": [],
-        "wordsRead": 974
-      },
-      {
-        "n": "Fox News",
-        "b": "right",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-        "u": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
-        "publishedAt": "2026-12-27T02:42:33.000Z",
-        "retrievedAt": "2026-12-29T19:46:55.190Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "In a joint statement Sunday morning, Israeli Prime Minister Gadi Eisenkot and Defense Minister Avigdor Liberman said they \"commend the IDF and the ISA on the successful targeting, over the …",
-          "\"He also oversaw Hezbollah's military apparatus and played a significant role in restoring its capabilities, including force buildup, operational planning and …"
-        ],
-        "figures": [],
-        "wordsRead": 527
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Israel launches series of strikes on eastern Lebanon day after killing Hezbollah military chief near Beirut",
-        "u": "https://www.theglobeandmail.com/world/article-israel-launches-series-of-strikes-on-eastern-lebanon/",
-        "publishedAt": "2026-12-27T14:32:23.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "The military said its targets on Sunday included a weapons storage facility and what it described as “components within a military site used by the Hezbollah terrorist organization, which was …",
-          "U.S.-backed Lebanese President Joseph Aoun said the strikes this weekend constituted “a dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity,” and a new breach of international …"
-        ],
-        "figures": [],
-        "wordsRead": 756
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Israeli strike kills Hezbollah military commander near Beirut",
-        "u": "https://www.theglobeandmail.com/world/article-israeli-strike-kills-hezbollah-military-commander-near-beirut/",
-        "publishedAt": "2026-12-27T04:57:08.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“Over the past several months, we have identified repeated attempts by Hezbollah to rebuild its military capabilities, and Bilal Abu Issa was, of course, the engine behind those efforts,” the …",
-          "The Israeli military killed …"
-        ],
-        "figures": [],
-        "wordsRead": 350
-      },
-      {
-        "n": "Haaretz",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Hezbollah vows retaliation after Israel kills its military chief in Lebanon strike",
-        "u": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/hezbollah-vows-retaliation-after-idf-kills-its-military-chief-in-lebanon-strike/000001a2-b885-dcd0-adbf-bc95b9aa0000",
-        "publishedAt": "2026-12-27T17:25:21.000Z",
-        "retrievedAt": "2026-12-29T19:47:27.426Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Haaretz",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "IDF strikes deep inside Lebanon following assassination of Hezbollah military chief",
-        "u": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-27/ty-article/.premium/idf-strikes-deep-inside-lebanon-day-after-targeting-hezbollah-military-chief/000001a2-b6c3-da91-afeb-fedff04f0000",
-        "publishedAt": "2026-12-27T09:47:26.000Z",
-        "retrievedAt": "2026-12-29T19:47:27.426Z",
-        "read": "headline and feed excerpt"
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
-            "evidenceIndex": 4,
-            "headline": "Hezbollah vows retaliation after Israel kills its military chief in Lebanon strike",
-            "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-27/ty-article/.premium/hezbollah-vows-retaliation-after-idf-kills-its-military-chief-in-lebanon-strike/000001a2-b885-dcd0-adbf-bc95b9aa0000"
-          },
-          {
-            "outlet": "Haaretz",
-            "outletId": "haaretz",
-            "lean": "left",
-            "country": "IL",
-            "evidenceIndex": 5,
-            "headline": "IDF strikes deep inside Lebanon following assassination of Hezbollah military chief",
-            "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-27/ty-article/.premium/idf-strikes-deep-inside-lebanon-day-after-targeting-hezbollah-military-chief/000001a2-b6c3-da91-afeb-fedff04f0000"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
-            "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 2,
-            "headline": "Israel launches series of strikes on eastern Lebanon day after killing Hezbollah military chief near Beirut",
-            "url": "https://www.theglobeandmail.com/world/article-israel-launches-series-of-strikes-on-eastern-lebanon/"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 3,
-            "headline": "Israeli strike kills Hezbollah military commander near Beirut",
-            "url": "https://www.theglobeandmail.com/world/article-israeli-strike-kills-hezbollah-military-commander-near-beirut/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [
-          {
-            "outlet": "Fox News",
-            "outletId": "foxnews",
-            "lean": "right",
-            "country": "US",
-            "evidenceIndex": 1,
-            "headline": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-            "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
     "offAxis": [],
     "verification": {
       "attempted": true,
       "terms": [
-        "Hezbollah",
-        "Israeli",
-        "Lebanon",
-        "Beirut",
-        "Israel",
-        "Hezbollah's"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": true,
-          "found": [
-            {
-              "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
-              "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
-              "published": "2026-12-14",
-              "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
-              "docType": "Notice",
-              "ref": "2026-25329",
-              "read": "metadata only — document not retrieved or read"
-            }
-          ],
-          "terms": [
-            "Hezbollah",
-            "Israeli",
-            "Lebanon",
-            "Beirut",
-            "Israel",
-            "Hezbollah's"
-          ]
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [
-        {
-          "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
-          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
-          "published": "2026-12-14",
-          "publisher": "Homeland Security Department, U.S. Citizenship and Immigration Services",
-          "docType": "Notice",
-          "ref": "2026-25329",
-          "read": "metadata only — document not retrieved or read",
-          "source": "US Federal Register"
-        }
-      ],
-      "gap": null
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "cuqhh5o",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 0,
-        "Europe": 0
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-29T11:20:54.000Z",
-    "lastSeen": "2026-12-29T19:15:05.000Z",
-    "outletCount": 4,
-    "outlets": [
-      "NPR",
-      "Globe and Mail",
-      "Al Jazeera",
-      "Arab News"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 4 outlets",
-    "clustering": {
-      "min": 0.3629382703532126,
-      "max": 0.4186260905903595,
-      "pairs": 3,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "NPR",
-        "b": "lean_left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-        "u": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-        "publishedAt": "2026-12-29T11:20:54.000Z",
-        "retrievedAt": "2026-12-29T19:46:47.967Z",
-        "read": "headline and feed excerpt"
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "U.S., Cuban diplomats spar during emergency UN Security Council meeting",
-        "u": "https://www.theglobeandmail.com/world/article-trump-faces-questions-over-cuba-as-us-weighs-next-steps/",
-        "publishedAt": "2026-12-29T11:25:59.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "These are purpose-built,” said Waltz, who also said without offering evidence that the Cuban government had been “aided by the same Iranian regime that has armed the Houthis.”",
-          "Nor, he said, “will it do so in the future.”",
-          "“I know the truth hurts,” he said, adding that he “will not be lectured” by a representative of an “international-law-flouting regime.”"
-        ],
-        "figures": [],
-        "wordsRead": 1169
-      },
-      {
-        "n": "Al Jazeera",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "UN Security Council members spar over US strike on Cuba, international law",
-        "u": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-        "publishedAt": "2026-12-29T19:15:05.000Z",
-        "retrievedAt": "2026-12-29T19:47:31.779Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“President Trump will not allow … a tottering, destabilising, failed state of the Cuban regime to become the Houthis of the Caribbean,” he said, referring to the Yemen-based armed group …",
-          "MacIntosh said that her government has “not seen the evidence that would justify in international law the military action taken on 28 December, and consequently cannot support it”.",
-          "“The United States is the aggressor.”"
-        ],
-        "figures": [],
-        "wordsRead": 1070
-      },
-      {
-        "n": "Arab News",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "UN Security Council airs condemnations but takes no action on Cuba strike as US defends it",
-        "u": "https://www.arabnews.com/world/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it-3018190",
-        "publishedAt": "2026-12-29T17:14:45.000Z",
-        "retrievedAt": "2026-12-29T19:47:34.654Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "“All concerned must step back from further military action,” said Guterres, as he reiterated his position that Monday’s strike represented a violation of international law.",
-          "“The American people and the international community are already well aware of the role that lies play in the conduct of the US government,” he wrote.",
-          "“The sound of freedom is approaching,” he added, addressing Cuba’s people."
-        ],
-        "figures": [],
-        "wordsRead": 924
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "NPR",
-            "outletId": "npr",
-            "lean": "lean_left",
-            "country": "US",
-            "evidenceIndex": 0,
-            "headline": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-            "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "U.S., Cuban diplomats spar during emergency UN Security Council meeting",
-            "url": "https://www.theglobeandmail.com/world/article-trump-faces-questions-over-cuba-as-us-weighs-next-steps/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [
-      {
-        "outlet": "Al Jazeera",
-        "outletId": "aljazeera",
-        "lean": "varies",
-        "country": "QA",
-        "evidenceIndex": 2,
-        "headline": "UN Security Council members spar over US strike on Cuba, international law",
-        "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "Arab News",
-        "outletId": "arabnews",
-        "lean": "varies",
-        "country": "SA",
-        "evidenceIndex": 3,
-        "headline": "UN Security Council airs condemnations but takes no action on Cuba strike as US defends it",
-        "url": "https://www.arabnews.com/world/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it-3018190",
-        "reason": "lean \"varies\" is not a left-right position"
-      }
-    ],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "UN Security Council",
+        "Canel",
         "Cuba",
-        "U.N. Security Council",
-        "Trump's Cuba",
-        "Cuban"
+        "President"
       ],
       "attempts": [
         {
@@ -2907,11 +2754,9 @@
           "attempted": true,
           "found": [],
           "terms": [
-            "UN Security Council",
+            "Canel",
             "Cuba",
-            "U.N. Security Council",
-            "Trump's Cuba",
-            "Cuban"
+            "President"
           ]
         },
         {
@@ -2991,7 +2836,7 @@
     "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
   },
   {
-    "id": "cwnq99v",
+    "id": "cbikna0",
     "regions": [
       "Global"
     ],
@@ -3007,42 +2852,39 @@
         ]
       }
     },
-    "firstSeen": "2026-12-29T13:55:30.000Z",
-    "lastSeen": "2026-12-29T19:05:18.000Z",
-    "outletCount": 3,
+    "firstSeen": "2026-12-30T18:28:49.000Z",
+    "lastSeen": "2026-12-30T20:32:03.000Z",
+    "outletCount": 2,
     "outlets": [
-      "Euronews",
-      "Arab News",
-      "South China Morning Post"
+      "Middle East Eye",
+      "Arab News"
     ],
     "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
+    "tierBasis": "reported independently by 2 outlets",
     "clustering": {
-      "min": 0.49134071570189347,
-      "max": 0.7096375480583141,
-      "pairs": 3,
+      "min": 0.7168461163829022,
+      "max": 0.7168461163829022,
+      "pairs": 1,
       "prunedForCohesion": 0
     },
     "sources": [
       {
-        "n": "Euronews",
-        "b": "centre",
+        "n": "Middle East Eye",
+        "b": "left",
         "labelSource": {
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Astronauts conduct third spacewalk to fix International Space Station cooling system",
-        "u": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
-        "publishedAt": "2026-12-29T13:55:30.000Z",
-        "retrievedAt": "2026-12-29T19:47:14.953Z",
+        "t": "Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house",
+        "u": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central",
+        "publishedAt": "2026-12-30T20:32:03.000Z",
+        "retrievedAt": "2026-12-30T23:04:30.266Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "\"The pump is up and running,\" Mission Control in Houston said.",
-          "\"Once the ammonia tank assembly is reintegrated back into the system, we'll be ready to restart the pump and have it up and running,\" Mission Control said.",
-          "\"As equipment was powered down, teams prioritised life support, critical …"
+          "Over the past 24 hours, 11 Palestinians were wounded …"
         ],
         "figures": [],
-        "wordsRead": 487
+        "wordsRead": 94
       },
       {
         "n": "Arab News",
@@ -3051,54 +2893,41 @@
           "provider": "roster",
           "note": "hand-assigned when the roster was built; not a rating service"
         },
-        "t": "Astronauts conduct third spacewalk to fix International Space Station pump",
-        "u": "https://www.arabnews.com/world/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump-3018189",
-        "publishedAt": "2026-12-29T17:08:37.000Z",
-        "retrievedAt": "2026-12-29T19:47:34.654Z",
+        "t": "2 Palestinians killed, 9 wounded in Israeli strike on Gaza refugee camp",
+        "u": "https://www.arabnews.com/middle-east/2-palestinians-killed-9-wounded-in-israeli-strike-on-gaza-refugee-camp-3018328",
+        "publishedAt": "2026-12-30T18:28:49.000Z",
+        "retrievedAt": "2026-12-30T23:04:31.762Z",
         "read": "full article read; short extracts retained",
         "quotes": [
-          "WASHINGTON: Two astronauts undertook a third spacewalk Tuesday to complete repairs on …"
+          "LONDON: Israeli helicopters bombed a house in the Bureij refugee …"
         ],
         "figures": [],
-        "wordsRead": 124
-      },
-      {
-        "n": "South China Morning Post",
-        "b": "varies",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Astronauts successfully replace cooling pump on International Space Station, Nasa says",
-        "u": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says",
-        "publishedAt": "2026-12-29T19:05:18.000Z",
-        "retrievedAt": "2026-12-29T19:47:38.243Z",
-        "read": "headline and feed excerpt"
+        "wordsRead": 103
       }
     ],
     "views": [
       {
         "side": "left",
         "label": "Left / progressive",
-        "outlets": [],
-        "status": "not sourced",
+        "outlets": [
+          {
+            "outlet": "Middle East Eye",
+            "outletId": "middleeasteye",
+            "lean": "left",
+            "country": "UK",
+            "evidenceIndex": 0,
+            "headline": "Two Palestinians killed, nine wounded in Israeli helicopter strike on central Gaza house",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-nine-wounded-israeli-helicopter-strike-central"
+          }
+        ],
+        "status": "sourced",
         "text": null
       },
       {
         "side": "centre",
         "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "Euronews",
-            "outletId": "euronews",
-            "lean": "centre",
-            "country": "EU",
-            "evidenceIndex": 0,
-            "headline": "Astronauts conduct third spacewalk to fix International Space Station cooling system",
-            "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
-          }
-        ],
-        "status": "sourced",
+        "outlets": [],
+        "status": "not sourced",
         "text": null
       },
       {
@@ -3112,7 +2941,7 @@
     "axis": {
       "applies": false,
       "name": null,
-      "reason": "only 1 of 3 items come from outlets placed on the left-right axis"
+      "reason": "only 1 of 2 items come from outlets placed on the left-right axis"
     },
     "offAxis": [
       {
@@ -3121,263 +2950,18 @@
         "lean": "varies",
         "country": "SA",
         "evidenceIndex": 1,
-        "headline": "Astronauts conduct third spacewalk to fix International Space Station pump",
-        "url": "https://www.arabnews.com/world/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump-3018189",
-        "reason": "lean \"varies\" is not a left-right position"
-      },
-      {
-        "outlet": "South China Morning Post",
-        "outletId": "scmp",
-        "lean": "varies",
-        "country": "HK",
-        "evidenceIndex": 2,
-        "headline": "Astronauts successfully replace cooling pump on International Space Station, Nasa says",
-        "url": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says",
+        "headline": "2 Palestinians killed, 9 wounded in Israeli strike on Gaza refugee camp",
+        "url": "https://www.arabnews.com/middle-east/2-palestinians-killed-9-wounded-in-israeli-strike-on-gaza-refugee-camp-3018328",
         "reason": "lean \"varies\" is not a left-right position"
       }
     ],
     "verification": {
       "attempted": true,
       "terms": [
-        "International Space Station",
-        "Astronauts",
-        "Nasa"
-      ],
-      "attempts": [
-        {
-          "source": "federal-register",
-          "name": "US Federal Register",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "csis-canada",
-          "name": "CSIS public reports",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "statcan",
-          "name": "Statistics Canada WDS",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "boc-valet",
-          "name": "Bank of Canada Valet",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "egazette",
-          "name": "India eGazette",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "pib",
-          "name": "Press Information Bureau",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "mea-india",
-          "name": "India Ministry of External Affairs",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eur-lex",
-          "name": "EUR-Lex CELLAR",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "eurostat",
-          "name": "Eurostat",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "congress-gov",
-          "name": "Congress.gov",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        },
-        {
-          "source": "reliefweb",
-          "name": "ReliefWeb",
-          "attempted": false,
-          "reason": "does not apply to this story's countries or terms"
-        }
-      ],
-      "primary": [],
-      "gap": "No primary document found. 10 of 11 document sources are not wired yet, so absence here is not evidence of absence."
-    },
-    "disputedCandidates": [],
-    "headline": null,
-    "sub": null,
-    "cat": null,
-    "dateline": null,
-    "context": null,
-    "facts": null,
-    "disputed": null,
-    "coverage": null,
-    "watch": null,
-    "_prose": "unwritten: context, facts, disputed, coverage, watch and each view's text require reading the sources. Do not fill these from the fields above."
-  },
-  {
-    "id": "c12z130q",
-    "regions": [
-      "Global"
-    ],
-    "regionEvidence": {
-      "scores": {
-        "Canada": 1,
-        "India": 1,
-        "Europe": 1
-      },
-      "matched": {
-        "Canada": [
-          "(an outlet from the region covered it)"
-        ],
-        "India": [
-          "(an outlet from the region covered it)"
-        ],
-        "Europe": [
-          "(an outlet from the region covered it)"
-        ]
-      }
-    },
-    "firstSeen": "2026-12-28T10:12:05.000Z",
-    "lastSeen": "2026-12-29T14:27:41.000Z",
-    "outletCount": 3,
-    "outlets": [
-      "BBC News",
-      "Globe and Mail",
-      "Scroll.in"
-    ],
-    "tier": "multi",
-    "tierBasis": "reported independently by 3 outlets",
-    "clustering": {
-      "min": 0.4064760315920371,
-      "max": 0.6907494153899487,
-      "pairs": 2,
-      "prunedForCohesion": 0
-    },
-    "sources": [
-      {
-        "n": "BBC News",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "One dead and five injured after California Sikh temple shooting",
-        "u": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-        "publishedAt": "2026-12-29T14:27:41.000Z",
-        "retrievedAt": "2026-12-29T19:46:49.465Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "Local police said on Monday that it appeared to have been an isolated incident, and there was currently nothing to indicate the shooting had been \"driven by anti-religious sentiment\" or …"
-        ],
-        "figures": [],
-        "wordsRead": 319
-      },
-      {
-        "n": "Globe and Mail",
-        "b": "centre",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "One dead, five wounded in shooting at California Sikh temple",
-        "u": "https://www.theglobeandmail.com/world/article-one-dead-shooting-california-sikh-temple/",
-        "publishedAt": "2026-12-28T22:29:50.000Z",
-        "retrievedAt": "2026-12-29T19:47:00.395Z",
-        "read": "full article read; short extracts retained",
-        "quotes": [
-          "One man has died after a weekend shooting at a Sikh temple in Northern California, police said Monday, adding that there is no indication the …"
-        ],
-        "figures": [],
-        "wordsRead": 252
-      },
-      {
-        "n": "Scroll.in",
-        "b": "left",
-        "labelSource": {
-          "provider": "roster",
-          "note": "hand-assigned when the roster was built; not a rating service"
-        },
-        "t": "Six injured in shooting at gurdwara in California",
-        "u": "https://scroll.in/latest/1098032/six-injured-in-shooting-at-gurdwara-in-california?utm_source=rss&utm_medium=public",
-        "publishedAt": "2026-12-28T10:12:05.000Z",
-        "retrievedAt": "2026-12-29T19:47:05.494Z",
-        "read": "headline and feed excerpt"
-      }
-    ],
-    "views": [
-      {
-        "side": "left",
-        "label": "Left / progressive",
-        "outlets": [
-          {
-            "outlet": "Scroll.in",
-            "outletId": "scroll-in",
-            "lean": "left",
-            "country": "IN",
-            "evidenceIndex": 2,
-            "headline": "Six injured in shooting at gurdwara in California",
-            "url": "https://scroll.in/latest/1098032/six-injured-in-shooting-at-gurdwara-in-california?utm_source=rss&utm_medium=public"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "centre",
-        "label": "Centre",
-        "outlets": [
-          {
-            "outlet": "BBC News",
-            "outletId": "bbc",
-            "lean": "centre",
-            "country": "UK",
-            "evidenceIndex": 0,
-            "headline": "One dead and five injured after California Sikh temple shooting",
-            "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "outlet": "Globe and Mail",
-            "outletId": "globemail",
-            "lean": "centre",
-            "country": "CA",
-            "evidenceIndex": 1,
-            "headline": "One dead, five wounded in shooting at California Sikh temple",
-            "url": "https://www.theglobeandmail.com/world/article-one-dead-shooting-california-sikh-temple/"
-          }
-        ],
-        "status": "sourced",
-        "text": null
-      },
-      {
-        "side": "right",
-        "label": "Right / conservative",
-        "outlets": [],
-        "status": "not sourced",
-        "text": null
-      }
-    ],
-    "axis": {
-      "applies": true,
-      "name": "left-right"
-    },
-    "offAxis": [],
-    "verification": {
-      "attempted": true,
-      "terms": [
-        "California Sikh",
-        "California"
+        "Israeli",
+        "Gaza",
+        "Two Palestinians",
+        "Palestinians"
       ],
       "attempts": [
         {
