@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-30T23:03:39.973Z",
-  "finishedAt": "2026-12-30T23:06:59.239Z",
+  "startedAt": "2026-12-31T19:40:34.348Z",
+  "finishedAt": "2026-12-31T19:46:11.965Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,16 +17,16 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 1015,
-    "totalItems": 1056,
-    "clusters": 976,
+    "rssItems": 999,
+    "totalItems": 995,
+    "clusters": 907,
     "candidates": 12,
-    "articlesRead": 29
+    "articlesRead": 43
   },
   "balance": {
-    "left": 5,
-    "centre": 8,
-    "right": 4,
+    "left": 8,
+    "centre": 11,
+    "right": 5,
     "none": 0
   },
   "regionFill": {
@@ -37,26 +37,25 @@
     },
     "India": {
       "quota": 3,
-      "filled": 2,
-      "availableInRegion": 2
+      "filled": 1,
+      "availableInRegion": 1
     },
     "Europe": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 12
+      "availableInRegion": 4
     },
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 46
+      "availableInRegion": 36
     }
   },
   "starvedSides": [],
   "notes": [
-    "GDELT \"Canada federal\": 100 articles, 42 from roster outlets, 58 from outlets not in the roster (discovery only, not ingested).",
-    "34 multi-outlet clusters were left out by --max-stories 12.",
+    "24 multi-outlet clusters were left out by --max-stories 12.",
     "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
-    "Region \"India\": wanted 3 stories, only 2 available. The briefing must say so rather than substitute stories from elsewhere."
+    "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
     {
@@ -163,8 +162,13 @@
     },
     {
       "layer": "discovery",
+      "source": "GDELT: Canada federal",
+      "reason": "HTTP 429"
+    },
+    {
+      "layer": "discovery",
       "source": "GDELT: India policy",
-      "reason": "fetch failed"
+      "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
@@ -173,44 +177,50 @@
     },
     {
       "layer": "article",
-      "source": "Scroll.in",
-      "url": "https://scroll.in/latest/1098062/sheikh-hasina-trying-to-enter-bangladesh-indias-facilitation-matter-of-grave-concern-says-dhaka?utm_source=rss&utm_medium=public",
-      "reason": "HTTP 403"
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
-      "source": "OpIndia",
-      "url": "https://www.opindia.com/2026/12/tamil-nadu-govt-moves-sc-against-madras-hc-order-quashing-reservation-christian-communities-tvk-appeasement-politics/",
-      "reason": "HTTP 403"
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
-      "source": "Organiser",
-      "url": "https://organiser.org/2026/12/30/435482/bharat/tamil-nadu-joseph-government-challenges-hc-verdict-on-reservation-benefits-for-christian-converts/",
-      "reason": "HTTP 403"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows",
-      "reason": "HTTP 403"
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims",
+      "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-30/ty-article/.premium/idf-says-it-struck-bus-carrying-hezbollah-weapons-in-north-lebanons-tripoli/000001a2-c76d-daf2-affe-d7ed7ba30000",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/video-australia-and-new-zealand-ring-in-the-new-year/",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     },
     {
       "layer": "article",
       "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-max-a-fluffy-white-chow-chow-puppy-joins-the-papal-household/",
+      "url": "https://www.theglobeandmail.com/world/video-australia-ushers-in-the-new-year-with-spectacular-fireworks-in-sydney/",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
