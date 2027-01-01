@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-31T19:40:34.348Z",
-  "finishedAt": "2026-12-31T19:46:11.965Z",
+  "startedAt": "2027-01-01T19:38:01.519Z",
+  "finishedAt": "2027-01-01T19:44:13.219Z",
   "options": {
     "includeUnverified": false,
     "gdelt": true,
@@ -17,23 +17,23 @@
     "dryRun": false
   },
   "counts": {
-    "rssItems": 999,
-    "totalItems": 995,
-    "clusters": 907,
+    "rssItems": 986,
+    "totalItems": 1007,
+    "clusters": 928,
     "candidates": 12,
-    "articlesRead": 43
+    "articlesRead": 31
   },
   "balance": {
-    "left": 8,
-    "centre": 11,
-    "right": 5,
+    "left": 10,
+    "centre": 8,
+    "right": 3,
     "none": 0
   },
   "regionFill": {
     "Canada": {
       "quota": 3,
-      "filled": 0,
-      "availableInRegion": 0
+      "filled": 1,
+      "availableInRegion": 1
     },
     "India": {
       "quota": 3,
@@ -48,13 +48,14 @@
     "Global": {
       "quota": 3,
       "filled": 3,
-      "availableInRegion": 36
+      "availableInRegion": 40
     }
   },
   "starvedSides": [],
   "notes": [
-    "24 multi-outlet clusters were left out by --max-stories 12.",
-    "Region \"Canada\": wanted 3 stories, only 0 available. The briefing must say so rather than substitute stories from elsewhere.",
+    "GDELT \"Canada federal\": 100 articles, 26 from roster outlets, 74 from outlets not in the roster (discovery only, not ingested).",
+    "28 multi-outlet clusters were left out by --max-stories 12.",
+    "Region \"Canada\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere.",
     "Region \"India\": wanted 3 stories, only 1 available. The briefing must say so rather than substitute stories from elsewhere."
   ],
   "failures": [
@@ -162,18 +163,13 @@
     },
     {
       "layer": "discovery",
-      "source": "GDELT: Canada federal",
-      "reason": "HTTP 429"
-    },
-    {
-      "layer": "discovery",
       "source": "GDELT: India policy",
       "reason": "HTTP 429"
     },
     {
       "layer": "discovery",
       "source": "GDELT: European Union",
-      "reason": "HTTP 429"
+      "reason": "fetch failed"
     },
     {
       "layer": "article",
@@ -183,9 +179,9 @@
     },
     {
       "layer": "article",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+      "reason": "HTTP 403"
     },
     {
       "layer": "article",
@@ -196,31 +192,55 @@
     {
       "layer": "article",
       "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
+      "url": "https://www.scmp.com/news/world/europe/article/3380083/germany-mulls-ban-after-fireworks-kill-two-over-new-year",
       "reason": "HTTP 403"
     },
     {
       "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-australia-and-new-zealand-ring-in-the-new-year/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "Globe and Mail",
-      "url": "https://www.theglobeandmail.com/world/video-australia-ushers-in-the-new-year-with-spectacular-fireworks-in-sydney/",
-      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
-    },
-    {
-      "layer": "article",
-      "source": "South China Morning Post",
-      "url": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
-      "reason": "HTTP 403"
+      "source": "NPR",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "reason": "timeout after 20000ms"
     },
     {
       "layer": "article",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-12-31/ty-article/israels-cabinet-meets-as-iran-vows-unlimited-response-to-any-strike/000001a2-cd52-d295-a7ef-dfdba2b60000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2027-01-01/ty-article/lebanon-says-24-security-personnel-were-wounded-in-new-years-eve-protests/000001a2-d1eb-d304-a5e7-f9efd84e0000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/lebanese-army-says-24-security-personnel-wounded-denies-soldier-killed-in-new-years-eve-protests-3018490",
+      "reason": "HTTP 403"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-31/ty-article/.premium/u-s-citizen-held-by-shin-bet-suspected-of-popular-front-activity/000001a2-cc6d-d607-a7ff-fe7d0e910000",
+      "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
+    },
+    {
+      "layer": "article",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/jewish/2027-01-01/ty-article-magazine/.premium/a-year-after-mamdanis-election-who-speaks-for-jewish-new-york/000001a2-d126-d295-a7ef-dfef79d90000",
       "reason": "no readable article text found (paywall, JS-rendered, or an unusual layout)"
     }
   ]
